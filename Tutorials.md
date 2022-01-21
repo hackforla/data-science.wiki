@@ -4,6 +4,7 @@ This is a space for curated resources that are important for doing data science 
 - [ETL/Data Cleaning](https://github.com/hackforla/data-science/wiki/ETL-Data-Cleaning-Resources): Pandas, statsmodels, scikit-learn
 - [Data Visualization](https://github.com/hackforla/data-science/wiki/Data-Visualization): Pandas, Seaborn, Matplotlib, Tableau
 - [Data Engineering](https://github.com/hackforla/data-science/wiki/Data-Engineering): SQL, NoSQL
+- [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
 
 ## Intermediate Specialization
 - Docker: installation (potential standalone guide), building containers, running python from within a container
