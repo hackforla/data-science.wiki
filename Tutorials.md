@@ -7,9 +7,9 @@ This is a space for curated resources that are important for doing data science 
 - [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
 
 ## Intermediate Specialization
-- Docker: installation (potential standalone guide), building containers, running python from within a container
-- Webscraping:  Python (Selenium, BeautifulSoup, Requests), Using APIs
-- Text Analysis: nltk, SpaCy
+- [Docker](https://github.com/hackforla/data-science/wiki/Docker): installation (potential standalone guide), building containers, running python from within a container
+- [Webscraping](https://github.com/hackforla/data-science/wiki/Webscraping):  Python (Selenium, BeautifulSoup, Requests), Using APIs
+- [Text Analysis](https://github.com/hackforla/data-science/wiki/Text-Analysis): nltk, SpaCy
 - Geospatial Data Analysis: GeoPandas, QGIS/ArcGIS
 - Data Ops: EC2, Lambda, RDS, Athena/Hive, Flask
 
