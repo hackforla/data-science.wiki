@@ -10,10 +10,10 @@ This is a space for curated resources that are important for doing data science 
 - [Docker](https://github.com/hackforla/data-science/wiki/Docker): installation (potential standalone guide), building containers, running python from within a container
 - [Webscraping](https://github.com/hackforla/data-science/wiki/Webscraping):  Python (Selenium, BeautifulSoup, Requests), Using APIs
 - [Text Analysis](https://github.com/hackforla/data-science/wiki/Text-Analysis): nltk, SpaCy
-- Geospatial Data Analysis: GeoPandas, QGIS/ArcGIS
-- Data Ops: EC2, Lambda, RDS, Athena/Hive, Flask
+- [Geospatial Data Analysis](https://github.com/hackforla/data-science/wiki/Geospatial-Data-Analysis): GeoPandas, QGIS/ArcGIS
+- [Data Ops](https://github.com/hackforla/data-science/wiki/Data-Ops): EC2, Lambda, RDS, Athena/Hive, Flask
 
 ## Advanced Specialization
-- Stats: Logistic/Linear Regression, Experimental Design, Significance Testing, Bayesian Analysis
-- Machine Learning/Stats: XGBoost, Random Forest
-- Deep Learning: PyTorch, Keras, HuggingFace
+- [Stats](https://github.com/hackforla/data-science/wiki/Almighty-Statistics): Logistic/Linear Regression, Experimental Design, Significance Testing, Bayesian Analysis
+- [Machine Learning/Stats](https://github.com/hackforla/data-science/wiki/Machine-Learning): XGBoost, Random Forest
+- [Deep Learning](https://github.com/hackforla/data-science/wiki/Deep-Learning): PyTorch, Keras, HuggingFace
