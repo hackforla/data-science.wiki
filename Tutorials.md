@@ -1,7 +1,7 @@
 This is a space for curated resources that are important for doing data science at Hack For LA. These will be updated over time.
 
 ## Beginner Tutorials
-- ETL/Data Cleaning: Pandas, statsmodels, scikit-learn
+- [ETL/Data Cleaning](https://github.com/hackforla/data-science/wiki/ETL-Data-Cleaning): Pandas, statsmodels, scikit-learn
 - Data Visualization: Pandas, Seaborn, Matplotlib, Tableau
 - Data Engineering: SQL, NoSQL
 
