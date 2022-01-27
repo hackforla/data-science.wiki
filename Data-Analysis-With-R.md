@@ -6,3 +6,5 @@ R is an open source statistical programming language that will help you with man
 ## Getting Started
 
 You can download R [here](https://cran.rstudio.com/). Additionally, you can download [RStudio](https://www.rstudio.com/products/rstudio/download/), a free (unless you need a commercial license) interactive development environment (IDE) for R that will manage your work space, let you look up package information and syntax, display plots, and more.
+
+If you are a total beginner to R, [this](https://www.tutorialspoint.com/r/index.htm) is a basic introduction to R that discussions the different data types, some useful functions, plots, and more. If you have any programming experience, getting started should be straightforward, and even if you are totally new to programming, R is a simple enough first programming language to learn.
