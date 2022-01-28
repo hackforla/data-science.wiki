@@ -12,7 +12,7 @@ Not much. There are a ton of resources online that can help you troubleshoot que
 
 ## Good resources on learning SQL basics
 SQL can be tricky to learn without access to a relational database. Use some of these resources below to build a beginners' foundation:
-* [PGExercises]https://pgexercises.com() (PostgreSQL): PGExercises provides a series of questions and explanations built on a single, simple dataset. It's designed for use as a partner to a good book or Postgres' excellent documentation.
+* [PGExercises](https://pgexercises.com) (PostgreSQL): PGExercises provides a series of questions and explanations built on a single, simple dataset. It's designed for use as a partner to a good book or Postgres' excellent documentation.
 * [Tutorial Republic](https://www.tutorialrepublic.com/sql-tutorial): This SQL tutorial series covers all the fundamental concepts of SQL language, such as creating database and tables, using constraints, adding records to a table, selecting records from a table based on different conditions, updating and deleting records in a table, and so on.
 
 ## How to use SQL on my local computer (for free)?
@@ -32,3 +32,4 @@ While SQL coding-interviews sound intimidating, they are often used in many data
 
 
 ## Hack for LA projects using SQL
+TBD
