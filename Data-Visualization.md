@@ -45,7 +45,7 @@ For the [Pandas](https://github.com/hackforla/data-science/wiki/Data-Visualizati
 ## Tableau
 [Tableau](https://www.tableau.com/) is a separate data visualization software tool/platform that makes it easy for anyone to organize data and create interactive visualizations. Programming is not required since Tableau offers drag-and-drop functionalities to build their charts and dashboards. However, users can still use Python and R to enhance the visualizations and build models. 
 
-Tableau offers different products, from data prep and management to creating and sharing data visualizations. It's mainly used for businesses in business intelligence and analytics, but there are free versions that individuals can experiment with. Tableau also offers different tutorials and resources.
+Tableau offers different products, from data prep and management to creating and sharing data visualizations. It's mainly used for businesses in business intelligence and analytics, but there are free versions that individuals can experiment with. *Students can get a free 1-year license using their .edu email following this [link](https://www.tableau.com/academic/students)*. Tableau also offers different tutorials and resources.
 
 * [Official Tableau](https://www.tableau.com/resources): Official resources provided by Tableau, including free training videos on how to use Tableau, articles on general data visualization best practices, and examples of dashboards created using Tableau.
 
