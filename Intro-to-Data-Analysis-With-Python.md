@@ -41,6 +41,7 @@ EDA is very personalized and is really all about learning to think deeply about 
 [NumPy](https://numpy.org/) is the library that underlies most Python data tools. It is more granular and allows many optimized mathematical operations for working with large arrays. It is especially useful for performing linear algebra operations like matrix multiplies, which are ubiquitous in machine learning and deep learning. Pandas is based on NumPy, and many of its data structures and operations act the way they do because they are built on top of NumPy's code and philosophy. For a deeper understanding of how to manipulate data, a working knowledge of NumPy can be very powerful.
 
 * [Official NumPy Tutorial](https://numpy.org/doc/stable/user/quickstart.html) How to get up and running with NumPy
+* [NumPy Illustrated](https://betterprogramming.pub/numpy-illustrated-the-visual-guide-to-numpy-3b1d4976de1d) Graphical guide to NumPy with some good visualized explanations of how things work.
 * [NumPy For Your Grandma](https://www.youtube.com/playlist?list=PL9oKUrtC4VP6gDp1Vq3BzfViO0TWgR0vR) From scratch tutorial covering the fundamental NumPy operations and data structures.
 * [FreeCodeCamp Tutorial](https://www.youtube.com/watch?v=QUT1VHiLmmI&t=1s) Video covering high level operations in NumPy and using Numpy data structures.
 
