@@ -101,7 +101,7 @@ The [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data
   - [folium](https://python-visualization.github.io/folium/) - This leaflet.js based library is one of the standards.  You can find many tutorials, covering a variety of geospatial use cases.  An [example use](https://github.com/hackforla/lasan) of folium maps, using 311 data 
  for access-the-data workshops shows the processing steps from observations to visualization.
 
-  - [ipleaflet](https://github.com/jupyter-widgets/ipyleaflet) - [ipywidget-based](https://github.com/jupyter-widgets/ipywidgets) TBD
+  - [ipyleaflet](https://github.com/jupyter-widgets/ipyleaflet) - [ipywidget-based](https://github.com/jupyter-widgets/ipywidgets) TBD
 
   - [holoviz](https://holoviz.org/) - This is a great example of combining the ipywidget-base packages.  TBD
 
