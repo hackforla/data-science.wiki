@@ -101,15 +101,23 @@ The [visualization tutorial](https://github.com/hackforla/data-science/wiki/Data
   - [folium](https://python-visualization.github.io/folium/) - This leaflet.js based library is one of the standards.  You can find many tutorials, covering a variety of geospatial use cases.  An [example use](https://github.com/hackforla/lasan) of folium maps, using 311 data 
  for access-the-data workshops shows the processing steps from observations to visualization.
 
-  - [ipyleaflet](https://github.com/jupyter-widgets/ipyleaflet) - [ipywidget-based](https://github.com/jupyter-widgets/ipywidgets) TBD
+  - [leafmap](https://github.com/giswqs/leafmap) - leafmap is an interesting map option.  It is advertized as mapping with minimal coding.  It started in the google earth world with [geemap](https://geemap.org/).  If you use Google Earth Engine it is a good option.  Even though they say minimal coding it also has some good examples (dare I say code) on widget-based development.  The code is worth reading if you want to extend/integrate widgets in your workflow.
 
-  - [holoviz](https://holoviz.org/) - This is a great example of combining the ipywidget-base packages.  TBD
+  - [holoviz](https://holoviz.org/) - Very nice set of tools for visualization, cross-filtering, and dashboarding.  Built on bokeh so it provides an interesting approach to serving the analysis.  I also like their concept of data pipelines.  Worth the effort to explore!
 
 
 ## Putting it all together
 
-TBD
+There is a [github repo](https://github.com/researchsherpa/gds-tutorial) covering many of the basics.
 
 # Resources/References
 
-TBD
+This document, and the repo, include many different references.  This section includes some `courses` I've seen along the way.  Bits and pieces from each will help you on your journey.
+
+[Geographic Data Science for Applied Economists](http://darribas.org/gds4ae/content/pages/home.html)
+
+[Introduction to Python GIS](https://automating-gis-processes.github.io/CSC/index.html)
+
+[Open Source geospatial Programming & Remote Sensing](https://pygis.io/docs/a_intro.html)
+
+[git repo for Geographic Data Science with Python](https://github.com/sjsrey/geographic-data-science)
