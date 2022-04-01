@@ -3,10 +3,10 @@ This is a space for curated resources that are important for doing data science 
 Resources are arranged in a roughly hierarchical order with the most important core competencies listed first.
 
 ## Beginner Tutorials
-- [Intro to Data Analysis With Python](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python/): Pandas, Jupyter, EDA
+- [Data Analysis With Python](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python/): Pandas, Jupyter, EDA
+- [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
 - [Data Visualization](https://github.com/hackforla/data-science/wiki/Data-Visualization): Pandas, Seaborn, Matplotlib, Tableau
 - [Data Engineering](https://github.com/hackforla/data-science/wiki/Data-Engineering): SQL, NoSQL
-- [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
 
 ## Intermediate Specialization
 - [Docker](https://github.com/hackforla/data-science/wiki/Docker): installation (potential standalone guide), building containers, running python from within a container
