@@ -18,3 +18,8 @@ If you are a total beginner to R, [this](https://www.tutorialspoint.com/r/index.
 ### Tidyverse
 
 The Tidyverse is a collection of R packages (that are found on CRAN) that share a consistent philosophy regarding how to store, manipulate, visualize, (insert data related verb) data in R. As a result, these packages work together easily and efficiently, which will benefit you and your task greatly. Keeping your data "Tidy" will ensure it is compatible with the Tidyverse, as well as make it easier for others to read, which is in your best interests when collaborating with others. The best resource for getting familiar with the Tidyverse is [R for Data Science](https://r4ds.had.co.nz/index.html), the free online textbook by none other than the creator of the Tidyverse and most of its core packages, Hadley Wickham. It is also a good beginner R resource, in general.
+
+---
+### Issues used in the creation of this page
+(Some of these issues may be closed or open/in progress.)
+- [#145](https://github.com/hackforla/data-science/issues/145)
