@@ -23,3 +23,6 @@ The Tidyverse is a collection of R packages (that are found on CRAN) that share 
 ### Issues used in the creation of this page
 (Some of these issues may be closed or open/in progress.)
 - [#145](https://github.com/hackforla/data-science/issues/145)
+
+### Contributors
+Andrew Shapiro
