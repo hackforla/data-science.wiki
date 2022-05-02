@@ -35,7 +35,7 @@ For the [Pandas](https://github.com/hackforla/data-science/wiki/Data-Visualizati
 [Seaborn](https://seaborn.pydata.org/) is another powerful Python visualization library that's built on top of [Matplotlib](https://matplotlib.org/). It extends the library to create more attractive graphics, mostly used for statistical plotting. Seaborn uses fewer syntax and provides many default themes for its visualizations.
 
 * [Official User Guide and Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html): Well maintained tutorial focused on exploring the capabilities of Seaborn.
-* [Elite Data Science Tutorial on Seaborn]: Tutorial guide with sample code and dataset, including images of the visualizations, with a general overview on what graph visualizations are useful for which purposes.
+* [Elite Data Science Tutorial on Seaborn](https://elitedatascience.com/python-seaborn-tutorial#step-2): Tutorial guide with sample code and dataset, including images of the visualizations, with a general overview on what graph visualizations are useful for which purposes.
 * [Derek Banas Seaborn Video Tutorial](https://www.youtube.com/watch?v=6GUZXDef2U0): Recent video tutorial showing Seaborn’s different capabilities.
 
 ![Example of Seaborn's violin plot](https://seaborn.pydata.org/_images/grouped_violinplots.png)
@@ -45,7 +45,7 @@ For the [Pandas](https://github.com/hackforla/data-science/wiki/Data-Visualizati
 ## Tableau
 [Tableau](https://www.tableau.com/) is a separate data visualization software tool/platform that makes it easy for anyone to organize data and create interactive visualizations. Programming is not required since Tableau offers drag-and-drop functionalities to build their charts and dashboards. However, users can still use Python and R to enhance the visualizations and build models. 
 
-Tableau offers different products, from data prep and management to creating and sharing data visualizations. It's mainly used for businesses in business intelligence and analytics, but there are free versions that individuals can experiment with. *Students can get a free 1-year license using their .edu email following this [link](https://www.tableau.com/academic/students)*. Tableau also offers different tutorials and resources.
+Tableau offers different products, from data prep and management to creating and sharing data visualizations. It's mainly used for businesses in business intelligence and analytics, but there are free versions that individuals can experiment with. *Students can get a free 1-year license using their .edu email following this [link](https://www.tableau.com/academic/students), or download the public version [here](https://public.tableau.com/en-us/s/)*. Tableau also offers different tutorials and resources.
 
 * [Official Tableau](https://www.tableau.com/resources): Official resources provided by Tableau, including free training videos on how to use Tableau, articles on general data visualization best practices, and examples of dashboards created using Tableau.
 
