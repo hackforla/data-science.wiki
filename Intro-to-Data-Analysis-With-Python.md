@@ -52,3 +52,9 @@ Once you have your data organized there are a number of options for doing data p
 * [scikit-learn](https://scikit-learn.org/stable/) The standard for performing general machine learning and testing tasks in Python.
 * [statsmodels](https://www.statsmodels.org/stable/index.html) statsmodels includes various specialized statistical techniques and basic techniques with more comprehensive human readable output than scikit-learn. Useful for frequentist statistics tasks.
 * [sciPy](https://scipy.org/) is useful for performing optimized numeric operations 
+
+---
+### Issues used in the creation of this page
+(Some of these issues may be closed or open/in progress.)
+
+### Contributors
