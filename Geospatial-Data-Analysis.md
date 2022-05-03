@@ -121,3 +121,11 @@ This document, and the repo, include many different references.  This section in
 [Open Source geospatial Programming & Remote Sensing](https://pygis.io/docs/a_intro.html)
 
 [git repo for Geographic Data Science with Python](https://github.com/sjsrey/geographic-data-science)
+
+---
+### Issues used in the creation of this page
+(Some of these issues may be closed or open/in progress.)
+- [#148](https://github.com/hackforla/data-science/issues/148)
+
+### Contributors
+Mike Morgan
