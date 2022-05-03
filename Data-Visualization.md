@@ -59,5 +59,5 @@ Tableau offers different products, from data prep and management to creating and
 - [#144](https://github.com/hackforla/data-science/issues/144)
 
 ### Contributors
-Stephanie Cho
-Willa Mannering
+- Stephanie Cho
+- Willa Mannering
