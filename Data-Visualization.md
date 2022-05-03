@@ -52,3 +52,12 @@ Tableau offers different products, from data prep and management to creating and
 ![Static View of a Tableau Interactive Dashboard created by Ryan Sleeper](https://user-images.githubusercontent.com/59320489/152449746-179cd368-74ed-45a7-9a61-0a52385b58d8.png)
 
 [Source: Tableau](https://public.tableau.com/views/VGContest_SuperSampleSuperstore_RyanSleeper/SuperDescriptive?:embed=y&:embed_code_version=3&:loadOrderID=1&:display_count=y&:origin=viz_share_link)
+
+---
+### Issues used in the creation of this page
+(Some of these issues may be closed or open/in progress.)
+- [#144](https://github.com/hackforla/data-science/issues/144)
+
+### Contributors
+Stephanie Cho
+Willa Mannering
