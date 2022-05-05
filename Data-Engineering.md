@@ -9,7 +9,9 @@ ERD: See https://www.visual-paradigm.com/guide/data-modeling/what-is-entity-rela
  
 ### SQL Databases
 SQL databases consist of tables of data (with rows [or records] and columns) which can be queried with syntax like
-           	select …(a list of columns) from …(one or more tables) where …(one or more conditions)
+
+            	select …(a list of columns) from …(one or more tables) where …(one or more conditions)
+
 
 #### SQL Select Statements
 I will describe these “select” statements here.  (There are also “update”, “delete”, and other statements).  Note that although there has been effort to standardize SQL since IBM formulated it for the DB2 database, different database engines support only parts of it, or variations not described here.
