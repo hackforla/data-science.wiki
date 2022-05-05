@@ -78,9 +78,9 @@ If this does not output any rows (no agencies have more than one address), then 
 #### Pragmatic Lore
 Some lore based on years of experience creating, maintaining, and supporting databases:
 
-1.      One often needs to track history.  To do this one can add [Date Edited], [Edited by] (names can vary, of course) columns to every table.  And copy the row to a history table before updating it with new data.  Alternatively, one can add [Date Created], [Created by], [Date Edited], [Edited by], [Active Record] and keep the history in the primary table.  [Active Record] is a true/false value.
+1. One often needs to track history.  To do this one can add [Date Edited], [Edited by] (names can vary, of course) columns to every table.  And copy the row to a history table before updating it with new data.  Alternatively, one can add [Date Created], [Created by], [Date Edited], [Edited by], [Active Record] and keep the history in the primary table.  [Active Record] is a true/false value.
 
-2.      The standard of practice is to use numeric and intrinsically meaningless keys/foreign keys.  This allows the meaningful values to be updated in one place to instantly change things.  And selecting rows using numerical keys is fast.  The downside is one has to join many tables together to extract any meaningful data
+2. The standard of practice is to use numeric and intrinsically meaningless keys/foreign keys.  This allows the meaningful values to be updated in one place to instantly change things.  And selecting rows using numerical keys is fast.  The downside is one has to join many tables together to extract any meaningful data
  
 E.g.
            	select [Name] from [User]
