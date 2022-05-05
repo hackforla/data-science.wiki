@@ -12,17 +12,21 @@ SQL databases consist of tables of data (with rows [or records] and columns) whi
 
      select …(a list of columns) from …(one or more tables) where …(one or more conditions)
 
-
 #### SQL Select Statements
 I will describe these “select” statements here.  (There are also “update”, “delete”, and other statements).  Note that although there has been effort to standardize SQL since IBM formulated it for the DB2 database, different database engines support only parts of it, or variations not described here.
 
 The list of columns following “select” are given by column names separated by commas, or by expressions in the column names, optimally followed by “as …” to specify an alternate name they are to have in the resultant data rows.  The columns come from any of the “from” tables.  If a column name appears in more than one table, it must be preceded by “xxx.” (xxx = table name) to specify which table. 
-The From Clause
+
+#### The From Clause
 The “from” tables are listed as
-           	table, table, ..
+
+     table, table, ..
+
 and/or as
-           	[left/right/full] join table on ….(join conditions)
-The Where Clause
+
+     [left/right/full] join table on ….(join conditions)
+
+#### The Where Clause
 If simply comma separated, then the conditions following “where” need to specify how the rows of one table are to be selected with the rows of another table.  Conditions can look like
            	table1.column1 = table2.column2,
 where “=” can be replace by other operators such as “!=” or “>” or “>=”,. etc, or by
