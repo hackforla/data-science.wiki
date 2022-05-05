@@ -1,5 +1,4 @@
 # Data Engineering Tutorial
-Database Concepts
  
 ### Useful References
  
@@ -140,7 +139,7 @@ In practice I have used meaningful “keys” (e.g., [Role] in the [User] table 
  
 Running this program would connect to the database and create a table with columns, e.g..,
  
-     **Column Name**        **Data Type**       **Description**
+     Column Name        Data Type       Description
      _ID                int             Primary Key
      Name               varchar(32)     Text ID
      Name               varchar(128)   	Name
