@@ -3,7 +3,9 @@
 ### Useful References
  
 Star schema: https://en.wikipedia.org/wiki/Star_schema
+
 Normalization: https://en.wikipedia.org/wiki/Database_normalization
+
 ERD: See https://www.visual-paradigm.com/guide/data-modeling/what-is-entity-relationship-diagram/
  
 ### SQL Databases
