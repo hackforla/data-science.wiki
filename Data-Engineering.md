@@ -10,7 +10,7 @@ ERD: See https://www.visual-paradigm.com/guide/data-modeling/what-is-entity-rela
 ### SQL Databases
 SQL databases consist of tables of data (with rows [or records] and columns) which can be queried with syntax like
 
-select …(a list of columns) from …(one or more tables) where …(one or more conditions)
+     select …(a list of columns) from …(one or more tables) where …(one or more conditions)
 
 
 #### SQL Select Statements
