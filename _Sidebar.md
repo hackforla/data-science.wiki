@@ -3,7 +3,7 @@
 - [How to pitch us a project](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice#how-to-pitch-us-a-project)
 
 
-### Our Work
+### [Our Work](https://github.com/hackforla/data-science/wiki/Our-Work)
 * [Tutorials and Guides](https://github.com/hackforla/data-science/wiki/Our-Work#tutorials-and-guides)
 * [Completed projects](https://github.com/hackforla/data-science/wiki/Our-Work#completed-projects)
 * [Projects in process](https://github.com/hackforla/data-science/wiki/Our-Work#projects-in-process)
