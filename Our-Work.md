@@ -6,4 +6,11 @@ Our Work
 - LAANE Analysis
 
 ### Projects in process
+* SEIE Survey Analysis
+* 99 Neighborhood Council Websites Technologies Used Analysis
+* Hack for LA's service area Native Land Attribution Analysis and Visualization
+
+
+
+
 
