@@ -2,20 +2,18 @@
 - [Why you should pitch us a project](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice#why-you-should-pitch-us-a-project)
 - [How to pitch us a project](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice#how-to-pitch-us-a-project)
 
-https://github.com/hackforla/data-science/wiki/Our-Work#tutorials-and-guides
+
 ### Our Work
 * [Tutorials and Guides](https://github.com/hackforla/data-science/wiki/Our-Work#tutorials-and-guides)
 * [Completed projects](https://github.com/hackforla/data-science/wiki/Our-Work#completed-projects)
 * [Projects in process](https://github.com/hackforla/data-science/wiki/Our-Work#projects-in-process)
 
 ### Get Involved
-- How to volunteer with us
-- kind of work
- - support that volunteers get
-   - mentoring
-   - internship and job opportunities pipeline
-   - link to member highlights
-- Donate
+* [How to volunteer with us](https://github.com/hackforla/data-science/wiki/Get-Involved#how-to-volunteer-with-us)
+* Join Hack for LA
+* [What kind of work does the Data Science Community of Practice do?](https://github.com/hackforla/data-science/wiki/Get-Involved#what-kind-of-work-does-the-data-science-community-of-practice-do)
+* [Support that volunteers get](https://github.com/hackforla/data-science/wiki/Get-Involved#support-that-volunteers-get)
+* [Donate](https://github.com/hackforla/data-science/wiki/Get-Involved#donate)
 
 ### About us
 - about how we work
