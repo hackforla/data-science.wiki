@@ -8,7 +8,7 @@
 * [Completed projects](https://github.com/hackforla/data-science/wiki/Our-Work#completed-projects)
 * [Projects in process](https://github.com/hackforla/data-science/wiki/Our-Work#projects-in-process)
 
-### Get Involved
+### [Get Involved](https://github.com/hackforla/data-science/wiki/Get-Involved)
 * [How to volunteer with us](https://github.com/hackforla/data-science/wiki/Get-Involved#how-to-volunteer-with-us)
 * [What kind of work does the Data Science Community of Practice do?](https://github.com/hackforla/data-science/wiki/Get-Involved#what-kind-of-work-does-the-data-science-community-of-practice-do)
 * [Support that volunteers get](https://github.com/hackforla/data-science/wiki/Get-Involved#support-that-volunteers-get)
