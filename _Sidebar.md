@@ -14,7 +14,7 @@
 * [Support that volunteers get](https://github.com/hackforla/data-science/wiki/Get-Involved#support-that-volunteers-get)
 * [Donate](https://github.com/hackforla/data-science/wiki/Get-Involved#donate)
 
-### About us
+### [About us](https://github.com/hackforla/data-science/wiki/About-us)
 - about how we work
   - we provide team members to Hack for LA projects
   - we work on projects directly for external stakeholders
