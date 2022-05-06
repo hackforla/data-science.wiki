@@ -2,16 +2,8 @@ Welcome to the data-science wiki!  It's a work in progress.
 
 #### 🤝 [Partner with us](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice)
 #### 💻 [Our Work](https://github.com/hackforla/data-science/wiki/Our-Work)
-#### 🙋 [Get Involved]
-
-### Get Involved
-- How to volunteer with us
-- kind of work
- - support that volunteers get
-   - mentoring
-   - internship and job opportunities pipeline
-   - link to member highlights
-- Donate
+#### 🙋 [Get Involved](https://github.com/hackforla/data-science/wiki/Get-Involved)
+#### 🧑🏾‍🤝‍🧑🏼 [About Us]
 
 ### About us
 - about how we work
