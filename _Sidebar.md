@@ -1,6 +1,7 @@
 ### [Partner with us](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice)
-- How to pitch us a project 
-- Why you should pitch us a project
+- [Why you should pitch us a project](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice#why-you-should-pitch-us-a-project)
+- [How to pitch us a project](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice#how-to-pitch-us-a-project)
+
 
 ### Our Work
 - completed projects
