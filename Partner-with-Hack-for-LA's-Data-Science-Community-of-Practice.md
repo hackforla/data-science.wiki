@@ -1,4 +1,4 @@
-Partner with us
+# Partner with us
 
 ### Why you should pitch us a project
 Hack for LA's Data Science Community of Practice members have a wide variety of skills and deep experience in Civic Tech.  We generally don't charge to work on projects with civic value.
