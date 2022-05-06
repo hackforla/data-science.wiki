@@ -14,7 +14,7 @@
 - Bio: 
 - LinkedIn: https://www.linkedin.com/in/ryanmswan
 
-### Data Science
+### Product Manager
 - Bio:
 - LinkedIn: https://www.linkedin.com/in/akhaleghi
 
