@@ -1,8 +1,6 @@
 Welcome to the data-science wiki!  It's a work in progress.
 
-### [Partner with us](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice)
-- How to pitch us a project 
-- Why you should pitch us a project
+[Partner with us](https://github.com/hackforla/data-science/wiki/Partner-with-Hack-for-LA's-Data-Science-Community-of-Practice) | 
 
 ### Our Work
 - completed projects
