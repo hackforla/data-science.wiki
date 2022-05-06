@@ -15,12 +15,5 @@
 * [Donate](https://github.com/hackforla/data-science/wiki/Get-Involved#donate)
 
 ### [About us](https://github.com/hackforla/data-science/wiki/About-us)
-- about how we work
-  - we provide team members to Hack for LA projects
-  - we work on projects directly for external stakeholders
-- about the DS team
-  - Mentors
-  - PM
-  - Members
-    - member highlight (people who have gotten jobs or deepened their knowledge and their stories)
-  - with a link to joining us (get involved)
+* [How we work](https://github.com/hackforla/data-science/wiki/About-us#how-we-work)
+* [Our Data Science Community of Practice Team](https://github.com/hackforla/data-science/wiki/About-us#our-data-science-community-of-practice-team)
