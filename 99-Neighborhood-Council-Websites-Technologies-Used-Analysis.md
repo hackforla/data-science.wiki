@@ -20,7 +20,7 @@ Automate scrape job to run periodically.
 - 2021-08-09 Sophia ran a video tutorial session on scraping with Selenium and shared some starter code.  Next steps is for the person assigned to issue to parse the output into a usable format and save it as a file
 - 2021-08-30 Abe joined as the Cop PM and said he would get up to speed and then move the issue forward.
 - 2021-09-13 Rajinder assigned
-- Rajinder creates script and adds code to DS repository
+- Rajinder creates script for webscraping for all websites. It includes a dockerfile and produces a json file as its output.  He adds code to DS repository
 - Sofia helps Rajinder sort out the API rate limitation problem by having the script only hit the API once every 30 seconds.
 - Rajinder updates his person version of the script
 - Currently waiting for him to update DS repository with changes (in the meantime Ryan has saved the code from Rajinders repo, just in case).
