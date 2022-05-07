@@ -23,3 +23,40 @@ Automate scrape job to run periodically.
 
 ### Artifacts
 [OCS: Builtwith data on 99 NCs technologies](https://docs.google.com/spreadsheets/d/1gvlBd-tragQmT1oblX560-EWbDXYzrcqVDUhyIzHWa0/edit#gid=1851194011)
+
+
+
+### Resources/Instructions
+
+
+#### External Tools
+- Builtwith
+  - https://builtwith.com
+  - [builtwith API](https://api.builtwith.com/)
+    - API limitations: Some sites, are resistant to being crawled (WordPress, for instance https://atwatervillage.org/calendar/). So what we need is a list of all the sites that can't be put through the sitemap maker.  See notes about WordPress site crawling: https://community.funnelback.com/knowledge-base/implementation/Gather-And-Index/integration/crawl-wordpress-sites
+- Selenium
+  - [Selenium Scraping Tools - see branch](https://github.com/hackforla/data-science/tree/selenium) 
+- Docker
+
+#### Tutorial 
+- [Selenium/Docker, made by Sophia](https://drive.google.com/drive/folders/1t3AO2A8uOcKYrTGKuEzMLnsZPdPUo9Si)
+
+### Project input (data)
+- [Target Website List Here](https://docs.google.com/spreadsheets/d/1V5cOCwABGNsvp715EL-SIRklcknEJB-hj4Mtjl8zMpw/edit#gid=845441322) - this is one tab on a larger analysis workbook.
+
+### Project output
+- [ Data Science wiki, 99 NC project](https://github.com/hackforla/data-science/wiki/99-Neighborhood-Council-Websites-Technologies-Used-Analysis)
+- [Spreadsheet of Rajinder's script results](https://docs.google.com/spreadsheets/d/1gvlBd-tragQmT1oblX560-EWbDXYzrcqVDUhyIzHWa0/edit#gid=1851194011)
+#### Rajinder's code
+- [code on data-science repo with Rajinder's code](https://github.com/hackforla/data-science/tree/main/311-data/webscraping) - this will need to be moved to another directory.  It has nothing to do with 311.  Its a project for Open Community Survey
+- [Rajinder's personal repo](https://github.com/rajindermavi/Webscraping) - this seems to be updated more recently than the one on data-science.
+
+#### Related issues from OCS
+- https://github.com/hackforla/open-community-survey/issues/25
+
+---
+### Past Collaborators
+```@akibrhast, @ava li, @Sarah Williams, @wendywilhelm10 @rajindermavi @ShikaZzz  @JessicaFB @Poorvi Rao```
+
+### Current Collaborators
+```@kalyaniraman, @akhaleghi, @ryanswan @salice```
