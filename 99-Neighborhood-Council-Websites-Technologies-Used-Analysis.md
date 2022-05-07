@@ -52,7 +52,8 @@ Automate scrape job to run periodically.
 - [Rajinder's personal repo](https://github.com/rajindermavi/Webscraping) - this seems to be updated more recently than the one on data-science.
 
 #### Related issues from OCS
-- https://github.com/hackforla/open-community-survey/issues/25
+- [NC data scraping task for web technologies](https://github.com/hackforla/open-community-survey/issues/25)
+- [Conduct analysis of 99 NC website technologies](https://github.com/hackforla/open-community-survey/issues/52)
 
 ---
 ### Past Collaborators
