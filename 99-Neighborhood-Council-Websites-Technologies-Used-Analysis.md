@@ -7,7 +7,7 @@ Automate scrape job to run periodically.
 ### Requirements
 * Be able to run script on demand
 * Gather the following information
-  * Name of Tech on each NC site
+  * Name of Tech on each NC site (their entire site, not just the homepage)
   * URL of Tech
   * Category of Tech
 #### Nice to have (if not provided, we can do it ourselves with data above)
