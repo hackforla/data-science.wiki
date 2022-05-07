@@ -55,10 +55,12 @@ Automate scrape job to run periodically.
 - [code on data-science repo with Rajinder's code](https://github.com/hackforla/data-science/tree/main/311-data/webscraping) - this will need to be moved to another directory.  It has nothing to do with 311.  Its a project for Open Community Survey
 - [Rajinder's personal repo](https://github.com/rajindermavi/Webscraping) - this seems to be updated more recently than the one on data-science.
 
-#### Related issues from OCS
+#### Related issues
+##### Open Community Survey
 - [NC data scraping task for web technologies open-community-survey/#25](https://github.com/hackforla/open-community-survey/issues/25)
 - [Conduct analysis of 99 NC website technologies open-community-survey/#52](https://github.com/hackforla/open-community-survey/issues/52)
-
+##### Data Science Community of Practice
+- [Builtwith API Project data-science/#44](https://github.com/hackforla/data-science/issues/44)
 ---
 ### Past Collaborators
 ```@akibrhast, @ava li, @Sarah Williams, @wendywilhelm10 @rajindermavi @ShikaZzz  @JessicaFB @Poorvi Rao```
