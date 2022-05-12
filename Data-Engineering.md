@@ -80,9 +80,7 @@ SQL databases have relationships between tables which are implicitly specified i
 implies that the (typically numeric) column [Role ID] in [User] specifies the value of [_ID] in [Role] for the role that corresponds to the user.  There is syntax to specify, at the database design level, that this is so: that [Role ID] is a “foreign key” relating [User] to [Role] and [_ID] is the primary key in [Role] referenced by that foreign key.  By specifying it at the database design level, a good SQL database engine can enforce this relationship, i.e., throw an error if ever [Role ID] does not point to a valid [_ID].  Databases which support these declarations of relationship are said to have “referential integrity”.
 
 #### Schema and Entity-Relation Diagrams
-A database schema is the list of all tables and columns and relationships and is often shown visually in an entity relationship diagram (ERD).  Example:
- 
-The boxes are tables, and the list in each box is the name and data type for each column.  The lines between the boxes are the referential integrity between the tables.  The end of the line with forking is where multiple rows of data typically match a single row in the table at the other end of the line (this is called “many to one” or “one to many” relationship).  Thus, in our example above, many users have a single role, so the relationship between user and role is many to one.  The many table has the foreign key, the one table has the referenced primary key.
+A database schema is the list of all tables and columns and relationships and is often shown visually in an entity relationship diagram (ERD).  In an ERD, the boxes are tables, and the list in each box is the name and data type for each column.  The lines between the boxes are the referential integrity between the tables.  The end of the line with forking is where multiple rows of data typically match a single row in the table at the other end of the line (this is called “many to one” or “one to many” relationship). 
 
 #### Star Databases and Normalized Databases
 Here are two common database structures (related to each other):
