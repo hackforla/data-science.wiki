@@ -28,6 +28,7 @@ Automate scrape job to run periodically.
 
 ### Artifacts
 [OCS: Builtwith data on 99 NCs technologies](https://docs.google.com/spreadsheets/d/1gvlBd-tragQmT1oblX560-EWbDXYzrcqVDUhyIzHWa0/edit#gid=1851194011)
+
 [Updated spreadsheet, OCS: Builtwith tech_table](https://docs.google.com/spreadsheets/d/1IDpVrv6kr06nvbr3nI09933gFdePukhvB5J39XruwAA/edit#gid=151164025)
 
 
