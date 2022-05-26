@@ -24,10 +24,11 @@ Automate scrape job to run periodically.
 - Sofia helps Rajinder sort out the API rate limitation problem by having the script only hit the API once every 30 seconds.
 - Rajinder updates his person version of the script
 - Currently waiting for him to update DS repository with changes (in the meantime Ryan has saved the code from Rajinders repo, just in case).
+- Willa updated Rajinder's script to also include tech URL and tech category
 
 ### Artifacts
 [OCS: Builtwith data on 99 NCs technologies](https://docs.google.com/spreadsheets/d/1gvlBd-tragQmT1oblX560-EWbDXYzrcqVDUhyIzHWa0/edit#gid=1851194011)
-
+[Updated spreadsheet, OCS: Builtwith tech_table](https://docs.google.com/spreadsheets/d/1IDpVrv6kr06nvbr3nI09933gFdePukhvB5J39XruwAA/edit#gid=151164025)
 
 
 ### Resources/Instructions
@@ -51,6 +52,8 @@ Automate scrape job to run periodically.
 ### Project output
 - [ Data Science wiki, 99 NC project](https://github.com/hackforla/data-science/wiki/99-Neighborhood-Council-Websites-Technologies-Used-Analysis)
 - [Spreadsheet of Rajinder's script results](https://docs.google.com/spreadsheets/d/1gvlBd-tragQmT1oblX560-EWbDXYzrcqVDUhyIzHWa0/edit#gid=1851194011)
+- [Spreadsheet of updated script results](https://docs.google.com/spreadsheets/d/1IDpVrv6kr06nvbr3nI09933gFdePukhvB5J39XruwAA/edit#gid=151164025)
+
 #### Rajinder's code
 - [code on data-science repo with Rajinder's code](https://github.com/hackforla/data-science/tree/main/311-data/webscraping) - this will need to be moved to another directory.  It has nothing to do with 311.  Its a project for Open Community Survey
 - [Rajinder's personal repo](https://github.com/rajindermavi/Webscraping) - this seems to be updated more recently than the one on data-science.
