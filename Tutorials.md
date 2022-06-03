@@ -4,6 +4,7 @@ Resources are arranged in a roughly hierarchical order with the most important c
 
 ## Beginner Tutorials
 - [Introduction to Programming with Python](https://github.com/hackforla/data-science/wiki/Introduction-to-Programming-with-Python)
+- [Introduction to Command Line, Git and GitHub](https://github.com/hackforla/data-science/wiki/Introduction-to-Commandline,-Git-and-Github)
 - [Data Analysis With Python](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python/): Pandas, Jupyter, EDA
 - [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
 - [Data Visualization](https://github.com/hackforla/data-science/wiki/Data-Visualization): Pandas, Seaborn, Matplotlib, Tableau
