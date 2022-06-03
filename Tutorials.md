@@ -3,6 +3,7 @@ This is a space for curated resources that are important for doing data science 
 Resources are arranged in a roughly hierarchical order with the most important core competencies listed first.
 
 ## Beginner Tutorials
+- [Introduction to Programming with Python](https://github.com/hackforla/data-science/wiki/Introduction-to-Programming-with-Python)
 - [Data Analysis With Python](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python/): Pandas, Jupyter, EDA
 - [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
 - [Data Visualization](https://github.com/hackforla/data-science/wiki/Data-Visualization): Pandas, Seaborn, Matplotlib, Tableau
