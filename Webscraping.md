@@ -2,13 +2,13 @@
 
 ## Breaking Down Web Scraping
 
-Scraping data from the web requires you to do three basic steps.
+Scraping data from the web requires three steps:
 
-1. Load the site
-2. Locate the data
-3. Save the data
+1. Loading the site
+2. Locating the data
+3. Saving the data
 
-There are lots of automation tools available to you that will do some or all of these steps for you. Many of them are pretty simple. But depending on how complex the websites are that you wish to scrape, and depending on how specific your needs for the data are, you may need the more advanced options.
+There are lots of automation tools that will do some or all of these steps for you. Some are simple. But depending on how complex the websites are that you wish to scrape, and depending on how specific your needs for the data are, you may need the more advanced options.
 
 For that reason, this is not a step-by-step tutorial. Rather, this is a launching pad, with links and resources to tools that you can use to automate different steps in the web-scraping process.
 
