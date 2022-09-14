@@ -12,7 +12,7 @@ Resources are arranged in a roughly hierarchical order with the most important c
 
 ## Intermediate Specialization
 - [Docker](https://github.com/hackforla/data-science/wiki/Docker): installation (potential standalone guide), building containers, running python from within a container
-- [Webscraping](https://github.com/hackforla/data-science/wiki/Webscraping):  Python (Selenium, BeautifulSoup, Requests), Using APIs
+- [Webscraping](https://github.com/hackforla/data-science/wiki/Webscraping): simple webapps and javascript for basic applications, python packages (Selenium, Beautiful Soup, Scrapy) for fully automated webscraping.
 - [Text Analysis](https://github.com/hackforla/data-science/wiki/Text-Analysis): nltk, SpaCy
 - [Geospatial Data Analysis](https://github.com/hackforla/data-science/wiki/Geospatial-Data-Analysis): GeoPandas, QGIS/ArcGIS
 - [Data Ops](https://github.com/hackforla/data-science/wiki/Data-Ops): EC2, Lambda, RDS, Athena/Hive, Flask
