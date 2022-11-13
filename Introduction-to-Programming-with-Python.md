@@ -42,11 +42,13 @@ Learn python through small practical projects that might reduce the tedium in yo
 [How to Think Like a Computer Scientist](http://interactivepython.org/runestone/static/thinkcspy/index.html)
 An equally good book and allows you to use python right in your browser.
 
-### Lessons 
+### Lessons & Exercises
 Open the file 01 in the destination directory and follow instructions
 - [Lesson 1](https://github.com/ndanielsen/intro-python/tree/master/class_one)
 - [Lesson 2](https://github.com/ndanielsen/intro-python/tree/master/class_two)
 - [Lesson 3](https://github.com/ndanielsen/intro-python/tree/master/class_three)
+
+Open any of the .py files for the lesson instructions
 - [Exercises](https://github.com/ndanielsen/intro-python/tree/master/exercises)
 
 ---
