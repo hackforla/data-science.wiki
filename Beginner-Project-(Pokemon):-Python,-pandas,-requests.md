@@ -35,7 +35,8 @@ Questions:
 
 Extra Credit:
 
-Come up with you own question and answer it! 
+Come up with you own question and answer it! (maybe something about stats?)
+
 
 ### Help
 
