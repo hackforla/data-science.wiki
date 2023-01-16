@@ -9,6 +9,7 @@ Resources are arranged in a roughly hierarchical order with the most important c
 - [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
 - [Data Visualization](https://github.com/hackforla/data-science/wiki/Data-Visualization): Pandas, Seaborn, Matplotlib, Tableau
 - [Data Engineering](https://github.com/hackforla/data-science/wiki/Data-Engineering): SQL, NoSQL
+- [Beginner Project (Pokemon)](https://github.com/hackforla/data-science/wiki/Beginner-Project-(Pokemon)): Pandas, requests
 
 ## Intermediate Specialization
 - [Docker](https://github.com/hackforla/data-science/wiki/Docker): installation (potential standalone guide), building containers, running python from within a container
