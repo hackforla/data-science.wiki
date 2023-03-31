@@ -55,7 +55,7 @@ Once you have your data organized there are a number of options for doing data p
 
 ---
 ### Issues used in the creation of this page
-(Some of these issues may be closed or open/in progress.)
+[#143](https://github.com/hackforla/data-science/issues/143)
 
 ### Contributors
 Ryan Swan
