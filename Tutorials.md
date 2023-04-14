@@ -17,7 +17,7 @@ Resources are arranged in a roughly hierarchical order with the most important c
 - [Text Analysis](https://github.com/hackforla/data-science/wiki/Text-Analysis): nltk, SpaCy
 - [Geospatial Data Analysis](https://github.com/hackforla/data-science/wiki/Geospatial-Data-Analysis): GeoPandas, QGIS/ArcGIS
 - [Data Ops](https://github.com/hackforla/data-science/wiki/Data-Ops): EC2, Lambda, RDS, Athena/Hive, Flask
-- [Data Transformations](data-transformations)
+- [Data Transformations](data-transformations) with SQL and Python
 
 ## Advanced Specialization
 - [Stats](https://github.com/hackforla/data-science/wiki/Almighty-Statistics): Logistic/Linear Regression, Experimental Design, Significance Testing, Bayesian Analysis
