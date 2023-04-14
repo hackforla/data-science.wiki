@@ -11,6 +11,10 @@ Resources are arranged in a roughly hierarchical order with the most important c
 - [Data Engineering](https://github.com/hackforla/data-science/wiki/Data-Engineering): SQL, NoSQL
 - [Beginner Project (Pokemon)](https://github.com/hackforla/data-science/wiki/Beginner-Project-(Pokemon)): Pandas, requests
 
+### Where to practice SQL Queries
+- https://sqlzoo.net/wiki/SQL_Tutorial
+- https://mystery.knightlab.com/
+
 ## Intermediate Specialization
 - [Docker](https://github.com/hackforla/data-science/wiki/Docker): installation (potential standalone guide), building containers, running python from within a container
 - [Webscraping](https://github.com/hackforla/data-science/wiki/Webscraping): simple webapps and javascript for basic applications, python packages (Selenium, Beautiful Soup, Scrapy) for fully automated webscraping.
