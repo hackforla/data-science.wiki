@@ -13,6 +13,11 @@ SQL databases consist of tables of data (with rows [or records] and columns) whi
 
      select …(a list of columns) from …(one or more tables) where …(one or more conditions)
 
+
+### Where to practice SQL Queries
+- https://sqlzoo.net/wiki/SQL_Tutorial
+- https://mystery.knightlab.com/
+
 #### SQL Select Statements
 I will describe these “select” statements here.  (There are also “update”, “delete”, and other statements).  Note that although there has been effort to standardize SQL since IBM formulated it for the DB2 database, different database engines support only parts of it, or variations not described here.
 
