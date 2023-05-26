@@ -30,4 +30,4 @@ As for github, we will introduce you to the purpose of github and demonstrate wh
 
 - Install a code editor such as: [atom](https://atom.io/), [sublime text](https://www.sublimetext.com/3), [vs code](https://code.visualstudio.com/)
 
-ADD ADDITIONAL CONTENT FROM MATERIALS FOLDER. [SOURCE FILES HERE](https://github.com/hackforla/intro-cli-git-github)
+You can find the workshop in the materials folder [HERE](https://github.com/hackforla/intro-cli-git-github)
