@@ -36,6 +36,18 @@ EDA is very personalized and is really all about learning to think deeply about 
 * [Another YouTube EDA Example](https://www.youtube.com/watch?v=-o3AxdVcUtQ)
 * [Kaggle EDA Example](https://www.kaggle.com/kashnitsky/topic-1-exploratory-data-analysis-with-pandas) One example of an EDA process with executable code. There are MANY notebooks on Kaggle that involve an EDA, it's a good idea to google around and see how other people have approached the thought process.
 
+#### Useful Methods and Attributes of Pandas DataFrame (df) Type:
+
+df.head() returns first rows of dataframe. 
+
+df.info() summarizes dataframe.  
+
+df.describe() returns descriptive statistics of dataframe (mean, median, Q1, Q3). 
+
+df.shape returns tuple with shape of dataframe (ex: (2,3) for a dataframe with 2 rows and 3 columns). 
+
+df.size returns number of cells in dataframe. 
+
 ### Numpy
 
 [NumPy](https://numpy.org/) is the library that underlies most Python data tools. It is more granular and allows many optimized mathematical operations for working with large arrays. It is especially useful for performing linear algebra operations like matrix multiplies, which are ubiquitous in machine learning and deep learning. Pandas is based on NumPy, and many of its data structures and operations act the way they do because they are built on top of NumPy's code and philosophy. For a deeper understanding of how to manipulate data, a working knowledge of NumPy can be very powerful.
