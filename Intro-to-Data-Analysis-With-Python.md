@@ -36,7 +36,7 @@ EDA is very personalized and is really all about learning to think deeply about 
 * [Another YouTube EDA Example](https://www.youtube.com/watch?v=-o3AxdVcUtQ)
 * [Kaggle EDA Example](https://www.kaggle.com/kashnitsky/topic-1-exploratory-data-analysis-with-pandas) One example of an EDA process with executable code. There are MANY notebooks on Kaggle that involve an EDA, it's a good idea to google around and see how other people have approached the thought process.
 
-#### Useful Methods and Attributes of Pandas DataFrame (df) Type:
+#### Useful EDA [Methods] and [Attributes] of Pandas DataFrame (df) Type:
 
 df.head() returns first rows of dataframe. 
 
