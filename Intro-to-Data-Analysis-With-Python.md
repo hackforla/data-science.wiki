@@ -39,6 +39,7 @@ EDA is very personalized and is really all about learning to think deeply about 
 #### Useful EDA Methods and Attributes of Pandas DataFrame (df) Type:
 
 *Attribute: A value associated with an object or class which is referenced by name using dot notation.
+
 *Method: A function that belongs to a class and typically performs an action or operation. 
 
 df.head() returns first rows of dataframe. 
