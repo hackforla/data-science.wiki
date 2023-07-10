@@ -8,6 +8,13 @@ Data tools in Python can allow you to create organized sets of operations called
 
 This tutorial assumes that you have knowledge of package managers in python like `conda` and `pip` and a basic understanding of working in Python (how to write if/else/while statements, assign variables, etc) and at least a passing familiarity with the most commonly used tools in its associated [standard library](https://docs.python.org/3/library/).
 
+### Jupyter Notebooks
+
+[Jupyter Notebooks](https://jupyter.org/) are a useful interface for doing data analysis. Most practitioners of Pandas use Jupyter at least a little bit since the two tools are very well integrated and it makes things look pretty nice and makes live coding a much cleaner exercise. 
+
+* [Jupyter Install Tutorial](https://jupyter.org/install) How to install and get started with Jupyter
+* [Jupyter Notebook Tutorial](https://www.dataquest.io/blog/jupyter-notebook-tutorial/) An overview of how to use the high level interface and keybindings for Jupyter notebooks.
+
 ## Resources
 
 ### Pandas
@@ -17,13 +24,6 @@ This tutorial assumes that you have knowledge of package managers in python like
 * [Official Pandas Tutorial](https://pandas.pydata.org/docs/user_guide/10min.html) Up to date and well maintained tutorial focused on getting you up to speed and running quickly
 * [Daniel Chen Pandas Tutorial](https://www.youtube.com/watch?v=5rNu16O3YNE) Good in-depth video walkthrough showing a full data analysis with explanations
 * [Brandon Rhodes Pandas Tutorial](https://www.youtube.com/watch?v=5JnMutdy6Fw) Considered by many people the definitive intro to pandas. Be aware that some small changes have happened to the way pandas works since this was filmed, so you may need to google if the code examples don't work exactly as shown.
-
-### Jupyter Notebooks
-
-[Jupyter Notebooks](https://jupyter.org/) are a useful interface for doing data analysis. Most practitioners of Pandas use Jupyter at least a little bit since the two tools are very well integrated and it makes things look pretty nice and makes live coding a much cleaner exercise. 
-
-* [Jupyter Install Tutorial](https://jupyter.org/install) How to install and get started with Jupyter
-* [Jupyter Notebook Tutorial](https://www.dataquest.io/blog/jupyter-notebook-tutorial/) An overview of how to use the high level interface and keybindings for Jupyter notebooks.
 
 ### Exploratory Data Analysis (EDA)
 
