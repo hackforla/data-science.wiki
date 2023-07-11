@@ -15,6 +15,8 @@ This tutorial assumes that you have knowledge of package managers in python like
 * [Jupyter Install Tutorial](https://jupyter.org/install) How to install and get started with Jupyter
 * [Jupyter Notebook Tutorial](https://www.dataquest.io/blog/jupyter-notebook-tutorial/) An overview of how to use the high level interface and keybindings for Jupyter notebooks.
 
+### [Importing Data in Python](https://towardsdatascience.com/an-overview-of-importing-data-in-python-ac6aa46e0889)
+
 ## Resources
 
 ### Pandas
@@ -35,6 +37,11 @@ EDA is very personalized and is really all about learning to think deeply about 
 * [YouTube EDA Example](https://www.youtube.com/watch?v=5NcbVYhQJvw) A quick investigation of a dataset.
 * [Another YouTube EDA Example](https://www.youtube.com/watch?v=-o3AxdVcUtQ)
 * [Kaggle EDA Example](https://www.kaggle.com/kashnitsky/topic-1-exploratory-data-analysis-with-pandas) One example of an EDA process with executable code. There are MANY notebooks on Kaggle that involve an EDA, it's a good idea to google around and see how other people have approached the thought process.
+
+Loading Data to Pandas DataFrame:
+
+import pandas as pd
+pd.read_csv('#name of csv filepath')
 
 #### Useful EDA Methods and Attributes of Pandas DataFrame (df) Type:
 
