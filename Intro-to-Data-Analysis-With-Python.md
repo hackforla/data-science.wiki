@@ -41,6 +41,7 @@ EDA is very personalized and is really all about learning to think deeply about 
 #### Loading Data to Pandas DataFrame:
 
 import pandas as pd
+
 pd.read_csv('#name of csv filepath')
 
 #### Useful EDA Methods and Attributes of Pandas DataFrame (df) Type:
