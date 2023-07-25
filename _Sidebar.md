@@ -13,6 +13,7 @@
 * [What kind of work does the Data Science Community of Practice do?](https://github.com/hackforla/data-science/wiki/Get-Involved#what-kind-of-work-does-the-data-science-community-of-practice-do)
 * [Support that volunteers get](https://github.com/hackforla/data-science/wiki/Get-Involved#support-that-volunteers-get)
 * [Donate](https://github.com/hackforla/data-science/wiki/Get-Involved#donate)
+* [Calendar of Events](https://github.com/hackforla/data-science/wiki/Calendar-of-Events)
 
 ### [About us](https://github.com/hackforla/data-science/wiki/About-us)
 * [How we work](https://github.com/hackforla/data-science/wiki/About-us#how-we-work)
