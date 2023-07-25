@@ -1,5 +1,6 @@
 # Calendar of Data Science and Tech Events of Interest
-# Upcoming Events
+_All times listed are Pacific Time Zone_
+# Upcoming Events 
 
 ### Civic Tech Happy Hour
 **Th July 27, 2023 5:00 PM - 7:00 PM | Angel City Brewery (216 South Alameda Street Los Angeles, CA 90012)**
@@ -13,6 +14,12 @@ Data Con LA is the largest data conference in Southern California. The City of L
 More information [here](https://www.dataconla.com/)
 
 **Note: General admission is $75 but is waived for volunteers. Apply to volunteer [here](https://docs.google.com/forms/d/e/1FAIpQLSezAgfAbFC95sn-5gBj6M8vAEeLuUxiMaigcT3ncnL1RNAyxQ/viewform)**
+
+### Out in Tech Career Talks
+**Wed Aug 30, 2023 10 AM - 12:30 PM | Virtual**
+Looking for your next job? This August, meet 20+ companies currently hiring engineers, product managers, UX-UI designers, and more.
+Out in Tech is the world’s largest non-profit community of LGBTQ+ tech leaders. We create opportunities for our 50,000 members to advance their careers, grow their networks, and leverage tech for social change.
+More information [here](https://outintech.com/event/out-in-tech-career-talks-✨-8/)
 
 ### Grace Hopper Celebration 2023
 **Tue Sep 26, 2023 to Fri Sep 29, 2023 | Orlando, FL and Virtual**
