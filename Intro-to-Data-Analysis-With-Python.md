@@ -10,7 +10,11 @@ This tutorial will begin with a brief guide to [loading datasets into Python](#1
 
 This tutorial assumes that you have knowledge of package managers in python like `conda` and `pip` and a basic understanding of working in Python (how to write if/else/while statements, assign variables, etc) and at least a passing familiarity with the most commonly used tools in its associated [standard library](https://docs.python.org/3/library/).
 
-### Jupyter Notebooks (optional integrated development environment (IDE))
+### - NumPy Library
+
+### - Pandas Library
+
+### - Jupyter Notebooks (optional integrated development environment (IDE))
 
 [Jupyter Notebooks](https://jupyter.org/) are a useful interface for doing data analysis. Most practitioners of Pandas use Jupyter at least a little bit since the two tools are very well integrated and it makes things look pretty nice and makes live coding a much cleaner exercise. 
 
