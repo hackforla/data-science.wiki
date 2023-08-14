@@ -33,7 +33,7 @@ import pandas as pd
 
 pd.read_csv('#name of csv filepath')
 
-### [Importing Data in Python](https://towardsdatascience.com/an-overview-of-importing-data-in-python-ac6aa46e0889)
+[**Other ways to import data to Python**](https://towardsdatascience.com/an-overview-of-importing-data-in-python-ac6aa46e0889)
 
 ## 2: Exploratory Data Analysis
 ### Exploratory Data Analysis (EDA)
@@ -47,17 +47,11 @@ EDA is very personalized and is really all about learning to think deeply about 
 * [Another YouTube EDA Example](https://www.youtube.com/watch?v=-o3AxdVcUtQ)
 * [Kaggle EDA Example](https://www.kaggle.com/kashnitsky/topic-1-exploratory-data-analysis-with-pandas) One example of an EDA process with executable code. There are MANY notebooks on Kaggle that involve an EDA, it's a good idea to google around and see how other people have approached the thought process.
 
-#### Loading Data to Pandas DataFrame:
-
-import pandas as pd
-
-pd.read_csv('#name of csv filepath')
-
 #### Useful EDA Methods and Attributes of Pandas DataFrame (df) Type:
 
-*Attribute: A value associated with an object or class which is referenced by name using dot notation.
+* Attribute: A value associated with an object or class which is referenced by name using dot notation.
 
-*Method: A function that belongs to a class and typically performs an action or operation. 
+* Method: A function that belongs to a class and typically performs an action or operation. 
 
 df.head() returns first rows of dataframe. 
 
@@ -68,6 +62,9 @@ df.describe() returns descriptive statistics of dataframe (mean, median, Q1, Q3)
 df.shape returns tuple with shape of dataframe (ex: (2,3) for a dataframe with 2 rows and 3 columns). 
 
 df.size returns number of cells in dataframe. 
+
+> [!NOTE]
+> "df" should be replaced with the name of your data frame. For example, turtles.shape if the name of my data frame is turtles.
 
 ## 3: Cleaning/Modifying Data
 
