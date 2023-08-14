@@ -24,16 +24,6 @@ This tutorial assumes that you have knowledge of package managers in python like
 ## 1: Loading Data into Python
 ### [Importing Data in Python](https://towardsdatascience.com/an-overview-of-importing-data-in-python-ac6aa46e0889)
 
-## Resources
-
-### Pandas
-
-[Pandas](https://pandas.pydata.org/) is the workhorse of Python data analysis. Its dataframe data structure makes available a huge variety of tools. In addition Pandas is supported by a great variety of packages in Python for specialized data analysis and machine learning, which makes it a valuable core competency.
-
-* [Official Pandas Tutorial](https://pandas.pydata.org/docs/user_guide/10min.html) Up to date and well maintained tutorial focused on getting you up to speed and running quickly
-* [Daniel Chen Pandas Tutorial](https://www.youtube.com/watch?v=5rNu16O3YNE) Good in-depth video walkthrough showing a full data analysis with explanations
-* [Brandon Rhodes Pandas Tutorial](https://www.youtube.com/watch?v=5JnMutdy6Fw) Considered by many people the definitive intro to pandas. Be aware that some small changes have happened to the way pandas works since this was filmed, so you may need to google if the code examples don't work exactly as shown.
-
 ## 2: Exploratory Data Analysis
 ### Exploratory Data Analysis (EDA)
 
@@ -70,6 +60,9 @@ df.size returns number of cells in dataframe.
 
 ## 3: Cleaning/Modifying Data
 
+
+## Resources 
+
 ### Numpy
 
 [NumPy](https://numpy.org/) is the library that underlies most Python data tools. It is more granular and allows many optimized mathematical operations for working with large arrays. It is especially useful for performing linear algebra operations like matrix multiplies, which are ubiquitous in machine learning and deep learning. Pandas is based on NumPy, and many of its data structures and operations act the way they do because they are built on top of NumPy's code and philosophy. For a deeper understanding of how to manipulate data, a working knowledge of NumPy can be very powerful.
@@ -78,6 +71,14 @@ df.size returns number of cells in dataframe.
 * [NumPy Illustrated](https://betterprogramming.pub/numpy-illustrated-the-visual-guide-to-numpy-3b1d4976de1d) Graphical guide to NumPy with some good visualized explanations of how things work.
 * [NumPy For Your Grandma](https://www.youtube.com/playlist?list=PL9oKUrtC4VP6gDp1Vq3BzfViO0TWgR0vR) From scratch tutorial covering the fundamental NumPy operations and data structures.
 * [FreeCodeCamp Tutorial](https://www.youtube.com/watch?v=QUT1VHiLmmI&t=1s) Video covering high level operations in NumPy and using Numpy data structures.
+
+### Pandas
+
+[Pandas](https://pandas.pydata.org/) is the workhorse of Python data analysis. Its dataframe data structure makes available a huge variety of tools. In addition Pandas is supported by a great variety of packages in Python for specialized data analysis and machine learning, which makes it a valuable core competency.
+
+* [Official Pandas Tutorial](https://pandas.pydata.org/docs/user_guide/10min.html) Up to date and well maintained tutorial focused on getting you up to speed and running quickly
+* [Daniel Chen Pandas Tutorial](https://www.youtube.com/watch?v=5rNu16O3YNE) Good in-depth video walkthrough showing a full data analysis with explanations
+* [Brandon Rhodes Pandas Tutorial](https://www.youtube.com/watch?v=5JnMutdy6Fw) Considered by many people the definitive intro to pandas. Be aware that some small changes have happened to the way pandas works since this was filmed, so you may need to google if the code examples don't work exactly as shown.
 
 ### Specialized Statistics Libraries
 
