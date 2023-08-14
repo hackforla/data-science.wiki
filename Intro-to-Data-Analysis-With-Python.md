@@ -63,8 +63,8 @@ df.shape returns tuple with shape of dataframe (ex: (2,3) for a dataframe with 2
 
 df.size returns number of cells in dataframe. 
 
-> [!NOTE]
-> "df" should be replaced with the name of your data frame. For example, turtles.shape if the name of my data frame is turtles.
+>**Note:**   
+>"df" should be replaced with the name of your data frame. For example, turtles.shape if the name of my data frame is turtles.
 
 ## 3: Cleaning/Modifying Data
 
