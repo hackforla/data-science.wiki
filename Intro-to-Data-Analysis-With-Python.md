@@ -4,6 +4,8 @@ In the wild data is dirty and data is often disorganized. In order to make a res
 
 Data tools in Python can allow you to create organized sets of operations called "data pipelines" to start from nothing and assemble and clean data to arrive at a dataset you can actually use.
 
+This tutorial will begin with a brief guide to loading datasets into Python, followed by an introduction to exploratory data analysis, and conclude with steps to clean and modify data. After this tutorial, you should be prepared to clean and manipulate raw datasets. 
+
 #### 1: Loading Data into Python
 #### 2: Exploratory Data Analysis
 #### 3: Cleaning/Modifying Data
