@@ -6,10 +6,6 @@ Data tools in Python can allow you to create organized sets of operations called
 
 This tutorial will begin with a brief guide to [loading datasets into Python](, followed by an introduction to exploratory data analysis, and conclude with steps to clean and modify data. After this tutorial, you should be prepared to clean and manipulate raw datasets. 
 
-#### 1: Loading Data into Python
-#### 2: Exploratory Data Analysis
-#### 3: Cleaning/Modifying Data
-
 ## Prerequisites
 
 This tutorial assumes that you have knowledge of package managers in python like `conda` and `pip` and a basic understanding of working in Python (how to write if/else/while statements, assign variables, etc) and at least a passing familiarity with the most commonly used tools in its associated [standard library](https://docs.python.org/3/library/).
@@ -21,6 +17,7 @@ This tutorial assumes that you have knowledge of package managers in python like
 * [Jupyter Install Tutorial](https://jupyter.org/install) How to install and get started with Jupyter
 * [Jupyter Notebook Tutorial](https://www.dataquest.io/blog/jupyter-notebook-tutorial/) An overview of how to use the high level interface and keybindings for Jupyter notebooks.
 
+#### 1: Loading Data into Python
 ### [Importing Data in Python](https://towardsdatascience.com/an-overview-of-importing-data-in-python-ac6aa46e0889)
 
 ## Resources
@@ -33,6 +30,7 @@ This tutorial assumes that you have knowledge of package managers in python like
 * [Daniel Chen Pandas Tutorial](https://www.youtube.com/watch?v=5rNu16O3YNE) Good in-depth video walkthrough showing a full data analysis with explanations
 * [Brandon Rhodes Pandas Tutorial](https://www.youtube.com/watch?v=5JnMutdy6Fw) Considered by many people the definitive intro to pandas. Be aware that some small changes have happened to the way pandas works since this was filmed, so you may need to google if the code examples don't work exactly as shown.
 
+#### 2: Exploratory Data Analysis
 ### Exploratory Data Analysis (EDA)
 
 EDA is the process of investigating a new dataset and cataloguing its features. Broadly it's the process of getting to know your data, getting it in the right format, and identifying any inconsistencies it might have. EDA should always be your first step when you get a new dataset, even if it's brief. Otherwise your conclusions may not mean what you think they do.
@@ -65,6 +63,8 @@ df.describe() returns descriptive statistics of dataframe (mean, median, Q1, Q3)
 df.shape returns tuple with shape of dataframe (ex: (2,3) for a dataframe with 2 rows and 3 columns). 
 
 df.size returns number of cells in dataframe. 
+
+#### 3: Cleaning/Modifying Data
 
 ### Numpy
 
