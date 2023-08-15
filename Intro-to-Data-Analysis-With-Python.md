@@ -36,7 +36,6 @@ pd.read_csv('#name of csv filepath')
 [**Other ways to import data to Python**](https://towardsdatascience.com/an-overview-of-importing-data-in-python-ac6aa46e0889)
 
 ## 2: Exploratory Data Analysis
-### Exploratory Data Analysis (EDA)
 
 EDA is the process of investigating a new dataset and cataloguing its features. Broadly it's the process of getting to know your data, getting it in the right format, and identifying any inconsistencies it might have. EDA should always be your first step when you get a new dataset, even if it's brief. Otherwise your conclusions may not mean what you think they do.
 
