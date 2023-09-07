@@ -4,6 +4,7 @@
 
 ### Completed projects
 - LAANE Analysis
+- [Boop](boop)
 
 ### Projects in process
 * SEIE Survey Analysis
