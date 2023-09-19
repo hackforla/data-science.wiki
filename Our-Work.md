@@ -3,7 +3,7 @@
 ### [Tutorials](https://github.com/hackforla/data-science/wiki/Tutorials) and Guides
 
 ### Completed projects
-- LAANE Analysis
+- [LAANE Analysis Project Summary](https://github.com/hackforla/data-science/wiki/LAANE-Analysis-Project-Summary)
 
 ### Projects in process
 * SEIE Survey Analysis
