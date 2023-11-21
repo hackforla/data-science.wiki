@@ -90,6 +90,8 @@ If you need to reverse the base64 encoding to get the original content in the JS
 
 ### What is it and how to create it
 
+.env files are basically text files that contain 
+
 
 ### How to use .env files with Jupyter Notebooks
 
