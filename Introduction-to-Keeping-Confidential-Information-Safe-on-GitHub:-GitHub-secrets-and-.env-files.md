@@ -62,8 +62,11 @@ Sometimes, the confidential information that you want to add to GitHub Secrets m
 5. Convert the dictionary into a string using `string = json.dumps(content)`
 
 6. From here, execute the following to obtain your base64 encoded key:
+
 `variable1 = string.encode('ascii')`
+
 `variable2 = base64.b64encode(variable1)`
+
 `base64_key = base64_bytes.decode('ascii')`
 
 ## .env Files
