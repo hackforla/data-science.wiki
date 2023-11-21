@@ -81,7 +81,7 @@ If you need to reverse the base64 encoding to get the original content in the JS
 
 `json_content = json.loads(string)`
 
-##### Resources
+#### Resources
 
 * [Encoding and Decoding using BAse64](https://www.python-engineer.com/posts/base64-module/)
 * [Using JSON in your GitHub Actions when authenticating with GCP](https://medium.com/@verazabeida/using-json-in-your-github-actions-when-authenticating-with-gcp-856089db28cf)
