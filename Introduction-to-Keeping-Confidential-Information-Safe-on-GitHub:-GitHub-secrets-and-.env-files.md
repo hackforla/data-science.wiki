@@ -63,11 +63,28 @@ Sometimes, the confidential information that you want to add to GitHub Secrets m
 
 6. From here, execute the following to obtain your base64 encoded key:
 
-`variable1 = string.encode('ascii')`
+`string_bytes = string.encode('ascii')`
 
-`variable2 = base64.b64encode(variable1)`
+`base64_bytes = base64.b64encode(string_bytes)`
 
-`base64_key = base64_bytes.decode('ascii')`
+`base64_key_string = base64_bytes.decode('ascii')`
+
+7. Now you can output the value in `base64_key_string` and put it into GitHub Secrets.
+
+If you need to reverse the base64 encoding to get the original content in the JSON file, you can do the following:
+
+`base64_bytes = base64_key_string.encode('ascii')`
+
+`string_bytes = base64.b64decode(base64_bytes)`
+
+`string = string_bytes.decode('ascii')`
+
+`json_content = json.loads(string)`
+
+##### Resources
+
+* [Encoding and Decoding using BAse64](https://www.python-engineer.com/posts/base64-module/)
+* [Using JSON in your GitHub Actions when authenticating with GCP](https://medium.com/@verazabeida/using-json-in-your-github-actions-when-authenticating-with-gcp-856089db28cf)
 
 ## .env Files
 
