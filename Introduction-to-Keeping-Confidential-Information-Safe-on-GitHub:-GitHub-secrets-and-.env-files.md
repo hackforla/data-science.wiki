@@ -34,11 +34,14 @@ If the repository you are uploading your files to is not created by you, you may
 
 5. Voila! Your newly created variable should now appear under "Repository Secrets"
 
-### How to use your GitHub Secrets in Python scripts
+### How to use your GitHub Secrets in Python scripts and GitHub Actions
 
 1. Import os library with `import os` in Python script.
 
-2. Create a variable, referencing your GitHub Secret variable as the value. For example, if my GitHub Secret variable name is `API_KEY_GITHUB_PROJECTBOARD_DASHBOARD` and the variable I want to use to refer the value contained within the secret variable is named `GitHub_token`,
+2. In a .yaml file, assign the secret to a name. See example below:
+![image](https://github.com/hackforla/data-science/assets/76601090/4aff14b6-f1c2-4920-a395-2d79d1d241ad)
+
+3. In your Python script, create a variable, referencing the names you assigned to your secret variables as the value. For example, if my GitHub Secret variable name is `API_KEY_GITHUB_PROJECTBOARD_DASHBOARD` and I named it the same in my .yaml file, and the variable I want to use to refer the value contained within the secret variable is named `GitHub_token`,
 below is how I would create my`GitHub_token` variable: 
 
 `GitHub_token = os.environ["API_KEY_GITHUB_PROJECTBOARD_DASHBOARD"]`
