@@ -109,7 +109,7 @@ If you need to reverse the base64 encoding to get the original content in the JS
 Resources: 
 - Purpose of .env files: [A Gentle Introduction to .env Files](https://blog.bitsrc.io/a-gentle-introduction-to-env-files-9ad424cc5ff4)
 
-### What is it and how to create it
+### What is it?
 
 .env files are basically text files that contain your confidential information in a format similar to the one below:
 ![image](https://github.com/hackforla/data-science/assets/76601090/3429571f-1c9e-41df-8054-ff8670ce7acb)
@@ -121,6 +121,8 @@ See example .env file template I created for people to create their own .env fil
 As you might have gathered by now, .env files are created as a means to keep your sensitive information separate from your codebook. .env files are stored locally in your system, which you can access on your computer to run your Jupyter notebook/ .ipynb file smoothly by putting both files in the same location. By doing so, you can freely share your code with others without worrying about your confidential information being compromised. By giving people a template, users can create their own .env file to run with the notebook/.ipynb file you just shared with them. 
 
 Now that you have a general idea on what .env files are for and what it looks like, let's get on with the steps to create such a file. 
+
+### How to Create .env Files
 
 There are 2 methods, one using "Notepad" and the other using "Visual Studio Code".
 
