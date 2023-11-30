@@ -125,7 +125,9 @@ Now that you have a general idea on what .env files are for and what it looks li
 There are 2 methods, one using "Notepad" and the other using "Visual Studio Code".
 
 ***
-Notepad Method (Since I only have a Windows computer, steps below apply to Windows PC and laptops - general idea should be the same for Mac though):
+__Method 1: Notepad Method__ 
+
+*Note: Since I only have a Windows computer, steps below apply to Windows PC and laptops - general idea should be the same for Mac though):
 
 1. Click ![image](https://github.com/hackforla/data-science/assets/76601090/329c2a3f-e8c4-4a23-9e68-06c379e4d35d) (Start button) and search for "Notepad"
 
