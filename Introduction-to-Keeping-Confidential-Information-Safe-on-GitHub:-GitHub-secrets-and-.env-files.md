@@ -109,7 +109,7 @@ If you need to reverse the base64 encoding to get the original content in the JS
 Resources: 
 - Purpose of .env files: [A Gentle Introduction to .env Files](https://blog.bitsrc.io/a-gentle-introduction-to-env-files-9ad424cc5ff4)
 
-### What is it?
+### What are .env Files?
 
 .env files are basically text files that contain your confidential information in a format similar to the one below:
 ![image](https://github.com/hackforla/data-science/assets/76601090/3429571f-1c9e-41df-8054-ff8670ce7acb)
