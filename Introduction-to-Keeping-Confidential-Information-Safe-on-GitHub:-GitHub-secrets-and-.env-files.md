@@ -8,19 +8,6 @@ The 2 main methods I will share below are 1) GitHub Secrets and 2) using .env fi
 
 _Note: There may be other ways to do the same thing. These are just what I used when completing my Hack for LA project. Feel free to do your own research online!_
 
-## Table of Contents
-1. [GitHub Secrets - Use when Python script is used in GitHub Actions Workflows](##GitHub-Secrets---Use-when-Python-script-is-used-in-GitHub-Actions-Workflows)
-- [Prerequisites](###Prerequisites)
-- [Part 1: Adding credentials in GitHub repository](###part-1--adding-credentials-in-github-repository)
-- [Part 2: How to use your GitHub Secrets in Python scripts and GitHub Actions](###part-2--How-to-use-your-GitHub-Secrets-in-Python-scripts-and-GitHub-Actions)
-- [How to add JSON keys to GitHub Secrets - `base64` library](###How-to-add-JSON-keys-to-GitHub-Secrets---`base64`-library)
-2. [.env Files](##.env-Files)
-- [What are .env Files, Why Use It?](###What-are-.env-Files,-Why-Use-It?)
-- [How to Create .env Files](###How-to-Create-.env-Files)
-  - [Method 1: Notepad Method](####Method-1--Notepad-Method)
-  - [Method 2: Visual Studio Code](####Method-2--Visual-Studio-Code)
-- [How to use .env files with Jupyter Notebooks](###How-to-use-.env-files-with-Jupyter-Notebooks)
-
 ## GitHub Secrets - Use when Python script is used in GitHub Actions Workflows
 
 How GitHub Secrets works is similar to adding a value to a variable. Once you assign a value to a variable using GitHub Secrets, no one will be able to see what the value of the variable is, even if they have access to the repository. From there, you can refer to the variable in your Python script to use the value you assigned. See below to get a better idea of how it works and how to set it up.
@@ -81,8 +68,10 @@ In this case, I can now use my confidential API key without worrying about anyon
 Sometimes, the confidential information that you want to add to GitHub Secrets may not just be a simple string or number. In my case, it was in a semi-structured format - JSON. To add the JSON key to GitHub Secrets, I had to first encode it into a string. This is how I went about it using the `base64` library:
 
 1. Import `json` and `base64` libraries using:
-`import json`
-`import base64`
+```
+import json
+import base64
+```
 
 2. Open the JSON file using `variable_name = open('nameoffile.json')`
 
@@ -93,24 +82,21 @@ Sometimes, the confidential information that you want to add to GitHub Secrets m
 5. Convert the dictionary into a string using `string = json.dumps(content)`
 
 6. From here, execute the following to obtain your base64 encoded key:
-
-`string_bytes = string.encode('ascii')`
-
-`base64_bytes = base64.b64encode(string_bytes)`
-
-`base64_key_string = base64_bytes.decode('ascii')`
+```
+string_bytes = string.encode('ascii')
+base64_bytes = base64.b64encode(string_bytes)
+base64_key_string = base64_bytes.decode('ascii')
+```
 
 7. Now you can output the value in `base64_key_string` and put it into GitHub Secrets.
 
 If you need to reverse the base64 encoding to get the original content in the JSON file, you can do the following:
-
-`base64_bytes = base64_key_string.encode('ascii')`
-
-`string_bytes = base64.b64decode(base64_bytes)`
-
-`string = string_bytes.decode('ascii')`
-
-`json_content = json.loads(string)`
+```
+base64_bytes = base64_key_string.encode('ascii')
+string_bytes = base64.b64decode(base64_bytes)
+string = string_bytes.decode('ascii')
+json_content = json.loads(string)
+```
 
 #### Resources
 
@@ -155,9 +141,10 @@ Screenshot using Windows 11
 2. Click on the "Notepad" app to open it and create your keys and values. Something interesting to know here is that string values do not need quotation marks to indicate they are strings. Just type in the value as is.
 
 Example:
-
-- animal = squirrel
-- key = lkmlmwefoeib234
+```
+animal = squirrel
+key = lkmlmwefoeib234
+```
 
 3. To save the text file as a .env file:
 
@@ -181,25 +168,30 @@ Example:
 2. Open up Visual Studio Code, go to File > Open Folder, and select the folder with the local copy of the repository you would like to add the .env file to. Alternatively, you can clone the repository in Visual Studio Code.
 
 3. Now, go to File > New Text File. 
-![image](https://github.com/hackforla/data-science/assets/76601090/b778c46a-f14a-4c57-9336-6dd57d99be3a)
+<img src = "https://github.com/hackforla/data-science/assets/76601090/b778c46a-f14a-4c57-9336-6dd57d99be3a" width = "800" height = "500">
+
 
 4. Add in your information as described above for notepad.
 
 Example:
-- animal = squirrel
-- key = lkmlmwefoeib234
+```
+animal = squirrel
+key = lkmlmwefoeib234
+```
 
 5. Select File > Save As
 
-![image](https://github.com/hackforla/data-science/assets/76601090/d0dc6261-b10e-4869-949c-0ef43d5ff16c)
+<img src = "https://github.com/hackforla/data-science/assets/76601090/d0dc6261-b10e-4869-949c-0ef43d5ff16c" width = "800" height = "500">
+
 
 6. Name file as ".env" and "Save as type: All files"
 
 <img src = "https://github.com/hackforla/data-science/assets/76601090/a05e718e-6794-4bf3-bb7f-26828a44b8f6" width = "550" height = "400">
 
+
 7. Click save and you should see the following file in your folder:
 
-![image](https://github.com/hackforla/data-science/assets/76601090/c9042955-5b48-4717-b576-737d956b3a1c)
+<img src = "https://github.com/hackforla/data-science/assets/76601090/c9042955-5b48-4717-b576-737d956b3a1c" width = "400" height = "40">
 
 You have successfully created a .env file. 
 
@@ -210,12 +202,12 @@ If your .env file was not already saved in the folder where you access your .ipy
 To access the information in your .env file in your Jupyter notebook Python script, you have to:
 
 1. Import the `dotenv` and `os` library and run `load_dotenv()`
+```
+import os
+from dotenv import load_dotenv
 
-`import os`
-
-`from dotenv import load_dotenv`
-
-`load_dotenv()`
+load_dotenv()
+```
 
 2. Create your variable and reference the relevant key in the .env file to assign the value to the variable. 
 
