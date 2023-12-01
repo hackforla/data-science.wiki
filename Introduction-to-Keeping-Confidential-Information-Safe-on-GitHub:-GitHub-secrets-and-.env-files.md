@@ -10,7 +10,7 @@ _Note: There may be other ways to do the same thing. These are just what I used 
 
 ## GitHub Secrets - Use when Python script is used in GitHub Actions Workflows
 
-How GitHub Secrets works is similar to adding a value to a variable. Once you assign a value to a variable using GitHub Secrets, no one will be able to see what the value of the variable is, even if they have access to the repository. From there, you can refer to the variable in your Python script to use the value you assigned. See below to get a better idea of how it works and how to set it up.
+How GitHub Secrets works is similar to adding a value to a variable. Once you assign a value to a variable using GitHub Secrets, no one will be able to see what the value of the variable is, even if they have access to the repository. From there, you can access the value in your GitHub Secret variable in your Python script by doing some setup in your .yaml workflow file and importing libraries. See below to get a better idea of how it works and how to set it up.
 
 ### Prerequisites
 If the repository you are uploading your files to is not created by you, you may have to get additional permissions to access and edit settings.
