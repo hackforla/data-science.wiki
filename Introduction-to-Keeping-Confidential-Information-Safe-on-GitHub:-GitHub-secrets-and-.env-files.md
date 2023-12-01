@@ -196,7 +196,7 @@ You have successfully created a .env file.
 
 ### How to use .env files with Jupyter Notebooks
 
-If your .env file was not already saved in the folder where you access your .ipynb file when you open up your Jupyter Notebook, please do so. Once that is done, your notebook should be able to access the information in your .env file and run. This is similar to how you need to save dataset files in the same directory to open them in your Jupyter Notebook file.  
+If your .env file was not already saved in the folder where you access or open up your .ipynb file using Jupyter Notebook, please do so. Once that is done, your notebook should be able to access the information in your .env file and run. This is similar to how you need to save dataset files in the same directory to open them in your Jupyter Notebook file.  
 
 To access the information in your .env file in your Jupyter notebook Python script, you have to:
 
