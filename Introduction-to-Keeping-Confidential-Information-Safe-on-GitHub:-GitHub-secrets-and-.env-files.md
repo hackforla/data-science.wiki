@@ -188,7 +188,7 @@ key = lkmlmwefoeib234
 <img src = "https://github.com/hackforla/data-science/assets/76601090/a05e718e-6794-4bf3-bb7f-26828a44b8f6" width = "550" height = "400">
 
 
-7. Click save and you should see the following file in your folder:
+7. Click save and you should see the following file in your folder in the left panel:
 
 <img src = "https://github.com/hackforla/data-science/assets/76601090/c9042955-5b48-4717-b576-737d956b3a1c" width = "400" height = "40">
 
