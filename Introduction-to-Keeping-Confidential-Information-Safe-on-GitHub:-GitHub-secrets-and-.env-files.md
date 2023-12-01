@@ -8,6 +8,19 @@ The 2 main methods I will share below are 1) GitHub Secrets and 2) using .env fi
 
 _Note: There may be other ways to do the same thing. These are just what I used when completing my Hack for LA project. Feel free to do your own research online!_
 
+## Table of Contents
+1. [GitHub Secrets - Use when Python script is used in GitHub Actions Workflows](##GitHub-Secrets---Use-when-Python-script-is-used-in-GitHub-Actions-Workflows)
+- [Prerequisites](###Prerequisites)
+- [Part 1: Adding credentials in GitHub repository](###part-1--adding-credentials-in-github-repository)
+- [Part 2: How to use your GitHub Secrets in Python scripts and GitHub Actions](###part-2--How-to-use-your-GitHub-Secrets-in-Python-scripts-and-GitHub-Actions)
+- [How to add JSON keys to GitHub Secrets - `base64` library](###How-to-add-JSON-keys-to-GitHub-Secrets---`base64`-library)
+2. [.env Files](##.env-Files)
+- [What are .env Files, Why Use It?](###What-are-.env-Files,-Why-Use-It?)
+- [How to Create .env Files](###How-to-Create-.env-Files)
+  - [Method 1: Notepad Method](####Method-1--Notepad-Method)
+  - [Method 2: Visual Studio Code](####Method-2--Visual-Studio-Code)
+- [How to use .env files with Jupyter Notebooks](###How-to-use-.env-files-with-Jupyter-Notebooks)
+
 ## GitHub Secrets - Use when Python script is used in GitHub Actions Workflows
 
 How GitHub Secrets works is similar to adding a value to a variable. Once you assign a value to a variable using GitHub Secrets, no one will be able to see what the value of the variable is, even if they have access to the repository. From there, you can refer to the variable in your Python script to use the value you assigned. See below to get a better idea of how it works and how to set it up.
@@ -129,7 +142,7 @@ Now that you have a general idea on what .env files are for and what it looks li
 There are 2 methods, one using "Notepad" and the other using "Visual Studio Code".
 
 ***
-__Method 1: Notepad Method__ 
+#### Method 1: Notepad Method
 
 *Note: Since I only have a Windows computer, steps below apply to Windows PC and laptops - general idea should be the same for Mac though):
 
@@ -161,7 +174,7 @@ Example:
 <img src = "https://github.com/hackforla/data-science/assets/76601090/749df47f-8201-4d90-867a-08171c7b77ea" width = "600" height = "65">
 
 ***
-__Method 2: Visual Studio Code__
+#### Method 2: Visual Studio Code
 
 1. Same as the notepad method, click the "Start" button and search for "Visual Studio Code".
 
