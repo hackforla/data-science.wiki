@@ -101,8 +101,10 @@ If you need to reverse the base64 encoding to get the original content in the JS
 
 #### Resources
 
-* [Encoding and Decoding using Base64](https://www.python-engineer.com/posts/base64-module/)
+* [Encoding and Decoding using Base64](https://www.python-engineer.com/posts/base64-module/) (Text tutorial)
+* [Python Tips and Tricks: Base64 String Encoding and Decoding](https://www.youtube.com/watch?v=mxwvvMZaIvU) (Video tutorial - more details)
 * [Using JSON in your GitHub Actions when authenticating with GCP](https://medium.com/@verazabeida/using-json-in-your-github-actions-when-authenticating-with-gcp-856089db28cf)
+* [What you NEED to know about Base64](https://www.youtube.com/watch?v=p5DL-tQUhXk) (Context)
 
 ## .env Files
 
