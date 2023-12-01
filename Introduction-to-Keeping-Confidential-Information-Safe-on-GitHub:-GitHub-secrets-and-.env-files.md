@@ -63,7 +63,7 @@ below is how I would create my `GitHub_token` variable:
 
 In this case, I can now use my confidential API key without worrying about anyone finding out what it is by using the 'GitHub_token' variable throughout my Python script where appropriate. 
 
-#### How to add JSON keys to GitHub Secrets - `base64` library
+### How to add JSON keys to GitHub Secrets - `base64` library
 
 Sometimes, the confidential information that you want to add to GitHub Secrets may not just be a simple string or number. In my case, it was in a semi-structured format - JSON. To add the JSON key to GitHub Secrets, I had to first encode it into a string. This is how I went about it using the `base64` library:
 
@@ -101,7 +101,7 @@ If you need to reverse the base64 encoding to get the original content in the JS
 
 #### Resources
 
-* [Encoding and Decoding using BAse64](https://www.python-engineer.com/posts/base64-module/)
+* [Encoding and Decoding using Base64](https://www.python-engineer.com/posts/base64-module/)
 * [Using JSON in your GitHub Actions when authenticating with GCP](https://medium.com/@verazabeida/using-json-in-your-github-actions-when-authenticating-with-gcp-856089db28cf)
 
 ## .env Files
@@ -132,6 +132,38 @@ __Method 1: Notepad Method__
 *Note: Since I only have a Windows computer, steps below apply to Windows PC and laptops - general idea should be the same for Mac though):
 
 1. Click ![image](https://github.com/hackforla/data-science/assets/76601090/329c2a3f-e8c4-4a23-9e68-06c379e4d35d) (Start button) and search for "Notepad"
+ 
+Screenshot using Windows 11
+
+<img src = "https://github.com/hackforla/data-science/assets/76601090/96f620ed-0887-4f1b-bf14-ae6ad306d3b8" width = "600" height = "520">
+
+2. Click on the "Notepad" app to open it and create your keys and values. Something interesting to know here is that string values do not need quotation marks to indicate they are strings. Just type in the value as is.
+
+Example:
+
+- animal = squirrel
+- key = lkmlmwefoeib234
+
+3. To save the text file as a .env file:
+
+- Select File > Save As
+
+<img src = "https://github.com/hackforla/data-science/assets/76601090/fb7acfa7-ca77-41d4-8a6d-57bbbb737419" width = "450" height = "320">
+
+- In the pop-up window, name your file ".env" and select file type as "Save as type: All files".
+
+<img src = "https://github.com/hackforla/data-science/assets/76601090/f8feb615-5508-4c0f-85b1-0a850ac35080" width = "550" height = "400">
+
+- Click "Save". If you check your file in the folder, you should see it is an env file now.
+
+<img src = "https://github.com/hackforla/data-science/assets/76601090/749df47f-8201-4d90-867a-08171c7b77ea" width = "600" height = "65">
+
+***
+__Method 2: Visual Studio Code__
+
+
+
+
 
 
 
