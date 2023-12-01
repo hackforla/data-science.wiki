@@ -48,10 +48,10 @@ FYI, here are the rules GitHub has for secret names ([See source for more inform
 
 ### Part 2: How to use your GitHub Secrets in Python scripts and GitHub Actions
 
-1. In a .yaml file (creates workflow), assign the secret to a name. See example below:
+1. In a .yaml file (creates workflow), assign the secret (referencing secret name) to a name. See example below:
 ![image](https://github.com/hackforla/data-science/assets/76601090/4aff14b6-f1c2-4920-a395-2d79d1d241ad)
 
-"GitHub Actions can only read a secret if you explicitly include the secret in a workflow." (Source: [GitHub Secrets Documentation for more information](https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions))
+Note: "GitHub Actions can only read a secret if you explicitly include the secret in a workflow." (Source: [GitHub Secrets Documentation for more information](https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions))
 
 2. Import os library with `import os` in Python script.
 
