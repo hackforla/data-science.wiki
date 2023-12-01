@@ -161,11 +161,52 @@ Example:
 ***
 __Method 2: Visual Studio Code__
 
+1. Same as the notepad method, click the "Start" button and search for "Visual Studio Code".
 
+2. Open up Visual Studio Code, go to File > Open Folder, and select the folder with the local copy of the repository you would like to add the .env file to. Alternatively, you can clone the repository in Visual Studio Code.
 
+3. Now, go to File > New Text File. 
+![image](https://github.com/hackforla/data-science/assets/76601090/b778c46a-f14a-4c57-9336-6dd57d99be3a)
 
+4. Add in your information as described above for notepad.
 
+Example:
+- animal = squirrel
+- key = lkmlmwefoeib234
 
+5. Select File > Save As
 
+![image](https://github.com/hackforla/data-science/assets/76601090/d0dc6261-b10e-4869-949c-0ef43d5ff16c)
+
+6. Name file as ".env" and "Save as type: All files"
+
+<img src = "https://github.com/hackforla/data-science/assets/76601090/a05e718e-6794-4bf3-bb7f-26828a44b8f6" width = "550" height = "400">
+
+7. Click save and you should see the following file in your folder:
+
+![image](https://github.com/hackforla/data-science/assets/76601090/c9042955-5b48-4717-b576-737d956b3a1c)
+
+You have successfully created a .env file. 
 
 ### How to use .env files with Jupyter Notebooks
+
+If your .env file was not already saved in the folder where you access your .ipynb file when you open up your Jupyter Notebook, please do so. Once that is done, your notebook should be able to access the information in your .env file and run. This is similar to how you need to save dataset files in the same directory to open them in your Jupyter Notebook file.  
+
+To access the information in your .env file in your Jupyter notebook Python script, you have to:
+
+1. Import the `dotenv` and `os` library and run `load_dotenv()`
+
+`import os`
+
+`from dotenv import load_dotenv`
+
+`load_dotenv()`
+
+2. Create your variable and reference the relevant key in the .env file to assign the value to the variable. 
+
+Example:
+`secret_animal = os.getenv("animal")`
+
+## Conclusion
+
+In this tutorial, you have learned how to create and use GitHub Secrets and .env files to keep sensitive/confidential information safe while easily being able to share your Python script in a GitHub repository for automation and workflows or with co-workers. JSON format keys can easily be converted into strings and back into JSON format using `base64` encoding, where we can add the former to our GitHub Secrets or .env files for use and use the JSON key in its original format in our Python script by converting it back. 
