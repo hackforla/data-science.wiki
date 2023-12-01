@@ -32,6 +32,8 @@ If the repository you are uploading your files to is not created by you, you may
 
 <img src = "https://github.com/hackforla/data-science/assets/76601090/37c589e1-b31e-41e9-a05c-75b7f02df0fd" width = "650" height = "490">
 
+***
+
 <img src = "https://github.com/hackforla/data-science/assets/76601090/89864ea5-f7cf-4f8b-b423-24973ab10ed7" width = "600" height = "300">
 
 5. Voila! Your newly created variable should now appear under "Repository Secrets"
