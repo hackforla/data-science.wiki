@@ -32,3 +32,8 @@ The purpose of this project was to translate, analyze and summarize the data fro
 
 * Documented results in Jupyter notebook
 * Visualizations of the Data Analysis were presented for client review
+
+## Links to Project Files
+
+* Jupyter Notebook Files: seie-survey/.ipynb_checkpoints/data-wrangling-checkpoint.ipynb
+* Github Repo: https://github.com/hackforla/data-science/tree/seie-survey/seie-survey
