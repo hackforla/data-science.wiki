@@ -49,7 +49,7 @@ Here are some options for procedures that may be useful in the EDA process:
 
 ## Checking the overall structure of your data: 
   
-#### Useful EDA Methods and Attributes of Pandas DataFrame (df) Type:  
+#### Useful EDA methods and attributes of Pandas DataFrame (df) type:  
 
 * Attribute: A value associated with an object or class which is referenced by name using dot notation.
 
