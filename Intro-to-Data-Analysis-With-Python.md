@@ -132,7 +132,7 @@ df.astype()
 
 # 3: What's Next!  
 
-After your data has been cleaned and you have a basic understanding of what it looks like, the next step is to visualize the data. You may want to return to add new columns, group items, and fix formatting based on what you learn from the visualizations. Data analysis is an iterative process and this part is all about exploring what stories your data might hold. Please see the [data visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) if you want help getting started!
+After your data has been cleaned and you have a basic understanding of what it looks like, the next step is to visualize the data. You may want to return to add new columns, group items, and fix formatting based on what you learn from the visualizations. Data analysis is an iterative process and this part is all about exploring what stories your data might hold. Please see the [data visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) if you want help getting started! After visualization, you might want to continue the data analysis with statistical analyses, regression or machine learning. These can be done using [specialized statistics libraries] (# Specialized-Statistics-Libraries). Look in the [tutorials and guides section](https://github.com/hackforla/data-science/wiki/Tutorials) for more information. 
 
 # Resources 
 
