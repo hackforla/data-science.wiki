@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 In the wild, data is dirty and data is often disorganized. In order to make a resource useful you may need to filter it, modify it, and combine it with other resources. To arrive at your final useful dataset, these operations may need to be performed thousands of times in sequence, this is where Python comes in handy. You may also need to retrace your steps to do it all again in order to teach somebody else to do it or in the case where your hard drive crashes. (back up your hard drive)
 
@@ -6,7 +6,7 @@ Data tools in Python can allow you to create organized sets of operations called
 
 This tutorial will begin with a brief guide to [loading datasets into Python](#1-loading-data-into-python), followed by an introduction to [exploratory data analysis](#2-exploratory-data-analysis), and conclude with steps to [clean and modify data](#3-cleaningmodifying-data). After this tutorial, you should be prepared to turn raw data into clean data for analysis. 
 
-## Prerequisites
+# Prerequisites
 
 This tutorial assumes that you have knowledge of package managers in python like `conda` and `pip`, a basic understanding of working in Python (how to write if/else/while statements, assign variables, etc), and at least a passing familiarity with the most commonly used tools in its associated [standard library](https://docs.python.org/3/library/). See [here](https://github.com/hackforla/data-science/wiki/Introduction-to-Programming-with-Python) for tutorial on Python. 
 
@@ -16,7 +16,7 @@ This tutorial assumes that you have knowledge of package managers in python like
 
 * [Jupyter Notebooks](#jupyter-notebooks) (optional integrated development environment (IDE))
 
-## 1: Loading Data into Python
+# 1: Loading Data into Python
 
 One of the easiest ways to import data into Python is through the Pandas library.  
 
@@ -28,9 +28,9 @@ import pandas as pd
 
 pd.read_csv('#name of csv filepath')
 
-[**Other ways to import data to Python**](https://towardsdatascience.com/an-overview-of-importing-data-in-python-ac6aa46e0889)
+[**Other ways to import data to Python**](https://www.listendata.com/2017/02/import-data-in-python.html)
 
-## 2: Exploratory Data Analysis
+# 2: Exploratory Data Analysis
 
 EDA is the process of investigating a new dataset and cataloguing its features. Broadly it's the process of getting to know your data, getting it in the right format, and identifying any inconsistencies it might have. EDA should always be your first step when you get a new dataset, even if it's brief. Otherwise your conclusions may not mean what you think they do.
 
@@ -41,7 +41,15 @@ EDA is very personalized and is really all about learning to think deeply about 
 * [Another YouTube EDA Example](https://www.youtube.com/watch?v=-o3AxdVcUtQ)
 * [Kaggle EDA Example](https://www.kaggle.com/kashnitsky/topic-1-exploratory-data-analysis-with-pandas) One example of an EDA process with executable code. There are MANY notebooks on Kaggle that involve an EDA, it's a good idea to google around and see how other people have approached the thought process.
 
-#### Useful EDA Methods and Attributes of Pandas DataFrame (df) Type:
+Here are some options for procedures that may be useful in the EDA process:  
+* Checking the overall structure of your data (size, shape)   
+* Joining more data if you find it lacking   
+* Grouping the data into categories that may be helpful to answer the goal of the project   
+* Cleaning the data to deal with missing values, outliers and mismatched data      
+
+## Checking the overall structure of your data: 
+  
+#### Useful EDA Methods and Attributes of Pandas DataFrame (df) Type:  
 
 * Attribute: A value associated with an object or class which is referenced by name using dot notation.
 
@@ -57,13 +65,76 @@ df.shape returns tuple with shape of dataframe (ex: (2,3) for a dataframe with 2
 
 df.size returns number of cells in dataframe. 
 
+df.value_counts() can be performed on a series or a dataframe, counts the number of values for each category
+
+[Additional attributes and methods of a Pandas DataFrame](https://pandas.pydata.org/docs/reference/frame.html)
+
 >**Note:**   
 >"df" should be replaced with the name of your data frame. For example, turtles.shape if the name of my data frame is turtles.
 
-## 3: Cleaning/Modifying Data
+## Joining more data if you find it lacking:
 
+#### Useful methods for joining data:
 
-## Resources 
+df.merge()
+
+pd.concat()
+
+df.join()
+
+[More Information](https://realpython.com/pandas-merge-join-and-concat/)
+
+## Grouping and filtering the data into categories:
+
+#### Useful methods for grouping and filtering:
+
+df.groupby()
+
+df.sort_values()
+
+df[condition]
+
+df.iloc[]
+
+df.loc[]
+
+[Filtering](https://www.youngwonks.com/blog/top-10-ways-to-filter-pandas-dataframe)   
+
+[Sorting](https://www.freecodecamp.org/news/how-to-sort-values-in-pandas/)
+
+[Grouping](https://builtin.com/data-science/pandas-groupby)
+
+## Cleaning data to deal with mismatched data, missing values and outliers:
+
+#### Useful methods for cleaning data:
+
+df.duplicated()
+
+df.drop_duplicates()
+
+pd.to_datetime()
+
+df.isnull()/df.isna()
+
+df.isnotnull()/df.notna()
+
+df.fillna()
+
+df.replace()
+
+df.dropna()
+
+df.astype()
+
+[Datetime Information](https://www.influxdata.com/blog/pandas-datetime-tutorial/)
+
+[More Information](https://www.w3schools.com/python/pandas/pandas_cleaning.asp)
+
+# 3: What's Next!  
+
+After your data has been cleaned and you have a basic understanding of what it looks like, the next step is to visualize the data. You may want to return to add new columns, group items, and fix formatting based on what you learn from the visualizations. Data analysis is an iterative process and this part is all about exploring what stories your data might hold. Please see the [data visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) if you want help getting started!
+
+# Resources 
 
 ### Numpy
 
