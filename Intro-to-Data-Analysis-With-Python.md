@@ -8,7 +8,7 @@ This tutorial will begin with a brief guide to [loading datasets into Python](#1
 
 ## Prerequisites
 
-This tutorial assumes that you have knowledge of package managers in python like `conda` and `pip` and a basic understanding of working in Python (how to write if/else/while statements, assign variables, etc) and at least a passing familiarity with the most commonly used tools in its associated [standard library](https://docs.python.org/3/library/). See [here](https://github.com/hackforla/data-science/wiki/Introduction-to-Programming-with-Python) for tutorial on Python. 
+This tutorial assumes that you have knowledge of package managers in python like `conda` and `pip`, a basic understanding of working in Python (how to write if/else/while statements, assign variables, etc), and at least a passing familiarity with the most commonly used tools in its associated [standard library](https://docs.python.org/3/library/). See [here](https://github.com/hackforla/data-science/wiki/Introduction-to-Programming-with-Python) for tutorial on Python. 
 
 * [NumPy Library](#numpy)
 
