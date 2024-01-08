@@ -4,7 +4,7 @@ In the wild, data is dirty and data is often disorganized. In order to make a re
 
 Data tools in Python can allow you to create organized sets of operations called "data pipelines" to start from nothing and assemble and clean data to arrive at a dataset you can actually use.
 
-This tutorial will begin with a brief guide to [loading datasets into Python](#1-loading-data-into-python), followed by an introduction to [exploratory data analysis](#2-exploratory-data-analysis), and conclude with steps to [clean and modify data](#3-cleaningmodifying-data). After this tutorial, you should be prepared to turn raw data into clean data for analysis. 
+This tutorial will begin with a brief guide to [loading datasets into Python](#1-loading-data-into-python), followed by an introduction to [exploratory data analysis](#2-exploratory-data-analysis), and conclude with [what comes after the EDA process](#3-what's-next!). After this tutorial, you should be prepared to turn raw data into clean data for analysis. 
 
 # Prerequisites
 
@@ -132,7 +132,7 @@ df.astype()
 
 # 3: What's Next!  
 
-After your data has been cleaned and you have a basic understanding of what it looks like, the next step is to visualize the data. You may want to return to add new columns, group items, and fix formatting based on what you learn from the visualizations. Data analysis is an iterative process and this part is all about exploring what stories your data might hold. Please see the [data visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) if you want help getting started! After visualization, you might want to continue the data analysis with statistical analyses, regression or machine learning. These can be done using [specialized statistics libraries] (# Specialized-Statistics-Libraries). Look in the [tutorials and guides section](https://github.com/hackforla/data-science/wiki/Tutorials) for more information. 
+After your data has been cleaned and you have a basic understanding of what it looks like, the next step is to visualize the data. You may want to return to add new columns, group items, and fix formatting based on what you learn from the visualizations. Data analysis is an iterative process and this part is all about exploring what stories your data might hold. Please see the [data visualization tutorial](https://github.com/hackforla/data-science/wiki/Data-Visualization) if you want help getting started! After visualization, you might want to continue the data analysis with statistical analyses, regression or machine learning. These can be done using [specialized statistics libraries](#Specialized-Statistics-Libraries). Look in the [tutorials and guides section](https://github.com/hackforla/data-science/wiki/Tutorials) for more information. 
 
 # Resources 
 
