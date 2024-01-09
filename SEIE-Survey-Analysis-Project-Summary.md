@@ -46,7 +46,7 @@ Neighborhood Council Areas
 > * The majority of respondents were part of the West Hills Neighborhood Council
 
 
-Years of Membership in NeighborHood Councils Per Participant
+Years of Membership in Neighborhood Councils Per Participant
 
 ![nc_board_years](https://github.com/hackforla/data-science/assets/78316116/558648b0-5074-4f45-b6d9-5295b485369b)
 
