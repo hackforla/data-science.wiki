@@ -5,7 +5,7 @@
 ### Completed projects
 * [LAANE Analysis Project Summary](https://github.com/hackforla/data-science/wiki/LAANE-Analysis-Project-Summary)
 * [SEIE Survey Analysis Project Summary](https://github.com/hackforla/data-science/wiki/SEIE-Survey-Analysis-Project-Summary)
-* [Interactive Looker Dashboard](https://github.com/hackforla/data-science/wiki/Interactive-Looker-Dashboard-%7C-Hack-for-LA-website#links-to-project-files)
+* [Interactive Looker Dashboard for the HackforLA.org Website Team](https://github.com/hackforla/data-science/wiki/Interactive-Looker-Dashboard-%7C-Hack-for-LA-website#links-to-project-files)
 
 ### Projects in process
 * [99 Neighborhood Council Websites Technologies Used Analysis](99-Neighborhood-Council-Websites-Technologies-Used-Analysis)
