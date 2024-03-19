@@ -7,7 +7,7 @@ Resources are arranged in a roughly hierarchical order with the most important c
 - [Introduction to Command Line, Git and GitHub](https://github.com/hackforla/data-science/wiki/Introduction-to-Commandline,-Git-and-Github)
 - [Data Analysis With Python](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python/): Pandas, Jupyter, EDA
 - [Data Analysis With R](https://github.com/hackforla/data-science/wiki/Data-Analysis-With-R)
-- [Data Visualization](https://github.com/hackforla/data-science/wiki/Data-Visualization): Pandas, Seaborn, Matplotlib, Tableau
+- [Data Visualization](https://github.com/hackforla/data-science/wiki/Data-Visualization): Pandas, Seaborn, Matplotlib, Tableau, Looker
 - [Data Engineering](https://github.com/hackforla/data-science/wiki/Data-Engineering): SQL, NoSQL
 - [Beginner Project (Pokemon)](https://github.com/hackforla/data-science/wiki/Beginner-Project-(Pokemon)): Pandas, requests
 
