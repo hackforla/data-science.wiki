@@ -1,6 +1,7 @@
 ## Data Visualization
 Data visualizations help look at the data in a form that's easier to understand. After all, it's much easier to process thousands of data points visually as opposed to written in a spreadsheet. A visualization can aid in understanding the underlying structure of a dataset, explore the relationships among variables, identify patterns, the list goes on...
 
+### Data Visualization with Python
 Not only are visualizations used during [EDA](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python#exploratory-data-analysis-eda) to explore and understand the data, but also continuously throughout the data analysis process. At the end, they're also a nice way to convey results and concepts.
 
 Please note that Python has many visualization libraries that aren’t explained here. Some of which are:
@@ -9,8 +10,15 @@ Please note that Python has many visualization libraries that aren’t explained
 * [ggplot](https://yhat.github.io/ggpy/): Based on [R's ggplot2](https://ggplot2.tidyverse.org/).
 * [Geoplotlib](https://github.com/andrea-cuttone/geoplotlib): Useful for visualizing geographical data and making maps.
 
-## Prerequisites
+#### Prerequisites
 For the [Pandas](https://github.com/hackforla/data-science/wiki/Data-Visualization#Pandas), [Seaborn](https://github.com/hackforla/data-science/wiki/Data-Visualization#Seaborn), and [Matplotlib](https://github.com/hackforla/data-science/wiki/Data-Visualization#Matplotlib) sections of this tutorial, a basic understanding of working in [Python](https://www.python.org/) is needed.
+
+### Data Visualization with GUI tools
+It is possible to do data analysis without python, and sometimes you will want to use python scripts for gathering data but another option for visualizing it.
+* Looker (formerly Google Data Studio).  This [Full GDS tutorial compilation](https://www.youtube.com/watch?v=dsAVSsdYC10) is a good crash course 
+
+
+***
 
 ## Pandas
 [Pandas](https://pandas.pydata.org/) is the workhorse of Python data analysis. Its dataframe data structure makes available a huge variety of tools. In addition, Pandas is supported by a great variety of packages in Python for specialized data analysis and machine learning, including data visualizations. Pandas itself is also capable of creating basic plots. One advantage of using Pandas for visualizations is chaining data analysis functions and plotting functions.
