@@ -10,9 +10,9 @@
 - Bio: Sophia Alice is a data scientist with a mathematics degree from the University of Chicago. She has worked in education, real estate, and research. Currently working for CoreLogic as an Automation Engineer, she is also very active in the volunteer community, as a volunteer with Hack for LA, co-leading the Data Science Community of Practice, and on the leadership team for Out In Tech.
 - Linkedin: https://www.linkedin.com/in/sophia-alice
 
-#### Ryan Swan
-- Bio: 
-- LinkedIn: https://www.linkedin.com/in/ryanmswan
+#### Karina Lopez
+- Bio: Karina Lopez is a data scientist with a BA from Dartmouth College in neuroscience with a focus on computational modeling. Keeping inclusivity and activism at the forefront, she loves to incorporate research and analyses into direct impact decision-making. She has worked in both academia and industry, currently specializing in subscription and content analytics. As a data lover, she always maintains a mindset of "How can we make this data product as inclusive as possible?" at every step of the research process.
+- LinkedIn: https://www.linkedin.com/in/karinalopez19/
 
 ### Product Manager
 - Bio:
@@ -24,4 +24,4 @@ See our [member's highlights](https://www.hackforla.org/wins/?role=Data)
 ## join Us
 It's free to join our community:
 1. [Join Hack for LA](https://www.hackforla.org/getting-started)
-1. Come to a Data Science Community of Practice meeting on Thursday at 8pm PST
+1. Come to a Data Science Community of Practice meeting on Mondays at 7pm PST
