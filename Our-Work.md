@@ -3,7 +3,7 @@
 ### [Tutorials](https://github.com/hackforla/data-science/wiki/Tutorials) and Guides
 
 ### Tutorials
-* [https://drive.google.com/drive/folders/1y9ac7kp62MDRDcJW_7wZVDuJjx63XP_h](List of Resources for beginners)
+* [List of Resources](https://drive.google.com/drive/folders/1y9ac7kp62MDRDcJW_7wZVDuJjx63XP_h)
 
 ### Completed projects
 * [LAANE Analysis Project Summary](https://github.com/hackforla/data-science/wiki/LAANE-Analysis-Project-Summary)
