@@ -5,7 +5,7 @@
   - we work on projects directly for external stakeholders
 
 ## Our Data Science Community of Practice Team
-### Mentors
+### Current Mentors
 #### Sophia Alice
 - Bio: Sophia Alice is a data scientist with a mathematics degree from the University of Chicago. She has worked in education, real estate, and research. Currently working for CoreLogic as an Automation Engineer, she is also very active in the volunteer community, as a volunteer with Hack for LA, co-leading the Data Science Community of Practice, and on the leadership team for Out In Tech.
 - Linkedin: https://www.linkedin.com/in/sophia-alice
