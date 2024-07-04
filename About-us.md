@@ -18,7 +18,7 @@
 #### Ryan Swan
 
 ### Product Manager
-- Bio:
+- Bio: Abe
 - LinkedIn: https://www.linkedin.com/in/akhaleghi
 
 ### Members
