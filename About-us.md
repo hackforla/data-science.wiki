@@ -14,6 +14,9 @@
 - Bio: Karina Lopez is a data scientist with a BA from Dartmouth College in neuroscience with a focus on computational modeling. Keeping inclusivity and activism at the forefront, she loves to incorporate research and analyses into direct impact decision-making. She has worked in both academia and industry, currently specializing in subscription and content analytics. As a data lover, she always maintains a mindset of "How can we make this data product as inclusive as possible?" at every step of the research process.
 - LinkedIn: https://www.linkedin.com/in/karinalopez19/
 
+### Former Members
+#### Ryan Swan
+
 ### Product Manager
 - Bio:
 - LinkedIn: https://www.linkedin.com/in/akhaleghi
