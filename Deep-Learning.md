@@ -4,3 +4,7 @@
 - [#157](https://github.com/hackforla/data-science/issues/157)
 
 ### Contributors
+- max1million
+
+### Resources
+- [Awesome Data Science](https://github.com/academic/awesome-datascience?tab=readme-ov-file)
