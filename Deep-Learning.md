@@ -7,4 +7,5 @@
 - max1million
 
 ### Resources
-- [Awesome Data Science](https://github.com/academic/awesome-datascience?tab=readme-ov-file)
+- [Awesome DataScience](https://github.com/academic/awesome-datascience?tab=readme-ov-file)
+- [Data Engineer HandBook](https://github.com/DataExpert-io/data-engineer-handbook)
