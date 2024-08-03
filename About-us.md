@@ -18,8 +18,10 @@
 #### Ryan Swan
 
 ### Product Manager
+#### Abe
 - Bio: Abe
 - LinkedIn: https://www.linkedin.com/in/akhaleghi
+#### Tania Khan
 
 ### Members
 See our [member's highlights](https://www.hackforla.org/wins/?role=Data)
