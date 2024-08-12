@@ -9,3 +9,4 @@
 ### Resources
 - [Awesome DataScience](https://github.com/academic/awesome-datascience?tab=readme-ov-file)
 - [Data Engineer HandBook](https://github.com/DataExpert-io/data-engineer-handbook)
+- [Deep Learning Crash Course for Beginners](https://www.youtube.com/watch?v=VyWAvY2CF9c&ab_channel=freeCodeCamp.org)
