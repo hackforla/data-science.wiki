@@ -124,13 +124,13 @@ CRAN, which stands for the [**Comprehensive R Archive Network**](https://cran.r-
 
 ## How to Use CRAN
 
-## 1\. Installing Packages: R users can install packages from CRAN using the install.packages() function in R. For example, install.packages("ggplot2") will install the ggplot2 package from CRAN
+ 1\. Installing Packages: R users can install packages from CRAN using the install.packages() function in R. For example, install.packages("ggplot2") will install the ggplot2 package from CRAN
 
-## 2\. Browsing Packages: Users can browse available packages on the CRAN website, where they can search for packages by name or topic
+ 2\. Browsing Packages: Users can browse available packages on the CRAN website, where they can search for packages by name or topic
 
-## 3\. Updating Packages: Installed packages can be updated to their latest versions using the update.packages() function
+ 3\. Updating Packages: Installed packages can be updated to their latest versions using the update.packages() function
 
-## CRAN plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows
+ CRAN plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows
 
 ## Other Chapters
 
