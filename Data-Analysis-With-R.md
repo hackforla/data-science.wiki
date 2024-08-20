@@ -1,11 +1,11 @@
-# Data Analysis With R
+# Data Analysis With R Tutorial
 
 This document is designed to provide essential resources and tutorials
 to help you become proficient in using R for data analysis. Whether
 you're just starting your journey or looking to enhance your skills,
 this guide offers a curated list of resources that are both practical
 and insightful, tailored to the needs of data scientists working with
-Hack For LA.
+**Hack For LA**.
 
 # Introduction to R
 
@@ -348,5 +348,5 @@ Installed packages can be updated to their latest versions using the **update.pa
 - [#145](https://github.com/hackforla/data-science/issues/145)
 
 ## Contributors
-Xuye Luo, Andrew Shapiro
+Xuye Luo
 
