@@ -7,9 +7,9 @@ this guide offers a curated list of resources that are both practical
 and insightful, tailored to the needs of data scientists working with
 Hack For LA.
 
-## Introduction to R
+# Introduction to R
 
--   **Overview of R**
+## **Overview of R**
 
 R is a powerful, open-source programming language and software
 environment specifically designed for statistical computing and
@@ -25,7 +25,7 @@ R's active community continually contributes to its development,
 ensuring that it remains at the cutting edge of data science and
 statistical analysis.
 
--   **Benefits of using R**
+## **Benefits of using R**
 
 R offers significant coding convenience, including vectorized operations
 and the ability to read and write data in many file formats, as well as
@@ -33,7 +33,7 @@ call other command line programs. It is efficient, with parallel support
 for multicore processors, GPUs, and MPI. The flexibility of R is evident
 in its customizable software and object-oriented design.
 
--   **Installing R and RStudio**
+## **Installing R and RStudio**
 
 Installing R and RStudio is a crucial first step for any new data
 scientist looking to leverage the power of R for data analysis. R, an
@@ -48,7 +48,7 @@ efficient setup that streamlines coding, debugging, and visualization
 tasks, making it easier to focus on data-driven insights and project
 outcomes.
 
-## Getting Started with R
+# Getting Started with R
 
 Installing R and RStudio is a crucial first step for any new data
 scientist looking to leverage the power of R for data analysis. R, an
@@ -63,7 +63,7 @@ efficient setup that streamlines coding, debugging, and visualization
 tasks, making it easier to focus on data-driven insights and project
 outcomes.
 
--   **Installing R**
+## **Installing R**
 
 
 **1. Download R**:
@@ -86,7 +86,7 @@ Download the .pkg file for the latest R version.
 
 Open the downloaded file and follow the installation instructions.
 
--   **Installing RStudio**
+## **Installing RStudio**
 
 **1. Download RStudio**:
 
@@ -113,11 +113,11 @@ Here is a simple video about installing R and RStudio on Windows:
 
 [https://youtu.be/YrEe2TLr3MI?si=LRXDA0G6FquejNdC](https://youtu.be/YrEe2TLr3MI?si=LRXDA0G6FquejNdC)
 
--   **Running your first R script**
+## **Running your first R script**
 
 Here's a step-by-step guide to help you get started:
 
-Writing the Script
+### Writing the Script:
 
 **1. Open RStudio:**
 
@@ -170,7 +170,7 @@ Save your script by going to File \> Save or using the shortcut Ctrl+S
 Choose a location on your computer and name your script (e.g.,
 first_script.R).
 
-**Running the Script**
+### **Running the Script**
 
 **1. Run the Entire Script:**
 
@@ -210,9 +210,9 @@ Here is a simple video showing how to use RStudio.
 
 [https://youtu.be/FIrsOBy5k58?si=R7O3i1gI07X-0zWx](https://youtu.be/FIrsOBy5k58?si=R7O3i1gI07X-0zWx)
 
-## 
+# 
 
-## Tidyverse:
+# Tidyverse:
 
 Tidyverse is a collection of R packages designed for data science,
 sharing an underlying design philosophy, grammar, and data structures
@@ -276,7 +276,7 @@ Once installed, you can load the Tidyverse packages with:
 This command will load ggplot2, dplyr, tidyr, readr, purrr, tibble,
 stringr, and forcats, along with any other packages they depend on.
 
-## CRAN
+# CRAN
 
 CRAN, which stands for the [**Comprehensive R Archive
 Network**](https://cran.r-project.org/), is a repository
@@ -285,7 +285,7 @@ and graphics. It is one of the main resources for R users to find and
 download R packages, which are collections of R functions, data, and
 compiled code that extend the functionality of the base R environment.
 
-**Key Features of CRAN:**
+## **Key Features of CRAN:**
 
 1\. **Package Repository**: CRAN hosts thousands of R packages covering
 a wide range of topics, from data manipulation and visualization to
@@ -328,25 +328,25 @@ Installed packages can be updated to their latest versions using the **update.pa
 
 **CRAN** plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows. 
 
-## 
+# 
 
-## Other Chapters:
+# Other Chapters:
 
-## Read/Write files in R
+# Read/Write files in R
 
-## Control flow
+# Control flow
 
-## Implicit loop
+# Implicit loop
 
-## Plotting in R
+# Plotting in R
 
-## String manipulation
+# String manipulation
 
 
-### Issues used in the creation of this page
+## Issues used in the creation of this page
 (Some of these issues may be closed or open/in progress.)
 - [#145](https://github.com/hackforla/data-science/issues/145)
 
-### Contributors
+## Contributors
 Xuye Luo, Andrew Shapiro
 
