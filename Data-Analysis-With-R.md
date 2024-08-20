@@ -1,4 +1,4 @@
-# Data Analysis With R Tutorial
+# Data Analysis With R
 
 This document is designed to provide essential resources and tutorials
 to help you become proficient in using R for data analysis. Whether
@@ -125,46 +125,47 @@ Launch RStudio from your applications or start menu.
 
 **2. Create a New Script:**
 
-Go to File \> New File \> R Script or use the shortcut Ctrl+Shift+N
+Go to File  New File  R Script or use the shortcut Ctrl+Shift+N
 (Windows/Linux) or Cmd+Shift+N (macOS).
 
 **3. Write Your Script:**
 
 Enter the following basic R code into the script editor:
+```r
+# My First R Script
 
-`# My First R Script`
+# Print a message to the console
 
-`# Print a message to the console`
+print("Hello, world!")
 
-`print("Hello, world!")`
+# Create a numeric variable
 
-`# Create a numeric variable`
+x = 10
 
-`x = 10`
+# Perform a simple arithmetic operation
 
-`# Perform a simple arithmetic operation`
+y = x * 2
 
-`y = x \* 2`
+# Print the result
 
-`# Print the result`
+print(y)
 
-`print(y)`
+# Create a vector
 
-`# Create a vector`
+numbers <- c(1, 2, 3, 4, 5)
 
-`numbers \<- c(1, 2, 3, 4, 5)`
+# Calculate the mean of the vector
 
-`# Calculate the mean of the vector`
+mean_value <- mean(numbers)
 
-`mean_value \<- mean(numbers)`
+# Print the mean value
 
-`# Print the mean value`
+print(mean_value)
 
-`print(mean_value)`
-
+```
 **4. Save Your Script:**
 
-Save your script by going to File \> Save or using the shortcut Ctrl+S
+Save your script by going to File  Save or using the shortcut Ctrl+S
 (Windows/Linux) or Cmd+S (macOS).
 
 Choose a location on your computer and name your script (e.g.,
@@ -193,20 +194,20 @@ console.
 
 The output of your script will be displayed in the console. You should
 see the printed messages and results from your script, such as:
+```r
+[1] "Hello, world!"
 
-`[1] "Hello, world!"`
+[1] 20
 
-`[1] 20`
-
-`[1] 3`
-
+[1] 3
+```
 By following these steps, you can write, save, and run your first R
 script in RStudio. This process allows you to automate repetitive tasks,
 analyze data, and generate reports efficiently. As you become more
 familiar with R, you'll be able to write more complex scripts to tackle
 various data analysis challenges.
 
-Here is a simple video showing how to use RStudio.
+Here is a simple video showing how to use RStudio:
 
 [https://youtu.be/FIrsOBy5k58?si=R7O3i1gI07X-0zWx](https://youtu.be/FIrsOBy5k58?si=R7O3i1gI07X-0zWx)
 
@@ -233,46 +234,48 @@ Here's an overview of the core packages in the Tidyverse and their
 primary functions:
 
 1.  **ggplot2**: Used for data visualization, it implements the grammar
-    \> of graphics, providing a powerful and flexible system for
-    creating \> a wide range of visualizations.
+     of graphics, providing a powerful and flexible system for
+    creating  a wide range of visualizations.
 
-2.  **dplyr**: Provides a set of functions for data manipulation, \>
+2.  **dplyr**: Provides a set of functions for data manipulation, 
     including filtering rows, selecting columns, rearranging rows, and
-    \> summarizing data.
+     summarizing data.
 
 3.  **tidyr**: Helps tidy data, ensuring that data sets are consistent
-    \> and easy to work with by transforming them into a tidy format \>
-    where each variable is a column, each observation is a row, and \>
+     and easy to work with by transforming them into a tidy format 
+    where each variable is a column, each observation is a row, and 
     each type of observational unit is a table.
 
 4.  **readr**: Facilitates the reading of rectangular data, such as CSV
-    \> files, into R. It is designed to be fast and to handle a wide \>
+     files, into R. It is designed to be fast and to handle a wide 
     range of data formats.
 
-5.  **purrr**: Enhances R's functional programming tools, making it \>
+5.  **purrr**: Enhances R's functional programming tools, making it 
     easier to apply functions to data and work with lists.
 
 6.  **tibble**: Provides a modern take on data frames, offering a data
-    \> structure that is simpler and more user-friendly than base R data
-    \> frames.
+     structure that is simpler and more user-friendly than base R data
+     frames.
 
-7.  **stringr**: Simplifies string manipulation by providing a \>
-    consistent set of functions designed to make working with strings \>
+7.  **stringr**: Simplifies string manipulation by providing a 
+    consistent set of functions designed to make working with strings 
     easier and more intuitive.
 
-8.  **forcats**: Aims to make working with categorical data (factors) \>
-    easier, providing a suite of tools for creating, modifying, and \>
+8.  **forcats**: Aims to make working with categorical data (factors) 
+    easier, providing a suite of tools for creating, modifying, and 
     analyzing factors.
 
 To get started with Tidyverse, you can install it in R using the
 following command:
 
-`install.packages("tidyverse")`
+```r 
+install.packages("tidyverse") 
+```
 
 Once installed, you can load the Tidyverse packages with:
-
-`library(tidyverse)`
-
+```r 
+library(tidyverse)
+```
 This command will load ggplot2, dplyr, tidyr, readr, purrr, tibble,
 stringr, and forcats, along with any other packages they depend on.
 
@@ -287,27 +290,27 @@ compiled code that extend the functionality of the base R environment.
 
 ## **Key Features of CRAN:**
 
-1\. **Package Repository**: CRAN hosts thousands of R packages covering
+1. **Package Repository**: CRAN hosts thousands of R packages covering
 a wide range of topics, from data manipulation and visualization to
 machine learning and bioinformatics. These packages are contributed by
 the R community and are regularly updated.
 
-2\. **Mirrors**: CRAN is mirrored across the globe, meaning there are
+2. **Mirrors**: CRAN is mirrored across the globe, meaning there are
 multiple servers around the world that host copies of CRAN to ensure
 fast access and reliability for users worldwide.
 
-3\. **Documentation**: Each package on CRAN comes with extensive
+3. **Documentation**: Each package on CRAN comes with extensive
 documentation, including manuals, vignettes, and examples that help
 users understand how to use the package effectively.
 
-4\. **CRAN Task Views**: These are curated lists of packages grouped by
+4. **CRAN Task Views**: These are curated lists of packages grouped by
 topic, providing an easy way to find relevant packages for specific
 tasks like Bayesian analysis, econometrics, or machine learning.
 
-5\. **Version Control**: CRAN maintains different versions of R
+5. **Version Control**: CRAN maintains different versions of R
 packages, allowing users to install a specific version if needed.
 
-6\. **Quality Control**: Packages on CRAN are subjected to rigorous
+6. **Quality Control**: Packages on CRAN are subjected to rigorous
 checks and must pass several automated tests before they are accepted.
 This ensures that packages are reliable and compatible with the R
 environment.
@@ -316,7 +319,7 @@ environment.
 
 1. **Installing Packages:** 
 
-R users can install packages from CRAN using the **install.packages()** function in R. For example, **install.packages("ggplot2")** will install the ggplot2 package from CRAN.
+R users can install packages from CRAN using the **`install.packages()`** function in R. For example, **`install.packages("ggplot2")`** will install the ggplot2 package from CRAN.
 
 2. **Browsing Packages**: 
   
@@ -324,7 +327,7 @@ Users can browse available packages on the CRAN website, where they can search f
 
 3. **Updating Packages**: 
 
-Installed packages can be updated to their latest versions using the **update.packages()** function. 
+Installed packages can be updated to their latest versions using the **`update.packages()`** function. 
 
 **CRAN** plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows. 
 
@@ -343,20 +346,18 @@ Installed packages can be updated to their latest versions using the **update.pa
 # String manipulation
 
 
-## Issues used in the creation of this page
+# Issues used in the creation of this page
 (Some of these issues may be closed or open/in progress.)
 - [#145](https://github.com/hackforla/data-science/issues/145)
 
 # Contributors
 Xuye Luo
 
-
-
 # References
 
 https://cran.r-project.org/
 
-https://posit.co/download/rstudio-desktop/
+https://posit.co/download/rstudio-desktop
 
 https://www.w3schools.com/R/
 
