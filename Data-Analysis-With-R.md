@@ -347,6 +347,18 @@ Installed packages can be updated to their latest versions using the **update.pa
 (Some of these issues may be closed or open/in progress.)
 - [#145](https://github.com/hackforla/data-science/issues/145)
 
-## Contributors
+# Contributors
 Xuye Luo
+
+
+
+# References
+
+https://cran.r-project.org/
+
+https://posit.co/download/rstudio-desktop/
+
+https://www.w3schools.com/R/
+
+### **Updated on 8.19.2024**
 
