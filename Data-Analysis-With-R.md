@@ -9,7 +9,7 @@ Hack For LA.
 
 ## Introduction to R
 
--   Overview of R
+-   **Overview of R**
 
 R is a powerful, open-source programming language and software
 environment specifically designed for statistical computing and
@@ -25,7 +25,7 @@ R's active community continually contributes to its development,
 ensuring that it remains at the cutting edge of data science and
 statistical analysis.
 
--   Benefits of using R
+-   **Benefits of using R**
 
 R offers significant coding convenience, including vectorized operations
 and the ability to read and write data in many file formats, as well as
@@ -33,7 +33,7 @@ call other command line programs. It is efficient, with parallel support
 for multicore processors, GPUs, and MPI. The flexibility of R is evident
 in its customizable software and object-oriented design.
 
--   Installing R and RStudio
+-   **Installing R and RStudio**
 
 Installing R and RStudio is a crucial first step for any new data
 scientist looking to leverage the power of R for data analysis. R, an
@@ -63,9 +63,10 @@ efficient setup that streamlines coding, debugging, and visualization
 tasks, making it easier to focus on data-driven insights and project
 outcomes.
 
--   Installing R
+-   **Installing R**
 
-1.  Download R:
+
+**1. Download R**:
 
 Go to [The Comprehensive R Archive Network
 website](https://cran.r-project.org/)([https://cran.r-project.org](https://cran.r-project.org/)).
@@ -73,21 +74,21 @@ website](https://cran.r-project.org/)([https://cran.r-project.org](https://cran.
 Download the R version that suits your operating system version
 (Windows, macOS, or Linux)
 
-2.  Install R on Windows:
+**2. Install R on Windows**:
 
 Click on the "base" link and download the installer. Run the downloaded
 installer and follow the on-screen instructions to complete the
 installation.
 
-3.  Install R on macOS:
+**3. Install R on macOS**:
 
 Download the .pkg file for the latest R version.
 
 Open the downloaded file and follow the installation instructions.
 
--   Installing RStudio
+-   **Installing RStudio**
 
-1.  Download RStudio:
+**1. Download RStudio**:
 
 Go to [the RStudio Download
 website](https://posit.co/download/rstudio-desktop).
@@ -96,72 +97,72 @@ website](https://posit.co/download/rstudio-desktop).
 Click on the "Download RStudio Desktop" button under Install RStudio or
 download RStudio file for your Operating System:
 
-2.  Install RStudio on Windows:
+**2. Install RStudio on Windows**:
 
 Download the installer and run it.
 
 Follow the on-screen instructions to complete the installation.
 
-3.  Install RStudio on macOS:
+**3. Install RStudio on macOS**:
 
 Download the .dmg file and open it.
 
 Drag the RStudio icon to the Applications folder.
 
-Here is a simple video about installing R and RStudio on Windows.
+Here is a simple video about installing R and RStudio on Windows:
 
 [https://youtu.be/YrEe2TLr3MI?si=LRXDA0G6FquejNdC](https://youtu.be/YrEe2TLr3MI?si=LRXDA0G6FquejNdC)
 
--   Running your first R script
+-   **Running your first R script**
 
 Here's a step-by-step guide to help you get started:
 
 Writing the Script
 
-1\. Open RStudio:
+**1. Open RStudio:**
 
 Launch RStudio from your applications or start menu.
 
-2\. Create a New Script:
+**2. Create a New Script:**
 
 Go to File \> New File \> R Script or use the shortcut Ctrl+Shift+N
 (Windows/Linux) or Cmd+Shift+N (macOS).
 
-3\. Write Your Script:
+**3. Write Your Script:**
 
 Enter the following basic R code into the script editor:
 
-\# My First R Script
+`# My First R Script`
 
-\# Print a message to the console
+`# Print a message to the console`
 
-print("Hello, world!")
+`print("Hello, world!")`
 
-\# Create a numeric variable
+`# Create a numeric variable`
 
-x = 10
+`x = 10`
 
-\# Perform a simple arithmetic operation
+`# Perform a simple arithmetic operation`
 
-y = x \* 2
+`y = x \* 2`
 
-\# Print the result
+`# Print the result`
 
-print(y)
+`print(y)`
 
-\# Create a vector
+`# Create a vector`
 
-numbers \<- c(1, 2, 3, 4, 5)
+`numbers \<- c(1, 2, 3, 4, 5)`
 
-\# Calculate the mean of the vector
+`# Calculate the mean of the vector`
 
-mean_value \<- mean(numbers)
+`mean_value \<- mean(numbers)`
 
-\# Print the mean value
+`# Print the mean value`
 
-print(mean_value)
+`print(mean_value)`
 
-4\. Save Your Script:
+**4. Save Your Script:**
 
 Save your script by going to File \> Save or using the shortcut Ctrl+S
 (Windows/Linux) or Cmd+S (macOS).
@@ -169,9 +170,9 @@ Save your script by going to File \> Save or using the shortcut Ctrl+S
 Choose a location on your computer and name your script (e.g.,
 first_script.R).
 
-Running the Script
+**Running the Script**
 
-1\. Run the Entire Script:
+**1. Run the Entire Script:**
 
 To run the entire script, you can either click the Source button in the
 top-right corner of the script editor or use the shortcut
@@ -180,7 +181,7 @@ Ctrl+Shift+Enter (Windows/Linux) or Cmd+Shift+Enter (macOS).
 The script will execute, and you will see the output in the console at
 the bottom of RStudio.
 
-2\. Run Selected Lines:
+**2. Run Selected Lines:**
 
 To run specific lines of code, highlight the lines you want to execute
 and press Ctrl+Enter (Windows/Linux) or Cmd+Enter (macOS).
@@ -188,16 +189,16 @@ and press Ctrl+Enter (Windows/Linux) or Cmd+Enter (macOS).
 The selected lines will execute, and the output will appear in the
 console.
 
-3\. Viewing the Output
+**3. Viewing the Output**
 
 The output of your script will be displayed in the console. You should
 see the printed messages and results from your script, such as:
 
-\> "Hello, world!"
+`[1] "Hello, world!"`
 
-\> 20
+`[1] 20`
 
-\> 3
+`[1] 3`
 
 By following these steps, you can write, save, and run your first R
 script in RStudio. This process allows you to automate repetitive tasks,
@@ -266,19 +267,19 @@ primary functions:
 To get started with Tidyverse, you can install it in R using the
 following command:
 
-install.packages("tidyverse")
+`install.packages("tidyverse")`
 
 Once installed, you can load the Tidyverse packages with:
 
-library(tidyverse)
+`library(tidyverse)`
 
 This command will load ggplot2, dplyr, tidyr, readr, purrr, tibble,
 stringr, and forcats, along with any other packages they depend on.
 
 ## CRAN
 
-CRAN, which stands for the [[**Comprehensive R Archive
-Network**]{.underline}](https://cran.r-project.org/), is a repository
+CRAN, which stands for the [**Comprehensive R Archive
+Network**](https://cran.r-project.org/), is a repository
 for R, a programming language and environment for statistical computing
 and graphics. It is one of the main resources for R users to find and
 download R packages, which are collections of R functions, data, and
@@ -313,13 +314,19 @@ environment.
 
 ## How to Use CRAN:
 
-1. Installing Packages: R users can install packages from CRAN using the install.packages() function in R. For example, install.packages("ggplot2") will install the ggplot2 package from CRAN. {#installing-packages-r-users-can-install-packages-from-cran-using-the-install.packages-function-in-r.-for-example-install.packagesggplot2-will-install-the-ggplot2-package-from-cran.}
+1. **Installing Packages:** 
 
-2. Browsing Packages: Users can browse available packages on the CRAN website, where they can search for packages by name or topic. {#browsing-packages-users-can-browse-available-packages-on-the-cran-website-where-they-can-search-for-packages-by-name-or-topic.}
+R users can install packages from CRAN using the **install.packages()** function in R. For example, **install.packages("ggplot2")** will install the ggplot2 package from CRAN.
 
-3. Updating Packages: Installed packages can be updated to their latest versions using the update.packages() function. {#updating-packages-installed-packages-can-be-updated-to-their-latest-versions-using-the-update.packages-function.}
+2. **Browsing Packages**: 
+  
+Users can browse available packages on the CRAN website, where they can search for packages by name or topic. 
 
-CRAN plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows. {#cran-plays-a-central-role-in-the-r-ecosystem-providing-a-robust-and-reliable-platform-for-the-distribution-of-r-packages-which-is-crucial-for-the-development-of-statistical-methods-and-data-analysis-workflows.}
+3. **Updating Packages**: 
+
+Installed packages can be updated to their latest versions using the **update.packages()** function. 
+
+**CRAN** plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows. 
 
 ## 
 
@@ -342,3 +349,4 @@ CRAN plays a central role in the R ecosystem, providing a robust and reliable pl
 
 ### Contributors
 Xuye Luo, Andrew Shapiro
+
