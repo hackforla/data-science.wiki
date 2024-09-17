@@ -333,9 +333,73 @@ Installed packages can be updated to their latest versions using the **`update.p
 
 # 
 
-# Other Chapters:
+
 
 # Read/Write files in R
+
+- One of the most common way to store data is saving it as
+files.
+- Files can be of many formats like plain text, csv, excel
+spreadsheet, RData etc.
+- It helps in transferring the data from one computer system to
+other.
+- Useful in loading data in R environment and performing
+necessary analysis on it.
+
+## Reading data from files
+Reading data from files
+- Setup steps
+- Download file [cars.txt](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link) https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link
+- Move it to folder **Rtutorial**
+- Open RStudio, set the working directory to **Rtutorial**
+- 
+```r 
+setwd("your/path/to/Rtutorial")
+```
+
+![](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.23.23.86tlxityh2.webp)
+
+
+- In Console area, type the code as shown in the image below:
+  
+```r 
+cars = read.table(file = "cars.txt", sep = "\t", header = TRUE,stringsAsFactors = FALSE)
+```
+
+**file**: filename to read, e.g. cars.txt
+
+**header**: logical (TRUE/ FALSE). TRUE means the first line contains the header or name of the variables, e.g. ‘mgp’,‘cyl’, ‘disp’
+
+**sep**: data separator, “\t” means data is separated by tab. It can be whitespace, comma, newline or carriage returns.
+
+To see the other parameters, type **?read.table()** for further details.
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.44.43.3yeenp5x59.webp)
+
+## Data frames
+
+### Cars is a data frame that we can apply plenty of functions upon.
+```r
+cars <- read.table("cars.txt", header = T, sep = "\t")
+nrow(cars) # get the number of rows
+ncol(cars) # get the number of columns
+head(cars) # preview the data
+```
+
+### Extracting the rows or columns.
+```r
+cars["Mazda RX4",] # extract the row named Mazda RX4
+cars[1, ] # extract the first row
+cars[1:3, ] # extract the first 3 rows
+cars[,"mpg"] # extract the column named mpg
+cars[ ,1] # extract the first column
+cars[2,3] # extract the element at row 2 and column 3
+cars[2:7, 2:4] # extract the elements at that range
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.59.05.7w6s4dz6e8.webp)
+
+# Other Chapters:
 
 # Control flow
 
@@ -361,5 +425,5 @@ https://posit.co/download/rstudio-desktop
 
 https://www.w3schools.com/R/
 
-### **Updated on 8.19.2024**
+### **Updated on 9.17.2024**
 
