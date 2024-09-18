@@ -374,7 +374,7 @@ cars = read.table(file = "cars.txt", sep = "\t", header = TRUE,stringsAsFactors 
 
 To see the other parameters, type **?read.table()** for further details.
 
-![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.44.43.3yeenp5x59.webp)
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.30.12.54xpxlx6w7.webp)
 
 ## Data frames
 
@@ -386,18 +386,75 @@ ncol(cars) # get the number of columns
 head(cars) # preview the data
 ```
 
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.35.19.8z6hgk63ci.webp)
+
 ### Extracting the rows or columns.
 ```r
-cars["Mazda RX4",] # extract the row named Mazda RX4
 cars[1, ] # extract the first row
 cars[1:3, ] # extract the first 3 rows
-cars[,"mpg"] # extract the column named mpg
+cars[,"Transmission"] # extract the column named Cylinders
 cars[ ,1] # extract the first column
 cars[2,3] # extract the element at row 2 and column 3
-cars[2:7, 2:4] # extract the elements at that range
+cars[2:6, 2:4] # extract the elements at that range
 ```
 
-![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.59.05.7w6s4dz6e8.webp)
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.38.31.45n61lhzb.webp)
+
+
+## Writing data to a file
+
+### Setup steps
+```r
+write.table(x, file, row.names, col.names, quote, sep )
+```
+**x**: data you want to write on a file
+
+**file**: name of the file on which you want to write
+
+**row.names / col.names**: can be logical (**TRUE/FALSE**) or you can give values
+
+**quote**: logical (**TRUE/FALSE**) whether you want to add quotes on your data frame
+
+**sep**: how do you want to separate the data. Can be space or "**\t**" (tab)
+
+### In Console area, type the code as shown in the image below.
+
+```r
+write.table(x = cars,file = "modified_cars.txt",row.names = FALSE,sep= "\t")
+```
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.49.05.2rv3ges2y0.webp)
+
+### Reading a csv file
+
+A csv file can be read in the following two ways:
+
+1) 
+    ```r
+    data <- read.table("filename.csv", header = T, sep = ",")
+    ```
+Note: we only changed name of the file from .txt to .csv and sep is changed to ",".
+
+2) 
+   ```r
+   data <- read.csv("filename.csv", header = T)
+   ```
+
+All the **`read.table()`** parameters are also applicable for **`read.csv()`**.
+
+
+### Writing a csv file
+
+Data can be saved as a csv file in the following two ways:
+
+1) 
+    ```r
+    write.table(x = data, file = "filename.csv", sep = ",")
+     ```
+2) 
+   ```r
+   write.csv(x = data, file = "filename.csv")
+   ```
+All the **`write.table()`** parameters are also applicable for **`write.csv()`**.
 
 # Other Chapters:
 
@@ -425,5 +482,5 @@ https://posit.co/download/rstudio-desktop
 
 https://www.w3schools.com/R/
 
-### **Updated on 9.17.2024**
+### **Updated on 9.18.2024**
 
