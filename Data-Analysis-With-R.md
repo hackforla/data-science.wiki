@@ -482,5 +482,7 @@ https://posit.co/download/rstudio-desktop
 
 https://www.w3schools.com/R/
 
-### **Updated on 9.18.2024**
+https://github.com/imtiaz-emu/Data-Science-with-R
+
+### **Updated on 9.24.2024**
 
