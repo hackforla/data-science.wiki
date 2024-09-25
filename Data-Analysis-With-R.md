@@ -321,6 +321,7 @@ environment.
 
 R users can install packages from CRAN using the **`install.packages()`** function in R. For example, **`install.packages("ggplot2")`** will install the ggplot2 package from CRAN.
 
+
 2. **Browsing Packages**: 
   
 Users can browse available packages on the CRAN website, where they can search for packages by name or topic. 
@@ -331,7 +332,8 @@ Installed packages can be updated to their latest versions using the **`update.p
 
 **CRAN** plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows. 
 
-# 
+Guide to R packages installation: 
+[https://www.datacamp.com/tutorial/r-packages-guide](https://www.datacamp.com/tutorial/r-packages-guide)
 
 
 
@@ -352,7 +354,8 @@ Reading data from files
 - Download file [cars.txt](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link) https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link
 - Move it to folder **Rtutorial**
 - Open RStudio, set the working directory to **Rtutorial**
-- 
+
+
 ```r 
 setwd("your/path/to/Rtutorial")
 ```
@@ -370,7 +373,7 @@ cars = read.table(file = "cars.txt", sep = "\t", header = TRUE,stringsAsFactors 
 
 **header**: logical (TRUE/ FALSE). TRUE means the first line contains the header or name of the variables, e.g. ‘mgp’,‘cyl’, ‘disp’
 
-**sep**: data separator, “\t” means data is separated by tab. It can be whitespace, comma, newline or carriage returns.
+**sep**: data separator, "\t" means data is separated by tab. It can be whitespace, comma, newline or carriage returns.
 
 To see the other parameters, type **?read.table()** for further details.
 
@@ -387,6 +390,8 @@ head(cars) # preview the data
 ```
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.35.19.8z6hgk63ci.webp)
+
+**`read.table()`** documentation: [https://www.rdocumentation.org/packages/utils/versions/3.6.2/topics/read.table](https://www.rdocumentation.org/packages/utils/versions/3.6.2/topics/read.table)
 
 ### Extracting the rows or columns.
 ```r
@@ -456,6 +461,69 @@ Data can be saved as a csv file in the following two ways:
    ```
 All the **`write.table()`** parameters are also applicable for **`write.csv()`**.
 
+R provides its own format for saving or loading the data or R objects.
+
+The two formats are RData or RDS.
+
+These formats are useful in compressing the data and uses less space on computer disk.
+
+### Save data as RData:
+
+You can save one or more r objects or variables as RData.
+
+```r
+# save(data you want to save, file = "name of the file.RData")
+head(cars)
+x = 1:10
+x
+save(list = c("cars","x"),file = "cars.RDdat")
+# or
+save(cars,x,file = "cars.RDdat")
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.13.13.wiixtg3pw.webp)
+
+### Save data as RDS:
+
+You can save only one r object or a variable in RDS format.
+
+```r
+# saveRDS(data you want to save, file = "name of the file.RDS")
+saveRDS(cars, file = "cars.RDS")
+```
+
+<font color=red>Note: You can use **`compress = FALSE`** as a parameter in save function to not
+compress the file.</font>
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.16.05.7w6sfptmxh.webp)
+
+### Load RData in R environment
+
+
+
+```r
+# load(file = "filename to load.RData")
+load(file = "cars.RDdata")
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.18.53.9gwjf6uh94.webp)
+
+
+### Read RDS file in R environment
+
+```r
+# readRDS( file = "filename toread.RDS")
+```
+
+You can assign a new name to the RDS data.
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.21.53.6bh1g93wnf.webp)
+
+
+
+
+# To be continued:
+
 # Other Chapters:
 
 # Control flow
@@ -484,5 +552,5 @@ https://www.w3schools.com/R/
 
 https://github.com/imtiaz-emu/Data-Science-with-R
 
-### **Updated on 9.24.2024**
+### **Updated on 9.25.2024**
 
