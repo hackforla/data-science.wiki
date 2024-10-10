@@ -552,5 +552,5 @@ https://www.w3schools.com/R/
 
 https://github.com/imtiaz-emu/Data-Science-with-R
 
-### **Updated on 9.25.2024**
+### **Updated on 10.10.2024**
 
