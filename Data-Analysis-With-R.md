@@ -513,20 +513,156 @@ load(file = "cars.RDdata")
 
 ```r
 # readRDS( file = "filename toread.RDS")
+newcar = readRDS( file = "cars.RDS")
 ```
 
 You can assign a new name to the RDS data.
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.21.53.6bh1g93wnf.webp)
 
+### Installing packages
+
+ A package stores functions of a certain domain. For example, stats
+package contains functions in statistics.
+
+Many functions are stored in standard packages which are delivered with
+R. But when you work with a particular domain (DNA microarray, for
+instance), usually you need to install outside packages.
+
+Example: install a package named **`ggplot2`**. **`ggplot2`** is an R package for producing statistical, or data, graphics. Unlike most other graphics packages, ggplot2 has an underlying grammar, based on the Grammar of Graphics, that allows you to compose graphs by combining independent components.
+
+You can install **`ggplot2`** R package by running:
+
+```r
+install.packages("ggplot2")
+# then following the download and install instructions.
+```
+Every time you run R/RStudio, it only loads standard packages. In order to
+use other installed packages, we need to load them.
+
+```r
+library("ggplot2")
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.27.36.m2tlblrt.webp)
 
 
+### Using **`ggplot2`** R package
+
+Setup steps: create a vector of random numbers:
+
+```r
+# Load the required library
+library(ggplot2)
+
+# Generate two vectors 'x' and 'y' with 10 random numbers each, in the range [5, 6]
+x <- runif(10, min = 5, max = 6)
+y <- runif(10, min = 5, max = 6)
+
+# Combine the vectors into a data frame for easier handling with ggplot2
+data <- data.frame(x = x, y = y)
+
+# Display the generated data
+print(data)
+
+# Create a scatter plot using ggplot2
+ggplot(data, aes(x = x, y = y)) + 
+  geom_point()
+```
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.36.32.32hyutqw0k.webp)
+
+The plot will display in R's default plotting window. In RStudio, the plot will appear in the Plots pane (typically in the lower-right corner).
+You can export it as an image or PDF using the "Export" button.
+
+
+For further information about **`ggplot2`** R package, see: https://ggplot2-book.org
+
+# Control flow
+
+## Conditional execution
+
+We use conditional statements when we want to execute some commands only when certain conditions are met.
+
+Use if-statement to make a decision and execute different parts of the
+program based on the condition.
+
+```r
+if (condition) {
+# execute this part if conditionholds true
+}
+```
+
+All the commands you want to execute should be written here within curly braces
+
+Example:
+
+```r
+n = 10
+if ( n %% 2 == 0 ) {
+  print(paste(n, "is a even number"))
+}
+```
+%% is the modulo operator and calculates the remainder. The line if(n %% 2==0) in essence means "Is the remainder of n divided by 2 equals to 0 ?", If n=10, then yes, it is. If n=11, or any odd number for that matter, then the remainder is not 0 and thus does not meet the condition.
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.45.35.9dcyspo0fd.webp)
+
+
+ex: of conditions:
+
+```r
+x <- 20
+x > 10
+x == 10
+x %%10 ==2
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.48.38.86tnk42zp2.webp)
+
+Use conditions like above in if statement
+ex:
+
+```r
+x <- 10
+if ( x == 10 ) {
+  y = c(50, 80, 20)
+  print( y%/%x )
+}
+```
+
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.51.26.m2tm5caa.webp)
+
+
+We saw examples where condition is true, suppose we also want to execute different commands when the condition is false.
+
+For that we add an else statement.
+
+```r
+if (condition) {
+# execute this part if conditionholds true
+}else {
+# execute this part if conditionis false
+}
+```
+
+Example:
+
+```r
+n <- 101
+if( n %% 2 == 0 ){
+  print(paste(n,"is a even number"))
+  }else {
+  print(paste(n,"is an odd number"))
+}
+```
+
+
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.55.33.7ax64o2age.webp)
 
 # To be continued:
 
 # Other Chapters:
-
-# Control flow
 
 # Implicit loop
 
@@ -552,5 +688,5 @@ https://www.w3schools.com/R/
 
 https://github.com/imtiaz-emu/Data-Science-with-R
 
-### **Updated on 10.10.2024**
+### **Updated on 10.28.2024**
 
