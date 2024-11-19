@@ -31,3 +31,7 @@ As for github, we will introduce you to the purpose of github and demonstrate wh
 - Install a code editor such as: [atom](https://atom.io/), [sublime text](https://www.sublimetext.com/3), [vs code](https://code.visualstudio.com/)
 
 You can find the workshop in the materials folder [HERE](https://github.com/hackforla/intro-cli-git-github)
+
+
+## Additional Resources:
+[The Missing Semester of your CS Education](https://missing.csail.mit.edu) - Free tutorials from MIT teaching you the fundamentals of version control, GIT, and more
