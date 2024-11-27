@@ -72,7 +72,7 @@
    -  [How to create issues](https://github.com/hackforla/website/wiki/How-to-create-issues)
    - [How-to-read-and-interpret-labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
 
-There are also some links in a comment that have not been properly catagorized yet. https://github.com/hackforla/website/issues/7505#issuecomment-2453521749
+There are also some links in a comment that have not been properly categorized yet. https://github.com/hackforla/website/issues/7505#issuecomment-2453521749
 
 
 
