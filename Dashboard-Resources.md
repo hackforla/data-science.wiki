@@ -27,6 +27,23 @@
 #### Google Docs
 - Google Docs Help: [Save or publish your chart](https://support.google.com/docs/answer/1047436?co=GENIE.Platform%3DDesktop&hl=en)
 
+### Google Analytics Login, Tutorials and objectives
+- Hack for LA website WIKI: [Digital Marketing Overview](https://github.com/hackforla/website/wiki/Digital-Marketing-Overview)
+- [Google Analytics Too: Campaign URL Builder](https://ga-dev-tools.google/campaign-url-builder/)
+- Log in with website@hackforla.org to see
+   - [hackforla.org website Google Analytics, Traffic Sources](https://analytics.google.com/analytics/web/#/report/trafficsources-overview/a167506267w233696729p219257270/)
+   - [hackforla.org website Google Analytics, Conversion goals](https://analytics.google.com/analytics/web/#/report/conversions-goals-overview/a167506267w233696729p219257270/)
+- Google Analytics - GA 4
+   - [[GA4] Enroll in Analytics Academy courses on Skillshop](https://analytics.google.com/analytics/academy/course/6)
+   - [[GA4] Set up Analytics for a website and/or app](https://support.google.com/analytics/answer/9304153?hl=en)
+   - [[GA4] Filter out internal traffic](https://support.google.com/analytics/answer/10104470)
+- Google Analytics - Universal Analytics (deprecated)
+   - [[UA] Set up the Analytics Google tag [Legacy]](https://support.google.com/analytics/answer/1008080)
+   - [[UA] Exclude internal traffic [Legacy]](https://support.google.com/analytics/answer/1034840?hl=en)
+   - [[UA] Create and manage view filters [Legacy]](https://support.google.com/analytics/answer/1034823)
+- Alternative to GA: https://matomo.org/
+   - Question about GDPR: https://github.com/matomo-org/matomo/issues/13016
+
 #### Looker
 - Looker Studio Help: [Tutorial: Create a Google Analytics data source](https://support.google.com/looker-studio/answer/6295036?hl=en#zippy=%2Cin-this-article)
 - Looker Studio Help: [Save or publish your chart](https://support.google.com/datastudio/answer/7450249?hl=en)
