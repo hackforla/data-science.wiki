@@ -8,14 +8,20 @@
 - FullStory help: [Rage Clicks, Error Clicks, Dead Clicks, and Thrashed Cursor | Frustration Signals](https://help.fullstory.com/hc/en-us/articles/360020624154-Rage-Clicks-Error-Clicks-Dead-Clicks-and-Thrashed-Cursor-Frustration-Signals)
 - FullStory help: [Frustrated Sessions](https://help.fullstory.com/hc/en-us/articles/360020828013-Frustrated-Sessions)
 
-#### GitHub Helpfiles
-- GitHub Docs: [GitHub REST API documentation](https://docs.github.com/en/rest?api=&api)
+#### GitHub Help files
 - GitHub Docs: [GitHub REST API documentation](https://docs.github.com/en/rest?api=&api)
    - GitHub Docs: [GitHub REST API documentation Version=2022-11-28]
+- GitHub Docs: [REST API endpoints for Projects (classic)](https://docs.github.com/en/rest/projects) - if this was used to create a dashboard you are trying to edit, this guidance should be used to understand the current code and help rewrite it to use new project board technical requirements
+- GitHub Docs: [GitHub REST API endpoints for rate limits](https://docs.github.com/en/rest/rate-limit?apiVersion=2022-11-28)
 - GitHub Docs: [Events that trigger workflows](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows)
 - GitHub Docs: [Workflow syntax for GitHub Actions](https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions)
 - GitHub Docs: [GitHub GraphQL API documentation](https://docs.github.com/en/graphql)
 - GitHub Docs: [Building and testing Python](https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing/building-and-testing-python)
+- GitHub Docs: [Managing labels, Applying a label](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#applying-a-label)
+- GitHub Community Discussions: [Pip dependencies not getting cached even after successful restore](https://github.com/orgs/community/discussions/26096)
+
+
+
 
 #### GitHub Actions marketplace:
    -  [github-script](https://github.com/actions/github-script) - This action makes it easy to quickly write a script in your workflow that uses the GitHub API and the workflow run context.
@@ -51,6 +57,8 @@
 #### YouTube videos
 - YouTube: [Using Google Sheets API to add and refresh dataframe in Python to Google Sheets](https://www.youtube.com/watch?v=sVURhxyc6jE)
 - YouTube: [Google Sheets API Automation in Python](https://www.youtube.com/watch?v=3wC-SCdJK2c)
+  - YouTube: [Google Sheets API Automation in Python at 250s](https://www.youtube.com/watch?v=3wC-SCdJK2c&t=250s) the presenter discusses the process of enabling the Google Sheets API and creating the necessary credentials for API access.
+- YouTube: [Update Google Sheets Using A Service Account With Google Sheets API In Python 🐍](https://www.youtube.com/watch?v=sVURhxyc6jE&t=2s)
 
 ---
 #### Misc
@@ -58,4 +66,19 @@
 - Matplotlib: [Pyplot tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
 - pandas: [pandas documentation](https://pandas.pydata.org/docs)
 - NumPy: [NumPy Documentation](https://numpy.org/doc)
+- Presentation: [GitHub Class on Dashboard Creation 11/13/2023](https://docs.google.com/presentation/d/1hZCNMZewl4L_so1ceGMOuP0mTbaBkUuwzAbBPgcGYfU) - made by the creator of the original dashboard
+- Tutorial: https://www.datacamp.com/tutorial/how-to-analyze-data-in-google-sheets-with-python-a-step-by-step-guide
+- Hack for LA website wiki documentation - written by website team
+   -  [How to create issues](https://github.com/hackforla/website/wiki/How-to-create-issues)
+   - [How-to-read-and-interpret-labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
+
+There are also some links in a comment that have not been properly catagorized yet. https://github.com/hackforla/website/issues/7505#issuecomment-2453521749
+
+
+
+
+
+
+ 
+
 
