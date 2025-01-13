@@ -602,7 +602,7 @@ if ( n %% 2 == 0 ) {
   print(paste(n, "is a even number"))
 }
 ```
-%% is the modulo operator and calculates the remainder. The line if(n %% 2==0) in essence means "Is the remainder of n divided by 2 equals to 0 ?", If n=10, then yes, it is. If n=11, or any odd number for that matter, then the remainder is not 0 and thus does not meet the condition.
+**%%** is the modulo operator and calculates the remainder. The line if(n %% 2==0) in essence means "Is the remainder of n divided by 2 equals to 0 ?", If n=10, then yes, it is. If n=11, or any odd number for that matter, then the remainder is not 0 and thus does not meet the condition.
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.45.35.9dcyspo0fd.webp)
 
@@ -660,7 +660,64 @@ if( n %% 2 == 0 ){
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.55.33.7ax64o2age.webp)
 
-# To be continued:
+### Nested **if**
+
+```r
+if (condition_1) { # 1-1
+  if (condition_2) { # 2-1
+  # executes this part when both condition_1 and condition_2 are
+  # true
+  } # 2-2 
+  else { #3-1
+  # executes this part when condition_1 is true but condition_2 is
+  # false
+  } # 3-2
+} # 1-2
+```
+Curly braces are important here, they defines the scope of the statement for
+Example, curly braces **1-1 & 1-2** is the opening and closing of the first if statement which means, both if else are part of it and executed only when the first if is true.
+
+Another way:
+
+```r
+if (condition_1) { # 1-1
+# condition_1
+} # 1-2 
+else { # 2-1
+if (condition_2) { # 3-1
+# condition_2
+} # 3-2
+} # 2-2
+```
+You can directly use '**else if (condition)**':
+
+```r
+if (condition_1) {
+# condition_1
+} else if (condition_2) {
+# condition_2
+} else{
+# condition_2
+}
+```
+
+Example:
+
+The letter grades of a class are evaluated based on the numeric grades:
+
+| Numeric grade | Letter grade |
+| :----: | :----: |
+| 90-100  | A       |
+| 80-89   | B       |
+| 70-79   | C       |
+| 60-69   | D       |
+| < 60    | F       |
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-01-12-at-18.07.04.3gohmfrh5e.webp)
+
+### while loop
+
+# To be continued...
 
 # Other Chapters:
 
@@ -688,5 +745,5 @@ https://www.w3schools.com/R/
 
 https://github.com/imtiaz-emu/Data-Science-with-R
 
-### **Updated on 11.11.2024**
+### **Updated on 01.11.2025**
 
