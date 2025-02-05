@@ -39,7 +39,7 @@ Create a github account at https://github.com/
 [Automate the Boring Stuff](https://automatetheboringstuff.com/)
 Learn python through small practical projects that might reduce the tedium in your job! (Highly recommended)
 
-[How to Think Like a Computer Scientist](http://interactivepython.org/runestone/static/thinkcspy/index.html)
+[How to Think Like a Computer Scientist](https://runestone.academy/ns/books/published/thinkcspy/index.html)
 An equally good book and allows you to use python right in your browser.
 
 [30 Days of Python](https://github.com/Asabeneh/30-Days-Of-Python)
