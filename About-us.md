@@ -26,7 +26,7 @@
 ### Members
 See our [member's highlights](https://www.hackforla.org/wins/?role=Data)
 
-## join Us
+## Join Us
 It's free to join our community:
 1. [Join Hack for LA](https://www.hackforla.org/getting-started)
 1. Come to a Data Science Community of Practice meeting on Mondays at 7pm PST
