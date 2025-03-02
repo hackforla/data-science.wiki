@@ -53,6 +53,8 @@
 #### Looker
 - Looker Studio Help: [Tutorial: Create a Google Analytics data source](https://support.google.com/looker-studio/answer/6295036?hl=en#zippy=%2Cin-this-article)
 - Looker Studio Help: [Save or publish your chart](https://support.google.com/datastudio/answer/7450249?hl=en)
+- Looker Studio Help: [Refresh data source fields](https://cloud.google.com/looker/docs/studio/refresh-data-source-fields)
+- Looker Studio Help: [Manage data freshness](https://cloud.google.com/looker/docs/studio/manage-data-freshness)
 
 #### YouTube videos
 - YouTube: [Using Google Sheets API to add and refresh dataframe in Python to Google Sheets](https://www.youtube.com/watch?v=sVURhxyc6jE)
