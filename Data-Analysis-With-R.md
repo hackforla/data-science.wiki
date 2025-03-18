@@ -713,9 +713,82 @@ The letter grades of a class are evaluated based on the numeric grades:
 | 60-69   | D       |
 | < 60    | F       |
 
+```r
+numericGrade<- 80
+
+if (numericGrade>=90) {
+  letterGrade<-"A"
+  } else if(numericGrade>=80){
+    letterGrade<-"B"
+    }else if(numericGrade>=70){
+      letterGrade<-"C"
+      }else if(numericGrade>=60){
+        letterGrade<-"D"
+        }else{
+          letterGrade<-"F"
+}
+
+letterGrade
+```
+
+
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-01-12-at-18.07.04.3gohmfrh5e.webp)
 
 ### while loop
+
+A loop is a mechanism to repeat a group of statements many times. Two most popular kind of loops are while-loop and for-loop
+
+```r
+while (condition) {
+# do something
+}
+```
+The code inside the while-loop will be executed repeatedly until the condition becomes false.
+If the condition never gets to be false, then the loop is called infinite loop and the program runs forever. This situation must be avoided.
+
+Example: Print numbers **1:5** using while loop.
+
+1) How many times loop should be iterated, here **5** times.
+2) Initialize a variable with **1**, the name could be **k** or anything.
+3) Type "**while**" with **parenthesis**.
+4) Inside the **parenthesis** type your **condition**, since we do not want to go over **5**, our condition would be **k<=5**.
+5) Write commands in the curly braces, here we want to
+print **k**.
+6) Do not forget to **increment k**, if you forget to increment
+k, your loop would not end as k is 1 every time and
+condition would be True every time.
+
+R Code:
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.03.52.8hgmxi5zds.webp)
+
+
+Control flow of the while loop example:
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.09.40.1vyt6h80wv.webp)
+
+
+| **Step No.** | **k** | **operation** |
+| :----: | :----: | :----: |
+| 1  | 1  |        |
+| 2  | 1  | While condition : TRUE    |
+| 3  | 1  | Print(k): 1       |
+| 4  | 2  | k = k+1      |
+| 5  | 2  | While condition: TRUE       |
+| 6  | 2  | Print(k): 2       |
+| 7  | 3  | k = k + 1       |
+| 8  | 3  | While condition: TRUE       |
+| 9  | 3  | Print(k): 3       |
+| 10 | 4  | k = k + 1       |
+| ...|    |        |
+| ...|    |        |
+| 17 | 6  | While condition: FALSE   |
+||   |        Exit from the loop
+
+
+###  while-loop
+
+
 
 # To be continued...
 
@@ -745,5 +818,5 @@ https://www.w3schools.com/R/
 
 https://github.com/imtiaz-emu/Data-Science-with-R
 
-### **Updated on 01.11.2025**
+### **Updated on 03.17.2025**
 
