@@ -759,12 +759,27 @@ k, your loop would not end as k is 1 every time and
 condition would be True every time.
 
 R Code:
+```r
+k = 1 
+while (k <= 5)
+{ 
+  print(k)
+  k = k + 1 
+}
 
+```
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.03.52.8hgmxi5zds.webp)
 
 
 Control flow of the while loop example:
-
+```r
+k = 1 # 1 
+while (k <= 5) # 2, 5, 8, 11, 14, 17
+{ 
+  print(k) # 3, 6, 9, 12, 15 
+  k = k + 1 # 4, 7, 10, 13, 16
+}
+```
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.09.40.1vyt6h80wv.webp)
 
 
@@ -785,9 +800,108 @@ Control flow of the while loop example:
 | 17 | 6  | While condition: FALSE   |
 ||   |        Exit from the loop
 
+```r
+myVector <- c()
+k <- 1
+while (k <= 9) {
+  myVector <- c(k, myVector)
+  print (myVector)
+  k<-k+ 1
+}
+```
 
-###  while-loop
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.12.12.1lc11cenck.webp)
 
+
+###  for-loop
+
+**for-loop** is more appropriate in situations of counting or indexing.
+
+```R
+for (i in aVector) {
+# do something
+}
+```
+
+At every iteration, **i** is set to the value of an element from **aVector**.
+
+
+Examples:
+
+```r
+for (i in 1:10) {
+  print(i^2)
+}
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.18.19.9rjlrunh6d.webp)
+
+```r
+x = seq(2,10,2)
+for (i in x) {
+  print(i)
+}
+```
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.19.22.3uv1ku7uml.webp)
+
+
+```r
+x = seq(2,10,2)
+for (i in 1:length(x)) {
+  print(x[i])
+}
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.20.37.4qrj0aj6ga.webp)
+
+```r
+for (i in c(2,4,6,8,10)) { # 1, 3, 5, 7, 9
+  print(i) # 2, 4, 6, 8, 10
+}
+```
+
+Note: The green numbers in the example is the order by which code would be executed. At every iteration, i start from the value 2 and changes to 4, 6 ,8 and 10. The loop would end after i has been changed to last element.
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.23.27.5mo0fqwfrn.webp)
+
+| **Step No.** | **k** | **operation** |
+| :----: | :----: | :----: |
+| 1  | 2  |        |
+| 2  | 2  | Print(i) : 2    |
+| 3  | 4  |      |
+| 4  | 4  | Print(i) : 4     |
+| 5  | 6  |        |
+| 6  | 6  | Print(i): 6       |
+| 7  | 8  |      |
+| 8  | 8  | Print(i) : 8      |
+| 9  | 10  |      |
+| 10 | 10  | Print(i) : 10      |
+||   |        Exit from the loop
+
+More examples:
+
+```r
+for (n in c(3,4,7)) {
+  x = rnorm(n)
+  print(x)
+  print("--------------------")
+}
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.30.03.4n7x2l27s6.webp)
+
+
+```r
+mat = matrix(rep(0,9),nrow = 3)
+for (i in 1:ncol(mat)) {
+  mat[,i] = i
+  print(mat)
+  print("--------------------")
+}
+
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.30.54.8l0aj9ea0b.webp)
 
 
 # To be continued...
@@ -818,5 +932,5 @@ https://www.w3schools.com/R/
 
 https://github.com/imtiaz-emu/Data-Science-with-R
 
-### **Updated on 03.17.2025**
+### **Updated on 05.05.2025**
 
