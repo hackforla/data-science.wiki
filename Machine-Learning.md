@@ -112,7 +112,7 @@ These metrics form the foundation for calculating important evaluation measures 
 - **Recall (Sensitivity)** = TP / (TP + FN)
 - **Specificity** = TN / (TN + FP)
 
-The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error.
+The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error. So the performance level required of your model can be dictated by any of the above metrics, individually or in conjunction. Also, performance is typically measured in custom metrics, or in metrics that matter to project, as in dollars and cents or click-throughs, transactions, conversions, etc.
 
 
 <br>
