@@ -31,10 +31,10 @@ Let's start with a brief description of each of these 7 steps:
 Define the business problem, success metrics, and project scope. Determine whether you need supervised, unsupervised, or reinforcement learning. Establish performance benchmarks and constraints like latency, accuracy requirements, and resource limitations.
 
 ## 2. Data Collection, Exploration & Preprocessing
-Gather relevant datasets from internal systems, public sources, or third-party providers while ensuring legal compliance and data quality. Perform exploratory data analysis to understand distributions, patterns, and anomalies. Handle missing values, remove duplicates, normalize numerical features, and encode categorical variables appropriately.
+Gather relevant datasets from internal systems, public sources, or third-party providers while ensuring legal compliance and data quality. Perform exploratory data analysis to understand distributions, patterns, and anomalies. Handle missing values, remove duplicates, normalize numerical features, and encode categorical variables appropriately. It's very important to scale features that fall in a range far outside the range of other variables. Scaling is just generally good practice for an ML to learn better and makes training much faster.
 
 ## 3. Feature Engineering & Selection
-Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance.
+Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance. Here you should measure feature importance using tools such as a correlation matrix, mutual information scores, and Random Forest rankings. Once you have this you can do Recursive Feature Elimination as you move into step 4.
 
 ## 4. Model Selection & Training
 Choose appropriate algorithms based on your problem type, data size, and interpretability requirements. Train multiple candidate models including linear models, tree-based methods, and neural networks.
@@ -44,10 +44,16 @@ Choose appropriate algorithms based on your problem type, data size, and interpr
 Optimize model parameters using techniques like grid search, random search, or Bayesian optimization with cross-validation to ensure robust parameter selection. Assess model performance using appropriate metrics and compare models using statistical tests, considering business-relevant metrics beyond accuracy. Understand feature importance, model predictions, and potential biases while validating model behavior on edge cases to ensure results align with domain knowledge and business logic.
 
 ## 6. Deployment & Integration
-Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements.
+Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements. You may also want to containerize your app/model with Docker to ensure portability and reproducibility.
 
 ## 7. Post-Deployment
 Monitor model performance, data drift, and system health in production with alerts for performance degradation. Establish procedures for model retraining and updates. Document the entire pipeline, model assumptions, and deployment procedures while maintaining version control, testing protocols, and regulatory compliance.
+
+
+
+
+
+
 
 
 
