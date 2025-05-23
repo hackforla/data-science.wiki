@@ -23,6 +23,32 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 
 Each section will have an explanation, and some sample code. What is important is to grasp the principles. Today Machine Learning projects are done very easily with the use of ChatGPT or another LLM so there will be some discussion about how to do this interleaved into the steps of the ML process. When you are done with this wiki you will be able to take a pool of data, and head over to ChatGPT to generate code to create a dataset, perform steps 1-7 and get a model ready to perform predictions, also known as inference.
 
+Let's start with a brief description of each of these 7 steps:
+
+# Machine Learning Implementation Guide
+
+## 1. Requirements & Problem Definition
+Define the business problem, success metrics, and project scope. Determine whether you need supervised, unsupervised, or reinforcement learning. Establish performance benchmarks and constraints like latency, accuracy requirements, and resource limitations.
+
+## 2. Data Collection, Exploration & Preprocessing
+Gather relevant datasets from internal systems, public sources, or third-party providers while ensuring legal compliance and data quality. Perform exploratory data analysis to understand distributions, patterns, and anomalies. Handle missing values, remove duplicates, normalize numerical features, and encode categorical variables appropriately.
+
+## 3. Feature Engineering & Selection
+Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance.
+
+## 4. Model Selection & Training
+Choose appropriate algorithms based on your problem type, data size, and interpretability requirements. Train multiple candidate models including linear models, tree-based methods, and neural networks.
+- **Data Splitting**: Divide your dataset into training, validation, and test sets with proper stratification for classification problems and time-based splits for temporal data.
+
+## 5. Hyperparameter Tuning, Evaluation & Validation
+Optimize model parameters using techniques like grid search, random search, or Bayesian optimization with cross-validation to ensure robust parameter selection. Assess model performance using appropriate metrics and compare models using statistical tests, considering business-relevant metrics beyond accuracy. Understand feature importance, model predictions, and potential biases while validating model behavior on edge cases to ensure results align with domain knowledge and business logic.
+
+## 6. Deployment & Integration
+Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements.
+
+## 7. Post-Deployment
+Monitor model performance, data drift, and system health in production with alerts for performance degradation. Establish procedures for model retraining and updates. Document the entire pipeline, model assumptions, and deployment procedures while maintaining version control, testing protocols, and regulatory compliance.
+
 
 
  
