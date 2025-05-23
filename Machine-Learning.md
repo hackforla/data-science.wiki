@@ -52,9 +52,63 @@ Monitor model performance, data drift, and system health in production with aler
 
 Now let's look deeper into each section with an eye to detail and implementation.
 
-## Problem Statement/Requirements
+## 1. Problem Statement/Requirements
 
+What are you trying to prove? What are you trying to do? Usually the task of the Machine Learning Engineer is to answer the questions posed by the Data Scientist and the Data Engineer. Once the question has been answered, a trained model can be put into service to perform some task that is usually integrated into an app or online workflow.
 
+It's important to ask a lot of questions upfront about what/who/when and especially WHY are we seeking to create predictions. There are functional and non-functional requirements:
+
+**Functional requirements** define what a system should do - the specific behaviors, features, and capabilities it must provide. They describe the system's functionality from the user's perspective and answer "what" the system needs to accomplish.
+
+Examples of functional requirements:
+- A user must be able to log in with username and password
+- The system shall calculate tax based on current rates
+- Users can search products by category, price range, or keyword
+- The application must generate monthly sales reports
+- Customers can add items to a shopping cart and checkout
+
+**Non-functional requirements** define how a system should perform - the quality attributes, constraints, and criteria that determine how well the system operates. They describe the system's performance characteristics and answer "how well" the system should work.
+
+Examples of non-functional requirements:
+- The system must respond to user requests within 2 seconds (performance)
+- The application should be available 99.9% of the time (reliability)
+- The system must handle 10,000 concurrent users (scalability)
+- All data must be encrypted during transmission (security)
+- The interface should be intuitive for users with basic computer skills (usability)
+- The system must work on Windows, Mac, and Linux (compatibility)
+
+**Key differences:**
+
+Functional requirements are typically easier to test with clear pass/fail criteria - either the login feature works or it doesn't. Non-functional requirements often involve measurable thresholds and can be more subjective - determining if something is "user-friendly enough" requires more nuanced evaluation.
+
+Both types are crucial for successful system development. Functional requirements ensure the system does what users need, while non-functional requirements ensure it does so in an acceptable manner that meets business and technical constraints. An important non-functional requirement is determining the necessary performance level of the system. What is the sufficient level of accuracy (for balanced classes questions), F1 accuracy score (for imbalanced classes when False Positives and False Negatives are equally important) or FBeta score (when False Positives or False Negatives have one more important than another there is a weighting included called Beta)? Remember:
+
+These are the four outcomes in a binary classification confusion matrix:
+
+**True Positive (TP)**: The model correctly predicted the positive class. The actual label was positive, and the model predicted positive.
+- Example: A spam detector correctly identifies an email as spam when it actually is spam.
+
+**True Negative (TN)**: The model correctly predicted the negative class. The actual label was negative, and the model predicted negative.
+- Example: A spam detector correctly identifies an email as not spam when it actually isn't spam.
+
+**False Positive (FP)**: The model incorrectly predicted the positive class. The actual label was negative, but the model predicted positive. Also called a "Type I error."
+- Example: A spam detector incorrectly flags a legitimate email as spam.
+
+**False Negative (FN)**: The model incorrectly predicted the negative class. The actual label was positive, but the model predicted negative. Also called a "Type II error."
+- Example: A spam detector fails to identify an actual spam email, letting it through to the inbox.
+
+**Visual representation is called a "Confusion Matrix":**
+```
+[How to interpret a confusion matrix for a machine learning model](https://www.evidentlyai.com/classification-metrics/confusion-matrix)
+```
+
+These metrics form the foundation for calculating important evaluation measures like:
+- **Accuracy** = (TP + TN) / (TP + TN + FP + FN)
+- **Precision** = TP / (TP + FP)
+- **Recall (Sensitivity)** = TP / (TP + FN)
+- **Specificity** = TN / (TN + FP)
+
+The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error.
 
 
 
