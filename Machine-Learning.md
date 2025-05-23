@@ -98,9 +98,9 @@ These are the four outcomes in a binary classification confusion matrix:
 - Example: A spam detector fails to identify an actual spam email, letting it through to the inbox.
 
 **Visual representation is called a "Confusion Matrix":**
-```
+
 ![Confusion Matrix](https://images.prismic.io/encord/edfa849b-03fb-43d2-aba5-1f53a8884e6f_image5.png?auto=compress,format)
-```
+
 
 These metrics form the foundation for calculating important evaluation measures like:
 - **Accuracy** = (TP + TN) / (TP + TN + FP + FN)
@@ -110,7 +110,7 @@ These metrics form the foundation for calculating important evaluation measures 
 
 The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error.
 
-![Confusion Matrix](https://images.prismic.io/encord/edfa849b-03fb-43d2-aba5-1f53a8884e6f_image5.png?auto=compress,format)
+
 
  
 
