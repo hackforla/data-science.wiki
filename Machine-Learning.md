@@ -47,8 +47,7 @@ Optimize model parameters using techniques like grid search, random search, or B
 Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements. You may also want to containerize your app/model with Docker to ensure portability and reproducibility.
 
 ## 7. Post-Deployment
-Monitor model performance, data drift, and system health in production with alerts for performance degradation. Establish procedures for model retraining and updates. Document the entire pipeline, model assumptions, and deployment procedures while maintaining version control, testing protocols, and regulatory compliance.
-
+Monitor model performance, data drift, and system health in production with alerts for performance degradation. Establish procedures for model retraining and updates. Document the entire pipeline, model assumptions, and deployment procedures while maintaining version control, testing protocols, and regulatory compliance.  
 
 
 
