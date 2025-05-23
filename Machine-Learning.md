@@ -114,7 +114,7 @@ The relative importance of minimizing FP versus FN depends on your specific use 
 
  
 
-[Introduction to Machine Learning resources](https://drive.google.com/drive/folders/1y9ac7kp62MDRDcJW_7wZVDuJjx63XP_h)
+[[Introduction to Machine Learning resources](https://drive.google.com/drive/folders/1y9ac7kp62MDRDcJW_7wZVDuJjx63XP_h)](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fuploads-ssl.webflow.com%2F6266b596eef18c1931f938f9%2F644aea65cefe35380f198a5a_class_guide_cm08.png&f=1&nofb=1&ipt=2ae84e5180959cbeae60a3b7859adf90ab0a8f62a6e3414511cc8e4cb2a92aba)
 
 A list of resources offered by various institutions from Stanford University to Google to Coursera. Some of these, such as the Stanford and Google courses, are offered for free, while others, such as Coursera, can be paid for either once or via a monthly subscription. If you want to learn Machine Learning, but have no idea where to start, feel free to look into them. 
 
