@@ -99,7 +99,7 @@ These are the four outcomes in a binary classification confusion matrix:
 
 **Visual representation is called a "Confusion Matrix":**
 ```
-[How to interpret a confusion matrix for a machine learning model](https://www.evidentlyai.com/classification-metrics/confusion-matrix)
+![Confusion Matrix](https://images.prismic.io/encord/edfa849b-03fb-43d2-aba5-1f53a8884e6f_image5.png?auto=compress,format)
 ```
 
 These metrics form the foundation for calculating important evaluation measures like:
