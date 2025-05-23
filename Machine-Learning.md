@@ -81,7 +81,11 @@ Examples of non-functional requirements:
 
 Functional requirements are typically easier to test with clear pass/fail criteria - either the login feature works or it doesn't. Non-functional requirements often involve measurable thresholds and can be more subjective - determining if something is "user-friendly enough" requires more nuanced evaluation.
 
-Both types are crucial for successful system development. Functional requirements ensure the system does what users need, while non-functional requirements ensure it does so in an acceptable manner that meets business and technical constraints. An important non-functional requirement is determining the necessary performance level of the system. What is the sufficient level of accuracy (for balanced classes questions), F1 accuracy score (for imbalanced classes when False Positives and False Negatives are equally important) or FBeta score (when False Positives or False Negatives have one more important than another there is a weighting included called Beta)? Remember:
+Both types are crucial for successful system development. Functional requirements ensure the system does what users need, while non-functional requirements ensure it does so in an acceptable manner that meets business and technical constraints. 
+
+Remember you want to start from the kind of questions the stakeholders were (or should have been) asked: What is your need? want? current experience, complaints, etc.? Stakeholders include Hack For LA, owners, users, vendors, third parties, etc. Also keep in mind you should specify your proposed research approaches to finding the best way to answer the question, and which technology solutions you are considering so that when you present the requirements write-up to the team or a superior for feedback you can get perspective. It's very important to get feedback if you can from your users or future users (and in an agile way if possible) and proceed from that input.
+
+An important non-functional requirement is determining the necessary performance level of the system. What is the sufficient level of accuracy (for balanced classes questions), F1 accuracy score (for imbalanced classes when False Positives and False Negatives are equally important) or FBeta score (when False Positives or False Negatives have one more important than another there is a weighting included called Beta)? Remember:
 
 These are the four outcomes in a binary classification confusion matrix:
 
