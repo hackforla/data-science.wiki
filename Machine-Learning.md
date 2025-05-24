@@ -32,16 +32,23 @@ Define the business problem, success metrics, and project scope. Determine wheth
 
 ### 2. Data Collection, Exploration & Preprocessing
 Gather relevant datasets from internal systems, public sources, or third-party providers while ensuring legal compliance and data quality. Perform exploratory data analysis to understand distributions, patterns, and anomalies. Handle missing values, remove duplicates, normalize numerical features, and encode categorical variables appropriately. It's very important to scale features that fall in a range far outside the range of other variables. Scaling is just generally good practice for an ML to learn better and makes training much faster.
+- **Data Splitting**: Here you divide your dataset into training, validation, and test sets with proper stratification for classification problems and time-based splits for temporal data. The training set is to prepare and teach the model, the validation set is to tune the model, and the test set is provide the final performance metrics of how the model is doing. What's not included here? Unseen data. This is the data that will come in later on during deployment when the model is actually in service, being used. 
 
 ### 3. Feature Engineering & Selection
 Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance. Here you should measure feature importance using tools such as a correlation matrix, mutual information scores, and Random Forest rankings. Once you have this you can do Recursive Feature Elimination as you move into step 4.
 
 ### 4. Model Selection & Training
 Choose appropriate algorithms based on your problem type, data size, and interpretability requirements. Train multiple candidate models including linear models, tree-based methods, and neural networks.
-- **Data Splitting**: Divide your dataset into training, validation, and test sets with proper stratification for classification problems and time-based splits for temporal data.
+
 
 ### 5. Hyperparameter Tuning, Evaluation & Validation
-Optimize model parameters using techniques like grid search, random search, or Bayesian optimization with cross-validation to ensure robust parameter selection. Assess model performance using appropriate metrics and compare models using statistical tests, considering business-relevant metrics beyond accuracy. Understand feature importance, model predictions, and potential biases while validating model behavior on edge cases to ensure results align with domain knowledge and business logic.
+Optimize model parameters using techniques like grid search, random search, or Bayesian optimization with cross-validation to ensure robust parameter selection. Assess model performance using appropriate metrics and compare models using statistical tests, considering business-relevant metrics beyond accuracy. Understand feature importance, model predictions, and potential biases while validating model behavior on edge cases to ensure results align with domain knowledge and business logic. There is also a special data splitting technique called K-Fold cross validation that works well for hyperparameter tuning, where the data is split into k folds where k = 5 to 10 usually. More information at the below link:
+
+![K-Fold Cross Validation](https://miro.medium.com/v2/resize:fit:720/format:webp/0*4Kx7gSi8lvab825d.png)  
+
+*Image 1: K-Fold Cross Validation*    
+*Image Credit:  [K-Fold Cross Validation at Medium](https://medium.com/@lakshmiprabharamesh1993/working-of-k-fold-cross-validation-c2174a14823e)*  
+
 
 ### 6. Deployment & Integration
 Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements. You may also want to containerize your app/model with Docker to ensure portability and reproducibility.
@@ -108,11 +115,12 @@ These are the four outcomes in a binary classification confusion matrix:
 *Table 1: A Confusion Matrix*  
 *Image Credit: [Confusion Matrix by Manisha Sirsat](https://manisha-sirsat.blogspot.com/2019/04/confusion-matrix.html)*  
 
-These metrics form the foundation for calculating important evaluation measures like:
-- **Accuracy** = (TP + TN) / (TP + TN + FP + FN)
-- **Precision** = TP / (TP + FP)
-- **Recall (Sensitivity)** = TP / (TP + FN)
-- **Specificity** = TN / (TN + FP)
+These metrics form the foundation for calculating important evaluation measures like:  
+
+- **Accuracy** = (TP + TN) / (TP + TN + FP + FN)  measures overall correctness of predictions.
+- **Precision** = TP / (TP + FP) measures how many positive predictions were actually correct.
+- **Recall (Sensitivity)** = TP / (TP + FN) measures how many of the actual positives were correctly identified.
+- **Specificity** = TN / (TN + FP) measures how many actual negatives were correctly identified.
 
 The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error. So the performance level required of your model can be dictated by any of the above metrics, individually or in conjunction. Also, performance is typically measured in custom metrics, or in metrics that matter to project, as in dollars and cents or click-throughs, transactions, conversions, etc.
 
