@@ -49,12 +49,13 @@ Optimize model parameters using techniques like grid search, random search, or B
 *Image 1: K-Fold Cross Validation*    
 *Image Credit:  [K-Fold Cross Validation at Medium](https://medium.com/@lakshmiprabharamesh1993/working-of-k-fold-cross-validation-c2174a14823e)*  
 
-There is also a variant of K-Fold validation for multi-class or imbalanced class problems called Stratified K-Fold that is important to use for your model to learn correctly when trained for these problems:
+There is also a variant of K-Fold validation for multi-class or imbalanced class problems called Stratified K-Fold that is important to use for your model to learn correctly when trained for these problems. This preserves the class proportions across all folds:
 
 ![Stratified K-Fold Cross Validation](https://dataaspirant.com/wp-content/uploads/2020/12/8-Stratified-K-Fold-Cross-Validation-2048x1376.png)
 *Image 2: Stratified K-Fold Cross-Validation*  
 *Image Credit: [Cross-Validation at Data Aspirant](https://dataaspirant.com/cross-validation/)*
 
+When datasets are small, we use a technique called "Leave-One-Out Validation", which you can read about at the above link if you are facing that problem, for instance, if your dataset is only 100 observations or fewer.
 
 ### 6. Deployment & Integration
 Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements. You may also want to containerize your app/model with Docker to ensure portability and reproducibility.
