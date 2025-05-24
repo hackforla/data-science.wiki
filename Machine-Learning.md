@@ -4,7 +4,7 @@
 - [#156](https://github.com/hackforla/data-science/issues/156)
 
 # Welcome to Machine Learning!
-Congratulations on taking a big step toward becoming a machine learning practitioner! In addition to working with the provided material, be sure to take advantage of all of the learning support available to you, including tips from other experts in machine learning. 
+Congratulations on taking a big step toward becoming a machine learning practitioner! In addition to working with the provided material, be sure to take advantage of all of the learning support available to you, including tips from other experts in machine learning. While this guide should be enough to get you up and running, not every single term and concept is defined or explained for brevity. You should Google things you don't understand when you encounter that.
 
 # What is Machine Learning?
 Machine Learning is a way of taking data and turning it into insights. We use computer power to analyze examples from the past to build a model that can classify or predict the result for new examples. We encounter machine learning models every day. For example, when Netflix recommends a show to you, they use a model based on what you and other users have watched to predict what you would like. When Amazon chooses a price for an item, they use a model based on how similar items have sold in the past. When your credit card company calls you because of suspicious activity, they use a model based on your past activity to recognize anomalous behavior.
