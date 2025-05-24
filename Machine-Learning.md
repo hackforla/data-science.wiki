@@ -131,16 +131,12 @@ These metrics form the foundation for calculating important evaluation measures 
 
 The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error. So the performance level required of your model can be dictated by any of the above metrics, individually or in conjunction. Also, performance is typically measured in custom metrics, or in metrics that matter to project, as in dollars and cents or click-throughs, transactions, conversions, etc.
 
+**Summary of Step 1**
+
+In short, the requirements stage involves defining the business problem clearly, determining the appropriate machine learning approach (supervised, unsupervised, or reinforcement learning), establishing success metrics and performance benchmarks, and identifying constraints such as latency, accuracy requirements, and resource limitations. To formulate an effective problem statement for machine learning, you should specify the business objective in measurable terms, define what constitutes success with concrete metrics, identify the target variable or outcome you want to predict or optimize, describe the available data sources and any known limitations, establish the acceptable trade-offs between different types of errors (such as false positives versus false negatives), and outline operational constraints including deployment requirements, computational resources, and timeline expectations. A well-crafted problem statement serves as the foundation for all subsequent decisions in the machine learning pipeline, ensuring that technical efforts align with business value and that the final solution addresses the actual problem rather than just demonstrating technical capability. This is a team document that should result from many meetings and possibly the input of many parties. It is a proposal for what to do and will guide the project through the remaining steps in the process. Having a requirements document that is satisfactory and approved by management is critically important for you to deliver what is expected and the success of your project will be measured by what was agreed to in this document.
 
 <br>
 <br>
 <br>
  
 
-[Machine Learning Resources](https://drive.google.com/drive/u/1/folders/1y9ac7kp62MDRDcJW_7wZVDuJjx63XP_h)
-
-A list of resources offered by various institutions from Stanford University to Google to Coursera. Some of these, such as the Stanford and Google courses, are offered for free, while others, such as Coursera, can be paid for either once or via a monthly subscription. If you want to learn Machine Learning, but have no idea where to start, feel free to look into them. 
-
-### Contributors
-chinaexpert1
-max1million101
