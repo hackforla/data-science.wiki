@@ -56,11 +56,11 @@ Define the business problem, success metrics, and project scope. Determine wheth
 
 ![Requirements Gathering Techniques](https://www.h2kinfosys.com/blog/wp-content/uploads/2022/09/Info1-36-Important-RGT.png)   
 *Image 1. Requirements Gathering Techniques*  
-*Image Credit: [Importance of Requirements Gathering](https://www.h2kinfosys.com/blog/the-importance-of-requirements-gathering-for-a-business-analyst/)*  
+*Image Credit: [Importance of Requirements Gathering for Business Analysts](https://www.h2kinfosys.com/blog/the-importance-of-requirements-gathering-for-a-business-analyst/)*  
 
 ![Why Requirements](https://media.geeksforgeeks.org/wp-content/uploads/20240131170524/Why-is-Requirement-Gathering-important-in-Software-Development.webp)  
 *Image 2: Why Requirements Gathering is Important*  
-*Image Credit: [Importance of Requirements Gathering](https://www.geeksforgeeks.org/importance-of-requirement-gathering-in-software-development/)*  
+*Image Credit: [Importance of Requirements Gathering in Software Development](https://www.geeksforgeeks.org/importance-of-requirement-gathering-in-software-development/)*  
 
 ### 2. Data Collection, Exploration & Preprocessing
 Gather relevant datasets from internal systems, public sources, or third-party providers while ensuring legal compliance and data quality. Perform exploratory data analysis to understand distributions, patterns, and anomalies. Handle missing values, remove duplicates, normalize numerical features, and encode categorical variables appropriately. It's very important to scale features that fall in a range far outside the range of other variables. Scaling is just generally good practice for an ML to learn better and makes training much faster.
