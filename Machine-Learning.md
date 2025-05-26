@@ -648,7 +648,7 @@ In short, the feature creation and data postprocessing phase transforms your cle
 
 ![RFE](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs13369-021-06544-0/MediaObjects/13369_2021_6544_Fig2_HTML.png)
 *Image #: Recursive Feature Elimination Process*
-*Image Credit: [Article at ResearchGate](https://www.researchgate.net/figure/Procedure-of-recursive-feature-elimination-RFE_fig5_362796933)*
+*Image Credit: [Article at Springer](https://link.springer.com/article/10.1007/s13369-021-06544-0)*
 
 **Key Tasks:**
 - **RFE with Cross-Validation**: Implement systematic feature elimination with performance validation
