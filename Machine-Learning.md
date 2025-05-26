@@ -54,8 +54,8 @@ Let's start with a brief description of each of these 7 steps:
 ### 1. Requirements & Problem Definition
 Define the business problem, success metrics, and project scope. Determine whether you need supervised, unsupervised, or reinforcement learning. Establish performance benchmarks and constraints like latency, accuracy requirements, and resource limitations (and more).
 
-![Requirements Gathering Techniques](https://www.h2kinfosys.com/blog/wp-content/uploads/2022/09/Info1-36-Important-RGT.png)  
-*Image 1. Requirements Gathering Techniques*
+![Requirements Gathering Techniques](https://www.h2kinfosys.com/blog/wp-content/uploads/2022/09/Info1-36-Important-RGT.png)   
+*Image 1. Requirements Gathering Techniques*  
 *Image Credit: [Importance of Requirements Gathering](https://www.h2kinfosys.com/blog/the-importance-of-requirements-gathering-for-a-business-analyst/)*  
 
 ![Why Requirements](https://media.geeksforgeeks.org/wp-content/uploads/20240131170524/Why-is-Requirement-Gathering-important-in-Software-Development.webp)  
