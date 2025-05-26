@@ -69,7 +69,7 @@ Now let's look deeper into each section with an eye to detail and implementation
 <br>
 <br>
 <br>
-
+---
 
 ## 1. Problem Statement/Requirements
 
@@ -145,7 +145,7 @@ How to move forward? Brainstorm on your own and with your team about the problem
 <br>
 <br>
 <br>
- 
+ ---
 
 ## 2. Data
 
