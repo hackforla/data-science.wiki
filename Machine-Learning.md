@@ -334,7 +334,7 @@ How to move forward? Brainstorm on your own and with your team about the problem
 
 **(list the columns of your data pool)"**
 
-This prompt is so powerful I'm repeating here twice.
+This prompt is so powerful I'm repeating it here twice.
 
 *Remember to use Shift+Enter to create new lines between segments of your question before pressing Enter to submit your prompt. This helps the LLM to distinguish different parts of your query.*
 
@@ -345,7 +345,7 @@ What will come out is a detailed plan for the ML project. After that comes out y
 <br>
 
 
-## 2. Data
+## 2. Data Phase Outline
 
 The Data phase comes next, and is aimed at finding and preparing the right data to answer the question posed with the problem statement. The task can be roughly divided into the following sections (do each in order):   
   
@@ -433,7 +433,7 @@ In short, the data phase involves systematically collecting, exploring, and prep
 <br>
 
 
-## **3. Feature Creation and Data Postprocessing**
+## **3. Feature Creation and Data Postprocessing Outline**
 
 ### **3.1 Advanced Feature Engineering**
 **Objective**: Create sophisticated features that capture complex patterns and domain-specific insights to enhance model performance.
@@ -582,7 +582,7 @@ In short, the feature creation and data postprocessing phase transforms your cle
 <br>
 
 
-# Model Selection & Training
+## Model Selection & Training Outline
 
 ## **4. Model Selection & Training**
 
@@ -734,4 +734,4 @@ In short, the model selection and training phase involves systematically choosin
 <br>
 <br>
 <br>
----
+
