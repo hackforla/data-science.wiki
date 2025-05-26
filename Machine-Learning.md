@@ -372,7 +372,7 @@ This prompt is so powerful I'm repeating it here twice.
 
 *Remember to use Shift+Enter to create new lines between segments of your question before pressing Enter to submit your prompt. This helps the LLM to distinguish different parts of your query.*
 
-What will come out is a detailed plan for the ML project. After that comes out you can start asking for code snippets <ins> one sub-step at a time </ins> to do the steps 2-7 one step at a time according to the plan it generated.  
+What will come out is a detailed plan for the ML project. After that comes out you can start asking for code snippets <ins> one sub-step at a time </ins> to do the steps 2-7 in order according to the plan it generated.  
 
 <br>
 <br>
