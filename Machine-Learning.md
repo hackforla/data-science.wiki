@@ -23,7 +23,7 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 6) Deployment
 7) Post-Deployment
 
-Each section will have an outline consisting of tasks and questions to ask, and sometimes some sample code. What is important is to grasp the principles. Other manuals on machine learning may have a different number of steps but I have combined them in a rational way so you only have 7 to memorize. Today Machine Learning projects are done very easily with the use of ChatGPT or another LLM so there will be some discussion about how to do this interleaved into the detailed steps of the ML process. When you are done with this wiki you will be able to take a pool of data, and head over to ChatGPT to generate code to create a dataset, perform steps 1-7 and get a model ready to perform predictions, also known as inference.
+Each section will have an outline consisting of tasks and questions to ask, and sometimes some sample code. What is important is to grasp the principles. Other manuals on machine learning may have a different number of steps but I have combined them in a rational way so you only have 7 to memorize. Today Machine Learning projects are done very easily with the use of ChatGPT or another LLM so there will be some discussion about how to do this interleaved into the detailed steps of the ML process. When you are done with this wiki you will be able to take a pool of data, and head over to ChatGPT to generate code to create a dataset, perform steps 1-7 and get a model ready to perform predictions, also known as inference. The idea is to read the Wiki start to finish ONCE, then use it thereafter as structure for working with an LLM on each step one at a time.
 
 **IMPORTANT NOTE: In the outlines to follow, the list of tasks is comprehensive. You may not need to perform ALL of the tasks listed in each step (because some are optional, like PCA), but you SHOULD ask all the critical questions listed below to make sure you have done a thorough job. The answers to the questions provided in each step will guide you to which tasks are required, and which are optional, for your project. BUT, not all critical questions are listed because it depends on the project. When in doubt, ask if a particular task applies to your research question.**
 
@@ -31,11 +31,12 @@ Here's an example LLM prompt I use all the time:
 
 **ChatGPT Prompt:**
 
-**"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (paste in a copy of this wiki) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
+**"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (Shift+Enter, then paste in a copy of this wiki, then Shift+Enter) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
 
 **(list the columns of your data pool)"**  
   
-Take note of this prompt you will be using it when you reach Step 2.
+Submit that prompt to get the iterative process started working with an LLM.  
+Take note of this prompt you will be using it when you reach Step 2, after the requirements are documented.
 
 Let's start with a brief description of each of these 7 steps:
 
