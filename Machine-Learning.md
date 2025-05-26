@@ -646,7 +646,7 @@ In short, the feature creation and data postprocessing phase transforms your cle
 ### **4.4 Recursive Feature Elimination (RFE)**
 **Objective**: Systematically eliminate less important features to optimize model performance and reduce complexity.
 
-![RFE](https://www.researchgate.net/publication/373920035/figure/fig2/AS:11431281206058250@1700559789152/The-flowchart-of-recursive-feature-elimination-with-cross-validation-RFECV-method.png)
+![RFE](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs13369-021-06544-0/MediaObjects/13369_2021_6544_Fig2_HTML.png)
 *Image #: Recursive Feature Elimination Process*
 *Image Credit: [Article at ResearchGate](https://www.researchgate.net/figure/Procedure-of-recursive-feature-elimination-RFE_fig5_362796933)*
 
