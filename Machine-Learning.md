@@ -4,7 +4,7 @@
 - [#156](https://github.com/hackforla/data-science/issues/156)
 
 # Welcome to Machine Learning!
-Congratulations on taking a big step toward becoming a machine learning practitioner! In addition to working with the provided material, be sure to take advantage of all of the learning support available to you, including tips from other experts in machine learning. While this guide should be enough to get you up and running, not every single term and concept is defined or explained for brevity. You should Google things you don't understand when you encounter that.
+Congratulations on taking a big step toward becoming a machine learning practitioner! In addition to working with the provided material, be sure to take advantage of all of the learning support available to you, including tips from other experts in machine learning. While this guide should be enough to get you up and running, not every single term and concept is defined or explained for brevity. You should Google things you don't understand when you encounter that. One good way to learn more is to click on the links for the images. Some quality articles are linked.
 
 # What is Machine Learning?
 Machine Learning is a way of taking data and turning it into insights. We use computer power to analyze examples from the past to build a model that can classify or predict the result for new examples. We encounter machine learning models every day. For example, when Netflix recommends a show to you, they use a model based on what you and other users have watched to predict what you would like. When Amazon chooses a price for an item, they use a model based on how similar items have sold in the past. When your credit card company calls you because of suspicious activity, they use a model based on your past activity to recognize anomalous behavior.
@@ -67,11 +67,19 @@ Gather relevant datasets from internal systems, public sources, or third-party p
 
 ![ML Data Process](https://media.geeksforgeeks.org/wp-content/uploads/data-processing.png)  
 *Image 3: The Data Process in ML*  
-*Image Credit: [ML|Understanding Data Processing](https://www.geeksforgeeks.org/ml-understanding-data-processing/)*  
+*Image Credit: [ML | Understanding Data Processing](https://www.geeksforgeeks.org/ml-understanding-data-processing/)*  
 
 
 ### 3. Feature Engineering & Selection
 Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance. Here you should measure feature importance using tools such as a correlation matrix, mutual information scores, and Random Forest rankings. Once you have this you can do Recursive Feature Elimination as you move into step 4 (the model needs to be in training).
+
+![Feature Engineering Phases](https://www.tenupsoft.com/blog/building-robust-ml-pipelines-focus-on-data-preprocessing-and-feature-engineering.html)  
+*Image 4: Feature Engineering Phases*  
+*Image Credit: [Building Robust ML Pipelines: Focus on Data Preprocessing and Feature Engineering](https://www.tenupsoft.com/blog/building-robust-ml-pipelines-focus-on-data-preprocessing-and-feature-engineering.html)*  
+
+![Feature Engineering](https://serokell.io/files/nl/nl5ojqwx.Feature__Engineering_pic4.png) 
+*Image 5: Some Feature Engineering Techniques*  
+*Image Credit: [Feature Engineering for Machine Learning](https://serokell.io/blog/feature-engineering-for-machine-learning)*  
 
 - **Data Splitting happens here**: Here you divide your dataset into training, validation, and test sets with proper stratification for classification problems and time-based splits for temporal data. The training set is to prepare and teach the model, the validation set is to tune the model, and the test set is provide the final performance metrics of how the model is doing. The usual split is 50-80% training data and 10-25% each for the validation and test sets. What's not included here? Unseen data. This is the data that will come in later on during deployment when the model is actually in service. Data splitting has to happen before feature scaling so there isn't data leakage of the test set characteristics into the training data.
 
