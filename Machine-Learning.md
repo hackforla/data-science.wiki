@@ -27,9 +27,19 @@ Each section will have an outline consisting of tasks and questions to ask, and 
 
 **IMPORTANT NOTE: In the outlines to follow, the list of tasks is comprehensive. You may not need to perform ALL of the tasks listed in each step (because some are optional, like PCA), but you SHOULD ask all the critical questions listed below to make sure you have done a thorough job. The answers to the questions provided in each step will guide you to which tasks are required, and which are optional, for your project. BUT, not all critical questions are listed because it depends on the project. When in doubt, ask if a particular task applies to your research question.**
 
+Here's an example LLM prompt I use all the time:
+
+**ChatGPT Prompt:**
+
+**"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (paste in a copy of this wiki) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
+
+**(list the columns of your data pool)"**  
+  
+Take note of this prompt you will be using it when you reach Step 2.
+
 Let's start with a brief description of each of these 7 steps:
 
-# Machine Learning Implementation Guide
+# Machine Learning Implementation Steps Explanation
 
 ### 1. Requirements & Problem Definition
 Define the business problem, success metrics, and project scope. Determine whether you need supervised, unsupervised, or reinforcement learning. Establish performance benchmarks and constraints like latency, accuracy requirements, and resource limitations.
@@ -316,13 +326,15 @@ In short, the requirements stage involves defining the business problem clearly,
 
 How to move forward? Brainstorm on your own and with your team about the problem statement and then the requirements, and once you have a draft of them both put them into ChatGPT or your favorite chatbot (as of this writing Claude Opus 4 is better at coding tasks) and explain your project to the LLM. Then at the end of the prompt ask it what kind of questions you should be asking to expand your document, and what other considerations exist for the question you are trying to answer.
 
-**IMPORTANT TIP: One good way to proceed is to take your final problem statement and requirements document, upload it to ChatGPT, and copy and paste in this entire wiki page (context windows are more than enough nowadays) to the following prompt:
+**IMPORTANT TIP: One good way to proceed is to take your final problem statement and requirements document, upload it to ChatGPT, and copy and paste in this entire wiki page (context windows are more than enough nowadays) to the following prompt:**
 
-ChatGPT Prompt:
+**ChatGPT Prompt:**
 
-"Hello, today we will be generating a research plan for answering the problem posed in the uploaded document. Please apply the following process (paste in a copy of this wiki) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:
+**"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (paste in a copy of this wiki) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
 
-(list the columns of your data pool)"**
+**(list the columns of your data pool)"**
+
+This prompt is so powerful I'm repeating here twice.
 
 *Remember to use Shift+Enter to create new lines between segments of your question before pressing Enter to submit your prompt. This helps the LLM to distinguish different parts of your query.*
 
