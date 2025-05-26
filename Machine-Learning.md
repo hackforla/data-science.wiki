@@ -149,11 +149,8 @@ How to move forward? Brainstorm on your own and with your team about the problem
 
 ## 2. Data
 
-The Data phase comes next, and is aimed at finding and preparing the right data to answer the question posed with the problem statement. The task can be roughly divided into the following sections:
-
-# Data Phase of the Machine Learning Lifecycle
-
-## **2. Data Collection, Exploration & Preprocessing**
+The Data phase comes next, and is aimed at finding and preparing the right data to answer the question posed with the problem statement. The task can be roughly divided into the following sections (do each in order):   
+  
 
 ### **2.1 Data Collection & Acquisition**
 **Objective**: Gather comprehensive, relevant datasets that align with your problem definition and business objectives.
@@ -175,11 +172,11 @@ The Data phase comes next, and is aimed at finding and preparing the right data 
 **Objective**: Evaluate the reliability, completeness, and suitability of collected data.
 
 **Key Tasks:**
-- Conduct comprehensive data profiling and quality audits
+- Conduct comprehensive data profiling and quality audits (sanity checks, for instance, like are human ages all positive and <115?)
 - Identify data integrity issues, inconsistencies, and anomalies
 - Assess completeness rates across all variables
 - Validate data against business rules and domain knowledge
-- Document data quality metrics and establish monitoring processes
+- Document data quality metrics and establish data quality monitoring processes
 
 **Critical Questions to Ask:**
 - What percentage of our data is missing, and is it missing at random?
@@ -195,7 +192,7 @@ The Data phase comes next, and is aimed at finding and preparing the right data 
 - Generate descriptive statistics for all variables
 - Create visualizations to understand distributions and relationships
 - Identify outliers, skewness, and unusual patterns
-- Analyze correlations between features and with target variables
+- Analyze correlations between features (columns in the table, also known as X) and with target variables (also known as Y)
 - Investigate temporal patterns and seasonality in time-series data
 - Examine class distributions for classification problems
 
@@ -203,10 +200,10 @@ The Data phase comes next, and is aimed at finding and preparing the right data 
 - What story is the data telling us about our problem domain?
 - Are there unexpected patterns that challenge our assumptions?
 - Which features show the strongest relationships with our target variable?
-- Are there obvious data leakage issues or unrealistic correlations?
+- Are there obvious data leakage issues (when information that wouldn't be available at prediction time in the real world accidentally gets included in your training data) or unrealistic correlations?
 - What domain expertise do we need to properly interpret these patterns?
 
-### **2.4 Data Preprocessing & Feature Engineering**
+### **2.4 Data Preprocessing**
 **Objective**: Transform raw data into a format suitable for machine learning algorithms while preserving important information.
 
 **Key Tasks:**
@@ -215,8 +212,6 @@ The Data phase comes next, and is aimed at finding and preparing the right data 
 - **Outlier Management**: Decide whether to remove, transform, or keep outliers based on domain context
 - **Feature Scaling**: Normalize or standardize numerical features, especially when they span vastly different ranges
 - **Categorical Encoding**: Apply appropriate encoding techniques (one-hot, label, target, or embeddings)
-- **Feature Creation**: Derive new features through domain knowledge, mathematical transformations, or automated methods
-- **Temporal Feature Engineering**: Extract relevant time-based features for temporal data
 
 **Critical Questions to Ask:**
 - What's the most appropriate way to handle missing data without introducing bias?
@@ -225,57 +220,6 @@ The Data phase comes next, and is aimed at finding and preparing the right data 
 - Are we creating any features that could lead to data leakage?
 - How do we balance feature complexity with model interpretability?
 
-### **2.5 Data Splitting Strategy**
-**Objective**: Create appropriate train/validation/test splits that enable unbiased model evaluation and proper hyperparameter tuning.
-
-**Key Tasks:**
-- **Training Set (60-70%)**: Used for model training and parameter learning
-- **Validation Set (15-20%)**: Used for hyperparameter tuning and model selection
-- **Test Set (15-20%)**: Used for final, unbiased performance evaluation
-- Implement proper stratification for classification problems to maintain class balance
-- Use time-based splits for temporal data to prevent data leakage
-- Consider cross-validation strategies for small datasets
-
-**Critical Questions to Ask:**
-- Is our split strategy appropriate for our data's temporal or hierarchical structure?
-- Are we maintaining representativeness across all splits?
-- Have we avoided any form of data leakage between sets?
-- Is our test set large enough to provide reliable performance estimates?
-- Should we consider specialized splitting strategies (e.g., group-based splits)?
-
-### **2.6 Data Documentation & Versioning**
-**Objective**: Establish comprehensive documentation and version control for reproducible ML workflows.
-
-**Key Tasks:**
-- Create detailed data dictionaries and schema documentation
-- Document all preprocessing steps and transformations applied
-- Implement data versioning and lineage tracking
-- Establish data governance policies and access controls
-- Create reproducible data preparation pipelines
-
-**Critical Questions to Ask:**
-- Can someone else reproduce our data preparation process exactly?
-- How will we track changes in our data over time?
-- What happens when new data sources become available?
-- How do we ensure data privacy and security throughout the process?
-- What metadata do we need to capture for future model updates?
-
-### **2.7 Validation & Sign-off**
-**Objective**: Ensure data readiness before proceeding to model development.
-
-**Key Tasks:**
-- Conduct final data quality checks and validation
-- Review preprocessing decisions with domain experts
-- Verify that data splits maintain statistical properties
-- Confirm alignment between processed data and business objectives
-- Document any assumptions or limitations for downstream phases
-
-**Critical Questions to Ask:**
-- Are we confident this data can answer our original business question?
-- Have we introduced any biases through our preprocessing choices?
-- Do our features make intuitive sense from a domain perspective?
-- What are the key limitations or blind spots in our prepared dataset?
-- Are we ready to invest time and resources in model development with this data?
 
 ---
 
