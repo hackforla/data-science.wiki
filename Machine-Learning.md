@@ -644,11 +644,12 @@ In short, the feature creation and data postprocessing phase transforms your cle
 - How stable are our importance rankings when we retrain models?
 
 ### **4.4 Recursive Feature Elimination (RFE)**
-**Objective**: Systematically eliminate less important features to optimize model performance and reduce complexity.
+**Objective**: Systematically eliminate less important features to optimize model performance and reduce complexity.  
 
 ![RFE](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs13369-021-06544-0/MediaObjects/13369_2021_6544_Fig2_HTML.png)
-*Image #: Recursive Feature Elimination Process*
-*Image Credit: [Article at Springer](https://link.springer.com/article/10.1007/s13369-021-06544-0)*
+  
+*Image #: Recursive Feature Elimination Process*  
+*Image Credit: [Article at Springer](https://link.springer.com/article/10.1007/s13369-021-06544-0)*  
 
 **Key Tasks:**
 - **RFE with Cross-Validation**: Implement systematic feature elimination with performance validation
