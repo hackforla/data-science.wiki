@@ -37,8 +37,9 @@ Here's an example LLM prompt I use all the time:
 **(list the columns of your data pool)"**  
   
 Submit that prompt to get the iterative process started working with an LLM.    
-Take note of this prompt you will be using it when you reach Step 2, after the requirements are documented.  
-*LLMs have a tendency to summarize in their responses unless you specify what you want returned. The trick is to get a detailed outline of your problem, including steps, and then ask for code one step at a time, pasting the step outline back in to create detailed code:*  
+Take note of this prompt you will be using it when you reach Step 2, after the requirements are documented.
+> [!TIP]  
+> *LLMs have a tendency to summarize in their responses unless you specify what you want returned. The trick is to get a detailed outline of your problem, including steps, and then ask for code one step at a time, pasting the step outline back in to create detailed code:*  
 
 LLM ML technique:  
 
