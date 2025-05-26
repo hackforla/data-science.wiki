@@ -73,7 +73,7 @@ Gather relevant datasets from internal systems, public sources, or third-party p
 ### 3. Feature Engineering & Selection
 Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance. Here you should measure feature importance using tools such as a correlation matrix, mutual information scores, and Random Forest rankings. Once you have this you can do Recursive Feature Elimination as you move into step 4 (the model needs to be in training).
 
-![Feature Engineering Phases](https://www.tenupsoft.com/blog/building-robust-ml-pipelines-focus-on-data-preprocessing-and-feature-engineering.html)  
+![Feature Engineering Phases](https://www.tenupsoft.com/images/blogs/building-robust-ml-pipelines-internal-image-1.png)  
 *Image 4: Feature Engineering Phases*  
 *Image Credit: [Building Robust ML Pipelines: Focus on Data Preprocessing and Feature Engineering](https://www.tenupsoft.com/blog/building-robust-ml-pipelines-focus-on-data-preprocessing-and-feature-engineering.html)*  
 
