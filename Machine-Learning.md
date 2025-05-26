@@ -38,8 +38,8 @@ Here's an example LLM prompt I use all the time:
   
 Submit that prompt to get the iterative process started working with an LLM.    
 Take note of this prompt you will be using it when you reach Step 2, after the requirements are documented.
-> [!TIP]  
-> *LLMs have a tendency to summarize in their responses unless you specify what you want returned. The trick is to get a detailed outline of your problem, including steps, and then ask for code one step at a time, pasting the step outline back in to create detailed code:*  
+
+*LLMs have a tendency to summarize in their responses unless you specify what you want returned. The trick is to get a detailed outline of your problem, including steps, and then ask for code one step at a time, pasting the step outline back in to create detailed code:*  
 
 LLM ML technique:  
 
@@ -182,7 +182,7 @@ These metrics form the foundation for calculating important evaluation measures 
 - **Recall (Sensitivity)** = TP / (TP + FN) measures how many of the actual positives were correctly identified.
 - **Specificity** = TN / (TN + FP) measures how many actual negatives were correctly identified.
 
-The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error. So the performance level required of your model can be dictated by any of the above metrics, individually or in conjunction. Also, performance is typically measured in custom metrics, or in metrics that matter to project, as in dollars and cents or click-throughs, transactions, conversions, etc.
+The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error. So the performance level required of your model can be dictated by any of the above metrics, individually or in conjunction. Also, performance is typically measured in custom metrics, or in metrics that matter to the project, as in dollars and cents or click-throughs, transactions, conversions, etc.
 
 Now that we have had a general discussion of the aims of step 1, let's look at a detailed breakdown:
 
@@ -360,19 +360,19 @@ In short, the requirements stage involves defining the business problem clearly,
 
 How to move forward? Brainstorm on your own and with your team about the problem statement and then the requirements, and once you have a draft of them both put them into ChatGPT or your favorite chatbot (as of this writing Claude Opus 4 is better at coding tasks) and explain your project to the LLM. Then at the end of the prompt ask it what kind of questions you should be asking to expand your document, and what other considerations exist for the question you are trying to answer.
 
-**IMPORTANT TIP: One good way to proceed is to take your final problem statement and requirements document, upload it to ChatGPT, and copy and paste in this entire wiki page (context windows are more than enough nowadays) to the following prompt:**
+> [!TIP]
+> Again, one good way to proceed to steps 2-7 is to take your final problem statement and requirements document, upload it to ChatGPT, and copy and paste in this entire wiki page (context windows are more than enough nowadays) with the following prompt:
 
 **ChatGPT Prompt:**
 
 **"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (Shift+Enter, then paste in a copy of this wiki, then Shift+Enter) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
-
-**(list the columns of your data pool)"**
+**(list the columns of your data)"**
 
 This prompt is so powerful I'm repeating it here twice.
 
 *Remember to use Shift+Enter to create new lines between segments of your question before pressing Enter to submit your prompt. This helps the LLM to distinguish different parts of your query.*
 
-What will come out is a detailed plan for the ML project. After that comes out you can start asking for code snippets to do the steps 2-7 one step at a time according to the plan it generated.  
+What will come out is a detailed plan for the ML project. After that comes out you can start asking for code snippets <ins> one sub-step at a time </ins> to do the steps 2-7 one step at a time according to the plan it generated.  
 
 <br>
 <br>
