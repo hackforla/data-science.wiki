@@ -39,13 +39,13 @@ Submit that prompt to get the iterative process started working with an LLM.
 Take note of this prompt you will be using it when you reach Step 2, after the requirements are documented.
 *LLMs have a tendency to summarize in their responses unless you specify what you want returned. The trick is to get a detailed outline of your problem, including steps, and then ask for code one step at a time, pasting the step outline back in to create detailed code:*
 
-LLM ML technique:
+LLM ML technique:  
 
-A) Generate Requirements
-B) Use that and this wiki to generate an outline for your project
-C) Paste in pieces of the project outline and pieces of this ML Wiki (again) to generate code
-D) Construct a Jupyter notebook one section at a time being flexible so you answer the research question with insights, OR...
-E) Train up and evaluate a model to use in online inference
+A) Generate Requirements  
+B) Use that and this wiki to generate an outline for your project  
+C) Paste in pieces of the project outline and pieces of this ML Wiki (again) to generate code  
+D) Construct a Jupyter notebook one section at a time being flexible so you answer the research question with insights, OR...  
+E) Train up and evaluate a model to use in online inference  
 
 Let's start with a brief description of each of these 7 steps:
 
