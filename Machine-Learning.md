@@ -11,6 +11,8 @@ Machine Learning is a way of taking data and turning it into insights. We use co
 
 The formal definition of Machine Learning is "to perform a task or calculation without an explicit program". That is, machine learning does not proceed with rules that lead to a determined outcome. Instead, mathematical algorithms are trained on data that then can predict the class or value of unseen data when it is passed to a trained model. 
 
+# Machine Learning Lifecycle
+
 In this Wiki we will cover the ML process and lifecycle, starting from the beginning and proceeding in order through the steps necessary to get an ML system working. They are:
 
 1) Problem Statement/Requirements
@@ -21,7 +23,9 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 6) Deployment
 7) Post-Deployment
 
-Each section will have an explanation, and some sample code. What is important is to grasp the principles. Other manuals on machine learning may have a different number of steps but I have combined them in a rational way so you only have 7 to memorize. Today Machine Learning projects are done very easily with the use of ChatGPT or another LLM so there will be some discussion about how to do this interleaved into the detailed steps of the ML process. When you are done with this wiki you will be able to take a pool of data, and head over to ChatGPT to generate code to create a dataset, perform steps 1-7 and get a model ready to perform predictions, also known as inference.
+Each section will have an outline consisting of tasks and questions to ask, and sometimes some sample code. What is important is to grasp the principles. Other manuals on machine learning may have a different number of steps but I have combined them in a rational way so you only have 7 to memorize. Today Machine Learning projects are done very easily with the use of ChatGPT or another LLM so there will be some discussion about how to do this interleaved into the detailed steps of the ML process. When you are done with this wiki you will be able to take a pool of data, and head over to ChatGPT to generate code to create a dataset, perform steps 1-7 and get a model ready to perform predictions, also known as inference.
+
+**IMPORTANT NOTE: In the outlines to follow, the list of tasks is comprehensive. You may not need to perform ALL of the tasks listed in each step (because some are optional, like PCA), but you SHOULD ask all the critical questions listed below to make sure you have done a thorough job. The answers to the questions provided in each step will guide you to which tasks are required, and which are optional, for your project.**
 
 Let's start with a brief description of each of these 7 steps:
 
@@ -71,7 +75,7 @@ Now let's look deeper into each section with an eye to detail and implementation
 <br>
 <br>
 
-## 1. Problem Statement/Requirements
+## 1. Problem Statement/Requirements Initial Discussion
 
 What are you trying to prove? What are you trying to do? Usually the task of the Machine Learning Engineer is to answer the questions posed by the Data Scientist and the Data Engineer. Once the question has been answered, a trained model can be put into service to perform some task that is usually integrated into an app or online workflow.
 
@@ -139,7 +143,7 @@ The relative importance of minimizing FP versus FN depends on your specific use 
 Now that we have had a general discussion of the aims of step 1, let's look at a detailed breakdown:
 
 
-## **1. Requirements & Problem Definition**
+## **1. Requirements & Problem Definition Outline**
 
 ### **1.1 Business Problem Identification & Scoping**
 **Objective**: Clearly articulate the business challenge and translate it into a well-defined machine learning problem.
@@ -311,6 +315,18 @@ Now that we have had a general discussion of the aims of step 1, let's look at a
 In short, the requirements stage involves defining the business problem clearly, determining the appropriate machine learning approach (supervised, unsupervised, or reinforcement learning), establishing success metrics and performance benchmarks, and identifying constraints such as latency, accuracy requirements, and resource limitations. To formulate an effective problem statement for machine learning, you should specify the business objective in measurable terms, define what constitutes success with concrete metrics, identify the target variable or outcome you want to predict or optimize, describe the available data sources and any known limitations, establish the acceptable trade-offs between different types of errors (such as false positives versus false negatives), and outline operational constraints including deployment requirements, computational resources, and timeline expectations. A well-crafted problem statement serves as the foundation for all subsequent decisions in the machine learning pipeline, ensuring that technical efforts align with business value and that the final solution addresses the actual problem rather than just demonstrating technical capability. This is a team document that should result from many meetings and possibly the input of many parties. It is a proposal for what to do and will guide the project through the remaining steps in the process. Having a requirements document that is satisfactory and approved by management is critically important for you to deliver what is expected and the success of your project will be measured by what was agreed to in this document.
 
 How to move forward? Brainstorm on your own and with your team about the problem statement and then the requirements, and once you have a draft of them both put them into ChatGPT or your favorite chatbot (as of this writing Claude Opus 4 is better at coding tasks) and explain your project to the LLM. Then at the end of the prompt ask it what kind of questions you should be asking to expand your document, and what other considerations exist for the question you are trying to answer.
+
+**IMPORTANT TIP: One good way to proceed is to take your final problem statement and requirements document, upload it to ChatGPT, and copy and paste in this entire wiki page (context windows are more than enough nowadays) to the following prompt:
+
+ChatGPT Prompt:
+
+"Hello, today we will be generating a research plan for answering the problem posed in the uploaded document. Please apply the following process (paste in a copy of this wiki) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:
+
+(list the columns of your data pool)"**
+
+*Remember to use Shift+Enter to create new lines between segments of your question before pressing Enter to submit your prompt. This helps the LLM to distinguish different parts of your query.*
+
+What will come out is a detailed plan for the ML project. After that comes out you can start asking for code snippets to do the steps 2-7 one step at a time according to the plan it generated.  
 
 <br>
 <br>
