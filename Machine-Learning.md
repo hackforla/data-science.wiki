@@ -330,7 +330,7 @@ How to move forward? Brainstorm on your own and with your team about the problem
 
 **ChatGPT Prompt:**
 
-**"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (paste in a copy of this wiki) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
+**"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (Shift+Enter, then paste in a copy of this wiki, then Shift+Enter) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
 
 **(list the columns of your data pool)"**
 
