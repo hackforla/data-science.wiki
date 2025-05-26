@@ -65,6 +65,11 @@ Define the business problem, success metrics, and project scope. Determine wheth
 ### 2. Data Collection, Exploration & Preprocessing
 Gather relevant datasets from internal systems, public sources, or third-party providers while ensuring legal compliance and data quality. Perform exploratory data analysis to understand distributions, patterns, and anomalies. Handle missing values, remove duplicates, normalize numerical features, and encode categorical variables appropriately. It's very important to scale features that fall in a range far outside the range of other variables. Scaling is just generally good practice for an ML to learn better and makes training much faster.
 
+![ML Data Process](https://media.geeksforgeeks.org/wp-content/uploads/data-processing.png)  
+*Image 3: The Data Process in ML*  
+*Image Credit: [ML|Understanding Data Processing](https://www.geeksforgeeks.org/ml-understanding-data-processing/)*  
+
+
 ### 3. Feature Engineering & Selection
 Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance. Here you should measure feature importance using tools such as a correlation matrix, mutual information scores, and Random Forest rankings. Once you have this you can do Recursive Feature Elimination as you move into step 4 (the model needs to be in training).
 
