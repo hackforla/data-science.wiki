@@ -70,7 +70,6 @@ Now let's look deeper into each section with an eye to detail and implementation
 <br>
 <br>
 <br>
----
 
 ## 1. Problem Statement/Requirements
 
@@ -139,7 +138,6 @@ The relative importance of minimizing FP versus FN depends on your specific use 
 
 Now that we have had a general discussion of the aims of step 1, let's look at a detailed breakdown:
 
-# Requirements & Problem Definition
 
 ## **1. Requirements & Problem Definition**
 
@@ -317,7 +315,7 @@ How to move forward? Brainstorm on your own and with your team about the problem
 <br>
 <br>
 <br>
- ---
+
 
 ## 2. Data
 
@@ -555,7 +553,6 @@ In short, the feature creation and data postprocessing phase transforms your cle
 <br>
 <br>
 
----
 
 # Model Selection & Training
 
@@ -621,6 +618,8 @@ In short, the feature creation and data postprocessing phase transforms your cle
 **Objective**: Systematically eliminate less important features to optimize model performance and reduce complexity.
 
 ![RFE](https://www.researchgate.net/publication/362796933/figure/fig5/AS:11431281079995364@1660964257482/Procedure-of-recursive-feature-elimination-RFE.png)
+*Image #: Recursive Feature Elimination Process*
+*Image Credit: [Article at ResearchGate](https://www.researchgate.net/figure/Procedure-of-recursive-feature-elimination-RFE_fig5_362796933)*
 
 **Key Tasks:**
 - **RFE with Cross-Validation**: Implement systematic feature elimination with performance validation
