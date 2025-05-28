@@ -113,13 +113,15 @@ Create new features from existing data through transformations, combinations, or
 Choose appropriate algorithms based on your problem type, data size, and interpretability requirements. Train multiple candidate models including linear models, tree-based methods, and neural networks, comparing test set results.
 
 ![Some ML Models](https://dezyre.gumlet.io/images/blog/model-selection-in-machine-learning/Model_Selection_in_Machine_Learning_for_Different_Models.png?w=1100&dpr=1.0)  
-*Image 4: Some of the Most Popular ML Models*
-*Image Credit: [Model Selection at ProjectPRo](https://www.projectpro.io/article/model-selection-in-machine-learning/824)
+  
+*Image 4: Some of the Most Popular ML Models*  
+*Image Credit: [Model Selection at ProjectPRo](https://www.projectpro.io/article/model-selection-in-machine-learning/824*)  
 
 
-![Model Selection](https://i.pinimg.com/originals/f7/5a/2a/f75a2a1625160d090b2e435def7012a3.png)
-*Image #: Model Selection SEQUENTIAL Process (Each step in order)*
-*Image Credit: [Model Selection at Schinema](https://schinema.blogspot.com/2023/12/model-selection-machine-learning.html)*
+![Model Selection](https://i.pinimg.com/originals/f7/5a/2a/f75a2a1625160d090b2e435def7012a3.png)  
+
+*Image #: Model Selection SEQUENTIAL Process (Each step in order)*  
+*Image Credit: [Model Selection at Schinema](https://schinema.blogspot.com/2023/12/model-selection-machine-learning.html)*  
 
 <br>
 
@@ -150,6 +152,12 @@ When datasets are small, we use a technique called "Leave-One-Out Validation", w
 
 ### 6. Deployment & Integration
 Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements. You may also want to containerize your app/model with Docker to ensure portability and reproducibility.
+
+![Online Deployment Diagram](https://miro.medium.com/v2/resize:fit:720/format:webp/1*T9QYbMN_kSMXcaRb59dK8Q.png)
+*Image #: Online Deployment Overview*
+*Image Credit: [Real-Time ML Operational Deployment Pipeline](https://medium.com/@FrankAdams7/step-by-step-breakdown-of-real-time-ml-operational-deployment-pipeline-848f290eb5d9)
+
+*Don't be daunted by this diagram, this only applies to deploying an online inference service. You may not need to do that.*
 
 <br>
 
