@@ -107,6 +107,10 @@ Choose appropriate algorithms based on your problem type, data size, and interpr
 
 <br>
 
+![Model Selection](https://dotnettrickscloud.blob.core.windows.net/img/machinelearning/3720230601010440.webp)
+*Image #: Model Selection Process*
+*Image Credit: [Model Selection at ScholarHat](https://www.scholarhat.com/tutorial/machinelearning/model-selection-for-machine-learning)*
+
 ### 5. Hyperparameter Tuning, Evaluation & Validation
 Optimize model parameters using techniques like grid search, random search, or Bayesian optimization with cross-validation to ensure robust parameter selection. Assess model performance using appropriate metrics and compare models using statistical tests, considering business-relevant metrics beyond accuracy. Understand feature importance, model predictions, and potential biases while validating model behavior on edge cases to ensure results align with domain knowledge and business logic. There is also a special data splitting technique called K-Fold cross validation that works well for hyperparameter tuning, where the data is split into k folds where k = 5 to 10 usually. More information at the below link:
 
