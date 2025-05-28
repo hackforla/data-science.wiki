@@ -36,9 +36,11 @@ Here's an example LLM prompt I use all the time:
 
 **ChatGPT Prompt:**
 
+```
 **"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (Shift+Enter, then paste in a copy of this wiki, then Shift+Enter) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
 
 **(list the columns of your data pool)"**  
+```
   
 Submit that prompt to get the iterative process started working with an LLM.    
 Take note of this prompt you will be using it when you reach Step 2, after the requirements are documented.
@@ -382,8 +384,10 @@ How to move forward? Brainstorm on your own and with your team about the problem
 
 **ChatGPT Prompt:**
 
-**"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (Shift+Enter, then paste in a copy of this wiki, then Shift+Enter) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
+```
+"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document. Please apply the following process (Shift+Enter, then paste in a copy of this wiki, then Shift+Enter) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:
 **(list the columns of your data)"**
+```
 
 This prompt is so powerful I'm repeating it here twice.
 
@@ -627,7 +631,7 @@ In short, the feature creation and data postprocessing phase transforms your cle
 <br>
 <br>
 
-## **4. Model Selection & Training**
+## **4. Model Selection & Training Outline**
 
 ### **4.1 Algorithm Selection Strategy**
 **Objective**: Choose appropriate algorithms based on problem type, data characteristics, and business requirements.
@@ -778,7 +782,7 @@ In short, the model selection and training phase involves systematically choosin
 <br>
 <br>
 
-## **5. Hyperparameter Tuning, Evaluation & Validation**
+## **5. Hyperparameter Tuning, Evaluation & Validation Outline**
 
 ### **5.1 Comprehensive Hyperparameter Optimization**
 **Objective**: Systematically optimize model parameters to achieve peak performance while avoiding overfitting to validation data.
@@ -959,9 +963,7 @@ In short, the hyperparameter tuning, evaluation and validation phase involves sy
 
 <br>
 
-# Deployment & Integration
-
-## **6. Deployment & Integration**
+## **6. Deployment & Integration Outline**
 
 ### **6.1 Deployment Strategy & Architecture Planning**
 **Objective**: Design and plan the optimal deployment architecture that meets performance, scalability, and business requirements.
@@ -1152,7 +1154,6 @@ In short, the hyperparameter tuning, evaluation and validation phase involves sy
 - What support resources are available during the critical go-live period?
 - How will we measure success in the first weeks and months after deployment?
 
----
 
 **Critical Transition Point**: At this stage, you should have a fully deployed, integrated, and monitored ML system running in production. The model should be seamlessly integrated into business processes, with robust monitoring and alerting in place to ensure ongoing reliability. Operational teams should be trained and equipped to manage the system, with clear documentation and support processes. You're now ready to transition into the ongoing maintenance and optimization phase of the ML lifecycle.
 
@@ -1164,9 +1165,7 @@ In short, the deployment and integration phase involves transitioning your valid
 
 <br>
 
-# Model Maintenance & Lifecycle Management
-
-## **7. Model Maintenance & Lifecycle Management**
+## **7. Model Maintenance & Lifecycle Management (Post-Deployment) Outline**
 
 ### **7.1 Continuous Performance Monitoring & Analysis**
 **Objective**: Systematically track model performance over time to detect degradation and identify optimization opportunities.
