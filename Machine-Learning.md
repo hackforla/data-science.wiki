@@ -169,9 +169,14 @@ Deploy the model to production environments using appropriate infrastructure. Im
 ### 7. Post-Deployment
 Monitor model performance, data drift, and system health in production with alerts for performance degradation. Establish procedures for model retraining and updates. Document the entire pipeline, model assumptions, and deployment procedures while maintaining version control, testing protocols, and regulatory compliance.  
 
+![Monitoring ML](https://usenotioncms.com/proxy/block/26d57220-3adc-41ff-b1be-901666feed99%2Ff6d2bdc1-b8c0-414a-86dc-d503943a98e1%2Fmonitoring_flow_light_(2).jpg)  
+*Image #: The Post-Deployment Monitoring Workflow*  
+*Image Credit: [Monitoring Workflow for ML Systems at nannyML](https://www.nannyml.com/blog/machine-learning-monitoring-workflow)*  
 
-
-
+![Post-Deployment Tests](https://miro.medium.com/v2/resize:fit:720/format:webp/1*LFnVVlLrgrvXQ5ScrHVKjg.jpeg) 
+*Image #: Post-Deployment Tests*  
+*Image Credit: [Testing in Production, the safe Way at Medium](https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1)*    
+ 
 
 Now let's look deeper into each section with an eye to detail and implementation.
 
