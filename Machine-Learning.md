@@ -48,7 +48,7 @@ Here's an example LLM prompt I use all the time:
 **"Hello, today we will be generating a research plan for answering the problem posed in the uploaded requirements document.  
 Please apply the following process (Shift+Enter, then paste in a copy of this wiki, then Shift+Enter) to that document to generate a detailed plan while paying attention to what tasks are required and which are optional given this general description of the data we have:**
   
-**(list the columns of your data pool)"**  
+**(list the column titles of your data pool)"**  
 ```
   
 Submit that prompt to get the iterative process started working with an LLM.    
