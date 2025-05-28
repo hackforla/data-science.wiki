@@ -181,7 +181,9 @@ Monitor model performance, data drift, and system health in production with aler
 *Image Credit: [Testing in Production, the safe Way at Medium](https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1)*    
  
 
-Now let's look deeper into each section with an eye to detail and implementation.
+Now let's look deeper into each section with an eye to detail. 
+
+**Specific implementation procedures (and code) will come out of your chats with the LLM and online research.**    
 
 <br>
 <br>
@@ -249,9 +251,10 @@ These metrics form the foundation for calculating important evaluation measures 
 - **Recall (Sensitivity)** = TP / (TP + FN) measures how many of the actual positives were correctly identified.
 - **Specificity** = TN / (TN + FP) measures how many actual negatives were correctly identified.
 
-The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error. So the performance level required of your model can be dictated by any of the above metrics, individually or in conjunction. Also, performance is typically measured in custom metrics, or in metrics that matter to the project, as in dollars and cents or click-throughs, transactions, conversions, etc.
-
-Now that we have had a general discussion of the aims of step 1, let's look at a detailed breakdown:
+The relative importance of minimizing FP versus FN depends on your specific use case and the costs associated with each type of error. So the performance level required of your model can be dictated by any of the above metrics, individually or in conjunction. Also, performance is typically measured in custom metrics, or in metrics that matter to the project, as in dollars and cents or click-throughs, transactions, conversions, etc.  
+  
+  
+Now that we have had a general discussion of the aims of step 1, let's look at a detailed breakdown:  
 
 
 ## **1. Requirements & Problem Definition Outline**
