@@ -30,8 +30,8 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 
 ![ML Process](https://d33idl3etu5qjr.cloudfront.net/acorn/images/ml_process.width-1200.png)  
 
-*Image 1: The ML Process steps 2-6*
-*Image Credit: [Models of Machine Learning at Oak Tree Technologies](https://oak-tree.tech/blog/ml-models)*  
+*Image 1: The ML Process steps 2-6*  
+*Image Credit: [Models of Machine Learning at Oak Tree Technologies](https://oak-tree.tech/blog/ml-models)*    
 
 
 Each section will have an outline consisting of tasks and questions to ask, and sometimes some sample code. What is important is to grasp the principles. Other manuals on machine learning may have a different number of steps but I have combined them in a rational way so you only have 7 to memorize. Today Machine Learning projects are done very easily with the use of ChatGPT or another LLM so there will be some discussion about how to do this interleaved into the detailed steps of the ML process. When you are done with this wiki you will be able to take a pool of data, and head over to ChatGPT to generate code to create a dataset, perform steps 1-7 and get a model ready to perform predictions, also known as inference. The idea is to read the Wiki start to finish ONCE, then use it thereafter as structure for working with an LLM on each step one at a time.
