@@ -158,12 +158,19 @@ Deploy the model to production environments using appropriate infrastructure. Im
 *Image #: Online Deployment Overview*
 *Image Credit: [Real-Time ML Operational Deployment Pipeline](https://medium.com/@FrankAdams7/step-by-step-breakdown-of-real-time-ml-operational-deployment-pipeline-848f290eb5d9)
 
-*Don't be daunted by this diagram, this only applies to deploying an online inference service. You may not need to do that.*
+*Don't be daunted by the above diagram, this only applies to deploying an online inference service. You may not need to do that.*
+
+![MLOps](https://miro.medium.com/v2/resize:fit:720/format:webp/1*Lse1JGjCnuelQeUwkkKNKw.jpeg)  
+*Image #: MLOps Overview*  
+*Image Credit: [Best Practices to Deploying your ML Model at Medium](https://blog.devops.dev/best-practices-to-deploying-your-ml-model-d640a0f071f1)*
 
 <br>
 
 ### 7. Post-Deployment
 Monitor model performance, data drift, and system health in production with alerts for performance degradation. Establish procedures for model retraining and updates. Document the entire pipeline, model assumptions, and deployment procedures while maintaining version control, testing protocols, and regulatory compliance.  
+
+
+
 
 
 Now let's look deeper into each section with an eye to detail and implementation.
