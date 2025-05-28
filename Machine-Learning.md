@@ -132,8 +132,8 @@ Optimize model parameters using techniques like grid search, random search, or B
 
 ![Post-Model Selection Model Evaluation](https://daxg39y63pxwu.cloudfront.net/images/blog/model-selection-in-machine-learning/Model_Evaluation_and_Selection_in_Data_Mining.png)  
 
-*Image 8: Data Mining for Model evaluation*
-*Image Credit: [Model Selection at ProjectPro](https://www.projectpro.io/article/model-selection-in-machine-learning/824)*
+*Image 8: Data Mining for Model evaluation*  
+*Image Credit: [Model Selection at ProjectPro](https://www.projectpro.io/article/model-selection-in-machine-learning/824)*  
 
 ![K-Fold Cross Validation](https://miro.medium.com/v2/resize:fit:720/format:webp/0*4Kx7gSi8lvab825d.png)  
 
