@@ -76,11 +76,11 @@ Let's start with a brief description of each of these 7 steps:
 Define the business problem, success metrics, and project scope. Determine whether you need supervised, unsupervised, or reinforcement learning. Establish performance benchmarks and constraints like latency, accuracy requirements, and resource limitations (and more).
 
 ![Requirements Gathering Techniques](https://www.h2kinfosys.com/blog/wp-content/uploads/2022/09/Info1-36-Important-RGT.png)   
-*Image 1: Requirements Gathering Techniques*  
+*Image 2: Requirements Gathering Techniques*  
 *Image Credit: [Importance of Requirements Gathering for Business Analysts](https://www.h2kinfosys.com/blog/the-importance-of-requirements-gathering-for-a-business-analyst/)*  
 
 ![Why Requirements](https://media.geeksforgeeks.org/wp-content/uploads/20240131170524/Why-is-Requirement-Gathering-important-in-Software-Development.webp)  
-*Image 2: Why Requirements Gathering is Important*  
+*Image 3: Why Requirements Gathering is Important*  
 *Image Credit: [Importance of Requirements Gathering in Software Development](https://www.geeksforgeeks.org/importance-of-requirement-gathering-in-software-development/)*  
 
 <br>
@@ -89,7 +89,7 @@ Define the business problem, success metrics, and project scope. Determine wheth
 Gather relevant datasets from internal systems, public sources, or third-party providers while ensuring legal compliance and data quality. Perform exploratory data analysis to understand distributions, patterns, and anomalies. Handle missing values, remove duplicates, normalize numerical features, and encode categorical variables appropriately. It's very important to scale features that fall in a range far outside the range of other variables. Scaling is just generally good practice for an ML to learn better and makes training much faster.
 
 ![ML Data Process](https://media.geeksforgeeks.org/wp-content/uploads/data-processing.png)  
-*Image 3: The Data Process in ML*  
+*Image 4: The Data Process in ML*  
 *Image Credit: [ML | Understanding Data Processing](https://www.geeksforgeeks.org/ml-understanding-data-processing/)*  
 
 <br>
@@ -98,12 +98,12 @@ Gather relevant datasets from internal systems, public sources, or third-party p
 Create new features from existing data through transformations, combinations, or domain-specific calculations. Generate polynomial features, interaction terms, or time-based features as relevant to your problem. Identify the most relevant features using statistical tests, correlation analysis, or model-based importance scores, removing redundant or irrelevant features to improve model performance. Here you should measure feature importance using tools such as a correlation matrix, mutual information scores, and Random Forest rankings. Once you have this you can do Recursive Feature Elimination as you move into step 4 (the model needs to be in training).
 
 ![Feature Engineering Phases](https://www.tenupsoft.com/images/blogs/building-robust-ml-pipelines-internal-image-1.png)  
-*Image 4: Feature Engineering Phases*  
+*Image 5: Feature Engineering Phases*  
 *Image Credit: [Building Robust ML Pipelines: Focus on Data Preprocessing and Feature Engineering](https://www.tenupsoft.com/blog/building-robust-ml-pipelines-focus-on-data-preprocessing-and-feature-engineering.html)*  
 
 
 ![Feature Engineering](https://serokell.io/files/nl/nl5ojqwx.Feature__Engineering_pic4.png)   
-*Image 5: Some Feature Engineering Techniques*  
+*Image 6: Some Feature Engineering Techniques*  
 *Image Credit: [Feature Engineering for Machine Learning](https://serokell.io/blog/feature-engineering-for-machine-learning)*  
 
 - **Data Splitting happens here**: Here you divide your dataset into training, validation, and test sets with proper stratification for classification problems and time-based splits for temporal data. The training set is to prepare and teach the model, the validation set is to tune the model, and the test set is provide the final performance metrics of how the model is doing. The usual split is 50-80% training data and 10-25% each for the validation and test sets. What's not included here? Unseen data. This is the data that will come in later on during deployment when the model is actually in service. Data splitting has to happen before feature scaling so there isn't data leakage of the test set characteristics into the training data.
@@ -115,13 +115,13 @@ Choose appropriate algorithms based on your problem type, data size, and interpr
 
 ![Some ML Models](https://dezyre.gumlet.io/images/blog/model-selection-in-machine-learning/Model_Selection_in_Machine_Learning_for_Different_Models.png?w=1100&dpr=1.0)  
   
-*Image 4: Some of the Most Popular ML Models*  
+*Table 1: Some of the Most Popular ML Models*  
 *Image Credit: [Model Selection at ProjectPRo](https://www.projectpro.io/article/model-selection-in-machine-learning/824*)  
 
 
 ![Model Selection](https://i.pinimg.com/originals/f7/5a/2a/f75a2a1625160d090b2e435def7012a3.png)  
 
-*Image #: Model Selection SEQUENTIAL Process (Each step in order)*  
+*Image 7: Model Selection SEQUENTIAL Process (Each step in order)*  
 *Image Credit: [Model Selection at Schinema](https://schinema.blogspot.com/2023/12/model-selection-machine-learning.html)*  
 
 <br>
@@ -132,19 +132,19 @@ Optimize model parameters using techniques like grid search, random search, or B
 
 ![Post-Model Selection Model Evaluation](https://daxg39y63pxwu.cloudfront.net/images/blog/model-selection-in-machine-learning/Model_Evaluation_and_Selection_in_Data_Mining.png)  
 
-*Image #: Data Mining for Model evaluation*
+*Image 8: Data Mining for Model evaluation*
 *Image Credit: [Model Selection at ProjectPro](https://www.projectpro.io/article/model-selection-in-machine-learning/824)*
 
 ![K-Fold Cross Validation](https://miro.medium.com/v2/resize:fit:720/format:webp/0*4Kx7gSi8lvab825d.png)  
 
-*Image 1: K-Fold Cross Validation*    
+*Image 9: K-Fold Cross Validation*    
 *Image Credit:  [K-Fold Cross Validation at Medium](https://medium.com/@lakshmiprabharamesh1993/working-of-k-fold-cross-validation-c2174a14823e)*  
 
 There is also a variant of K-Fold validation for multi-class or imbalanced class problems called Stratified K-Fold that is important to use for your model to learn correctly when trained for these problems. This preserves the class proportions across all folds:
 
 ![Stratified K-Fold Cross Validation](https://dataaspirant.com/wp-content/uploads/2020/12/8-Stratified-K-Fold-Cross-Validation-2048x1376.png)  
 
-*Image 2: Stratified K-Fold Cross-Validation*  
+*Image 10: Stratified K-Fold Cross-Validation*  
 *Image Credit: [Cross-Validation at Data Aspirant](https://dataaspirant.com/cross-validation/)*
 
 When datasets are small, we use a technique called "Leave-One-Out Validation", which you can read about at the above link if you are facing that problem, for instance, if your dataset is only 100 observations or fewer.
@@ -154,14 +154,16 @@ When datasets are small, we use a technique called "Leave-One-Out Validation", w
 ### 6. Deployment & Integration
 Deploy the model to production environments using appropriate infrastructure. Implement APIs, batch processing pipelines, or real-time serving systems. Consider scalability and security requirements. You may also want to containerize your app/model with Docker to ensure portability and reproducibility.
 
-![Online Deployment Diagram](https://miro.medium.com/v2/resize:fit:720/format:webp/1*T9QYbMN_kSMXcaRb59dK8Q.png)
-*Image #: Online Deployment Overview*
-*Image Credit: [Real-Time ML Operational Deployment Pipeline](https://medium.com/@FrankAdams7/step-by-step-breakdown-of-real-time-ml-operational-deployment-pipeline-848f290eb5d9)
+![Online Deployment Diagram](https://miro.medium.com/v2/resize:fit:720/format:webp/1*T9QYbMN_kSMXcaRb59dK8Q.png)  
+
+*Image 11: Online Deployment Overview*  
+*Image Credit: [Real-Time ML Operational Deployment Pipeline](https://medium.com/@FrankAdams7/step-by-step-breakdown-of-real-time-ml-operational-deployment-pipeline-848f290eb5d9)  
 
 *Don't be daunted by the above diagram, this only applies to deploying an online inference service. You may not need to do that.*
 
 ![MLOps](https://miro.medium.com/v2/resize:fit:720/format:webp/1*Lse1JGjCnuelQeUwkkKNKw.jpeg)  
-*Image #: MLOps Overview*  
+
+*Image 12: MLOps Overview*  
 *Image Credit: [Best Practices to Deploying your ML Model at Medium](https://blog.devops.dev/best-practices-to-deploying-your-ml-model-d640a0f071f1)*
 
 <br>
@@ -170,11 +172,12 @@ Deploy the model to production environments using appropriate infrastructure. Im
 Monitor model performance, data drift, and system health in production with alerts for performance degradation. Establish procedures for model retraining and updates. Document the entire pipeline, model assumptions, and deployment procedures while maintaining version control, testing protocols, and regulatory compliance.  
 
 ![Monitoring ML](https://usenotioncms.com/proxy/block/26d57220-3adc-41ff-b1be-901666feed99%2Ff6d2bdc1-b8c0-414a-86dc-d503943a98e1%2Fmonitoring_flow_light_(2).jpg)  
-*Image #: The Post-Deployment Monitoring Workflow*  
-*Image Credit: [Monitoring Workflow for ML Systems at nannyML](https://www.nannyml.com/blog/machine-learning-monitoring-workflow)*  
+*Image 13: The Post-Deployment Monitoring Workflow*  
+*Image Credit: [Monitoring Workflow for ML Systems at nannyML](https://www.nannyml.com/blog/machine-learning-monitoring-workflow)*    
 
-![Post-Deployment Tests](https://miro.medium.com/v2/resize:fit:720/format:webp/1*LFnVVlLrgrvXQ5ScrHVKjg.jpeg) 
-*Image #: Post-Deployment Tests*  
+![Post-Deployment Tests](https://miro.medium.com/v2/resize:fit:720/format:webp/1*LFnVVlLrgrvXQ5ScrHVKjg.jpeg)  
+  
+*Image 14: Post-Deployment Tests*  
 *Image Credit: [Testing in Production, the safe Way at Medium](https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1)*    
  
 
@@ -236,7 +239,7 @@ These are the four outcomes in a binary classification confusion matrix:
 
 ![Confusion Matrix](https://images.prismic.io/encord/edfa849b-03fb-43d2-aba5-1f53a8884e6f_image5.png?auto=compress,format)
     
-*Table 1: A Confusion Matrix*  
+*Table 2: A Confusion Matrix*  
 *Image Credit: [Confusion Matrix by Manisha Sirsat](https://manisha-sirsat.blogspot.com/2019/04/confusion-matrix.html)*  
 
 These metrics form the foundation for calculating important evaluation measures like:  
@@ -741,7 +744,7 @@ In short, the feature creation and data postprocessing phase transforms your cle
 
 ![RFE](https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs13369-021-06544-0/MediaObjects/13369_2021_6544_Fig2_HTML.png)
   
-*Image #: Recursive Feature Elimination Process*  
+*Image 15: Recursive Feature Elimination Process*  
 *Image Credit: [Article at Springer](https://link.springer.com/article/10.1007/s13369-021-06544-0)*  
 
 **Key Tasks:**
