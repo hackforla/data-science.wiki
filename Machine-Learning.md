@@ -27,6 +27,10 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 6) Deployment
 7) Post-Deployment
 
+*Image 1: The ML Process steps 2-6*
+*Image Credit: [Models of Machine Learning at Oak Tree Technologies](https://oak-tree.tech/blog/ml-models)*
+![ML Process](https://d33idl3etu5qjr.cloudfront.net/acorn/images/ml_process.width-1200.png)
+
 Each section will have an outline consisting of tasks and questions to ask, and sometimes some sample code. What is important is to grasp the principles. Other manuals on machine learning may have a different number of steps but I have combined them in a rational way so you only have 7 to memorize. Today Machine Learning projects are done very easily with the use of ChatGPT or another LLM so there will be some discussion about how to do this interleaved into the detailed steps of the ML process. When you are done with this wiki you will be able to take a pool of data, and head over to ChatGPT to generate code to create a dataset, perform steps 1-7 and get a model ready to perform predictions, also known as inference. The idea is to read the Wiki start to finish ONCE, then use it thereafter as structure for working with an LLM on each step one at a time.
 
 > [!IMPORTANT]
@@ -107,12 +111,19 @@ Choose appropriate algorithms based on your problem type, data size, and interpr
 
 <br>
 
+
+
 ![Model Selection](https://dotnettrickscloud.blob.core.windows.net/img/machinelearning/3720230601010440.webp)
 *Image #: Model Selection Process*
 *Image Credit: [Model Selection at ScholarHat](https://www.scholarhat.com/tutorial/machinelearning/model-selection-for-machine-learning)*
 
 ### 5. Hyperparameter Tuning, Evaluation & Validation
-Optimize model parameters using techniques like grid search, random search, or Bayesian optimization with cross-validation to ensure robust parameter selection. Assess model performance using appropriate metrics and compare models using statistical tests, considering business-relevant metrics beyond accuracy. Understand feature importance, model predictions, and potential biases while validating model behavior on edge cases to ensure results align with domain knowledge and business logic. There is also a special data splitting technique called K-Fold cross validation that works well for hyperparameter tuning, where the data is split into k folds where k = 5 to 10 usually. More information at the below link:
+Optimize model parameters using techniques like grid search, random search, or Bayesian optimization with cross-validation to ensure robust parameter selection. Assess model performance using appropriate metrics and compare models using statistical tests, considering business-relevant metrics beyond accuracy. Understand feature importance, model predictions, and potential biases while validating model behavior on edge cases to ensure results align with domain knowledge and business logic. There is also a special data splitting technique called K-Fold cross validation that works well for hyperparameter tuning, where the data is split into k folds where k = 5 to 10 usually. More information at the below links:
+
+![Post-Model Selection Model Evaluation](https://daxg39y63pxwu.cloudfront.net/images/blog/model-selection-in-machine-learning/Model_Evaluation_and_Selection_in_Data_Mining.png)  
+
+*Image #: Data Mining for Model evaluation*
+*Image Credit: [Model Selection at ProjectPro](https://www.projectpro.io/article/model-selection-in-machine-learning/824)*
 
 ![K-Fold Cross Validation](https://miro.medium.com/v2/resize:fit:720/format:webp/0*4Kx7gSi8lvab825d.png)  
 
@@ -121,7 +132,8 @@ Optimize model parameters using techniques like grid search, random search, or B
 
 There is also a variant of K-Fold validation for multi-class or imbalanced class problems called Stratified K-Fold that is important to use for your model to learn correctly when trained for these problems. This preserves the class proportions across all folds:
 
-![Stratified K-Fold Cross Validation](https://dataaspirant.com/wp-content/uploads/2020/12/8-Stratified-K-Fold-Cross-Validation-2048x1376.png)
+![Stratified K-Fold Cross Validation](https://dataaspirant.com/wp-content/uploads/2020/12/8-Stratified-K-Fold-Cross-Validation-2048x1376.png)  
+
 *Image 2: Stratified K-Fold Cross-Validation*  
 *Image Credit: [Cross-Validation at Data Aspirant](https://dataaspirant.com/cross-validation/)*
 
