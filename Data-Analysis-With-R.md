@@ -1029,6 +1029,46 @@ Output:
 
 
 ### sapply():
+sapply() can be used to apply a function on a list, data frame, or vector and return an array or matrix object of the same length. Because the sapply() function applies a certain operation to all of the object's elements, it doesn't need a MARGIN. The main difference between sapply() and lapply() is the type of return object.
+
+Syntax: **sapply(X, FUN)**
+- X: Determines input vector or object.
+- FUN : Determines the function that will be applied to the input data.
+
+#### sapply() example:
+
+The following is a simple example showing the application of sapply() to a vector:
+
+```r
+# create sample data
+sample_data<- data.frame( x=c(1,2,3,4,5,6),
+                          y=c(3,2,4,2,34,5))
+print( "original data:")
+sample_data
+
+# apply sapply() function
+print("data after sapply():")
+sapply(sample_data, max)
+```
+### sapply() output
+
+original data:
+```
+[x] [y]
+ 1   3
+ 2   2
+ 3   4
+ 4   2
+ 5  34
+ 6   5
+```
+
+data after sapply():
+```
+x  6
+y 34
+```
+### tapply():
 
 # To be continued...
 
@@ -1073,6 +1113,7 @@ Outline:
 
 # Contributors
 Xuye Luo
+Max Kasbar
 
 # References
 
@@ -1084,5 +1125,7 @@ https://www.w3schools.com/R/
 
 https://github.com/imtiaz-emu/Data-Science-with-R
 
-### **Updated on 06.16.2025**
+https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#
+
+### **Updated on 06.25.2025**
 
