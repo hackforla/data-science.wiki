@@ -1069,6 +1069,7 @@ x  6
 y 34
 ```
 ### tapply():
+The tapply() function can help you complete statistical measures such as, but not limited to, mean, median, min, max, or any self-written function operation for each variable in a vector. Its best use is found in creating a subset of a vector and then applying some functions to each of the vector's subsets. 
 
 # To be continued...
 
