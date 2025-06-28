@@ -1071,6 +1071,42 @@ y 34
 ### tapply():
 The tapply() function can help you complete statistical measures such as, but not limited to, mean, median, min, max, or any self-written function operation for each variable in a vector. Its best use is found in creating a subset of a vector and then applying some functions to each of the vector's subsets. 
 
+
+### lapply()
+
+lapply: Applies a function over a vector or a list. It always return elements in the form of list. sapply and lapply are almost the same, except that sapply can return a vector, dataframe or list, whereas lapply only returns a list.
+
+Syntax: **lpply(X, FUN)**
+
+- **X**: input data, name of the vector, list or data.frame.
+
+- **FUN**: can be built in functions, like mean, sum , median or you can add
+your own function.
+
+#### lapply() example:
+
+```r
+# create a list
+my_list <- list(a = 1:5, b = 6:10, c = 11:15)
+# apply a function to each element of the list  
+result <- lapply(my_list, function(x) x^2)
+print(result) 
+```
+
+```
+# Output:
+$a
+[1]  1  4  9 16 25  
+$b
+[1]  36  49  64  81 100
+$c
+[1] 121 144 169 196 225
+```
+
+
+
+
+
 # To be continued...
 
 # Other Chapters:
@@ -1129,5 +1165,5 @@ https://github.com/imtiaz-emu/Data-Science-with-R
 
 https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#
 
-### **Updated on 06.25.2025**
+### **Updated on 06.28.2025**
 
