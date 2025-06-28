@@ -349,8 +349,9 @@ other.
 necessary analysis on it.
 
 ## Reading data from files
-Reading data from files
-- Setup steps
+
+Example: Read a file named **cars.txt** in R environment.
+
 - Download file [cars.txt](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link) https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link
 - Move it to folder **Rtutorial**
 - Open RStudio, set the working directory to **Rtutorial**
