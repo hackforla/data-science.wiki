@@ -24,7 +24,7 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 3) [Feature Engineering and Feature Selection](#3-feature-creation-and-data-postprocessing-outline)
 4) [Model Training and Selection](#4-model-selection--training-outline)
 5) [Hyperparameter Tuning and Model Evaluation](#5-hyperparameter-tuning-evaluation--validation-outline)
-6) Deployment
+6) [Deployment](#6-deployment--integration-outline)
 7) Post-Deployment
 
 
