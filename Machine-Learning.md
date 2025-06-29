@@ -19,7 +19,7 @@ The formal definition of Machine Learning is "to perform a task or calculation w
 
 In this Wiki we will cover the ML process and lifecycle, starting from the beginning and proceeding in order through the steps necessary to get an ML system working. They are:
 
-1) Problem Statement/Requirements
+1) [Problem Statement/Requirements](Problem-Statement/Requirements-Initial-Discussion)
 2) Data, EDA, and Preprocessing
 3) Feature Engineering and Feature Selection
 4) Model Training and Selection
