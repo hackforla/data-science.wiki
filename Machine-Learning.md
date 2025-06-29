@@ -21,7 +21,7 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 
 1) [Problem Statement/Requirements](#1-problem-statementrequirements-initial-discussion)
 2) [Data, EDA, and Preprocessing](#2-data-phase-outline)
-3) Feature Engineering and Feature Selection
+3) [Feature Engineering and Feature Selection](#3-feature-creation-and-data-postprocessing-outline)
 4) Model Training and Selection
 5) Hyperparameter Tuning and Model Evaluation
 6) Deployment
