@@ -1069,10 +1069,54 @@ data after sapply():
 x  6
 y 34
 ```
-### tapply():
+### tapply()
+
 The tapply() function can help you complete statistical measures such as, but not limited to, mean, median, min, max, or any self-written function operation for each variable in a vector. Its best use is found in creating a subset of a vector and then applying some functions to each of the vector's subsets. 
 
+Syntax: **tapply(X, INDEX, FUN)**
 
+- **X**: Determines the input vector or an object
+
+- **INDEX**: Determines the factor vector that helps you distinguish the data
+
+- **FUN**: Determines the function that will be applied to the input data
+
+### tapply() example:
+
+```r
+# load library tidyverse
+library(tidyverse)
+
+# print head of diamonds dataset
+print("Head of data:")
+head(diamonds)
+
+# apply tapply function to get average price by cut
+print("Average price for each cut of diamond:")
+tappy(diamonds$price, diamonds$cut, mean)
+```
+
+### Output:
+# "Head of data:"
+```
+
+[carat] [cut]    [color] [clarity] [depth] [table] [price]  [x]     [y]     [z]
+ 0.23   Ideal       E       SI2     61.5     55      326   3.95    3.98    2.43
+ 0.21   Premium     E       SI1     59.8     61      326   3.89    3.84    2.31
+ 0.23   Good        E       VS1     56.9     65      327   4.05    4.07    2.31
+ 0.29   Premium     I       VS2     62.4     58      334   4.20    4.23    2.63
+ 0.31   Good        J       SI2     63.3     58      335   4.34    4.35    2.75
+ 0.24   Very Good   J      VVS2     62.8     57      336   3.94    3.96    2.48
+```
+
+# "Average price for each cut of diamond:"
+```
+[Fair] 4358.75776397516
+[Good] 3928.86445169181
+[Very Good] 3981.75989074657
+[Premium] 4584.25770429991
+[Ideal] 3457.5419702102
+```
 ### lapply()
 
 lapply: Applies a function over a vector or a list. It always return elements in the form of list. sapply and lapply are almost the same, except that sapply can return a vector, dataframe or list, whereas lapply only returns a list.
@@ -1103,8 +1147,6 @@ $b
 $c
 [1] 121 144 169 196 225
 ```
-
-
 
 
 
