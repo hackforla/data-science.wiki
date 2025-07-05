@@ -958,15 +958,15 @@ Applying a function to margins of an array or matrix.
 
 Syntax: **apply(X, MARGIN,FUN)**
 
-- X: input data, name of the array or matrix.
-- MARGIN: 
+- **X**: input data, name of the array or matrix.
+- **MARGIN**: 
  
-  1 : indicates rows, manipulation is performed on rows.
+  **1** : indicates rows, manipulation is performed on rows.
   
-  2 : indicates columns, manipulation is performed on columns.
+  **2** : indicates columns, manipulation is performed on columns.
 
-  c(1,2) : indicates rows and columns.
-- FUN : can be built in functions, like mean, sum , median or you can add your own function.
+  **c(1,2)** : indicates rows and columns.
+- **FUN** : can be built in functions, like mean, sum , median or you can add your own function.
 
  Gives output in the form of vector, list or array.
 
@@ -1030,93 +1030,128 @@ Output:
 
 
 ### sapply():
-sapply() can be used to apply a function on a list, data frame, or vector and return an array or matrix object of the same length. Because the sapply() function applies a certain operation to all of the object's elements, it doesn't need a MARGIN. The main difference between sapply() and lapply() is the type of return object.
+
+sapply(): s stands for simplified.
+
+It takes vector, list or data frame as input.
+
+Gives vector, list or data frame as output.
 
 Syntax: **sapply(X, FUN)**
-- X: Determines input vector or object.
-- FUN : Determines the function that will be applied to the input data.
+- **X**: input data, name of the vector, list or data.frame.
+- **FUN**: can be built in functions, like mean, sum, median or you can
+add your own function.
 
 #### sapply() example:
 
-The following is a simple example showing the application of sapply() to a vector:
+```r
+# create a list
+my_list <- list(1:10)
+# apply a function to each element of the list
+result <- sapply(my_list, function(x) x^2)
+print(result)
+``` 
+
+```
+# Output:   
+[1]   1   4   9  16  25  36  49  64  81 100
+```
+
+The variable **i** runs from **1** to **10**, each time its value is squared.
+Input: vector **1:10**
+Output: vector **(1:10)^2**
+
+Compute S = 1 + 1/2 + 1/3 +.. + 1/100
 
 ```r
-# create sample data
-sample_data<- data.frame( x=c(1,2,3,4,5,6),
-                          y=c(3,2,4,2,34,5))
-print( "original data:")
-sample_data
+s = sapply(1:100, function(i) 1/i)
+sum(s)
+``` 
 
-# apply sapply() function
-print("data after sapply():")
-sapply(sample_data, max)
 ```
-### sapply() output
-
-original data:
-```
-[x] [y]
- 1   3
- 2   2
- 3   4
- 4   2
- 5  34
- 6   5
+# Output:
+[1] 5.187378
 ```
 
-data after sapply():
+Given a list x as follows:
+```r
+x <- list(1:2, 3:5)
+x
 ```
-x  6
-y 34
+
 ```
-### tapply()
+# Output:   
+[[1]]
+[1] 1 2
 
-The tapply() function can help you complete statistical measures such as, but not limited to, mean, median, min, max, or any self-written function operation for each variable in a vector. Its best use is found in creating a subset of a vector and then applying some functions to each of the vector's subsets. 
+[[2]]
+[1] 3 4 5
+``` 
 
-Syntax: **tapply(X, INDEX, FUN)**
-
-- **X**: Determines the input vector or an object
-
-- **INDEX**: Determines the factor vector that helps you distinguish the data
-
-- **FUN**: Determines the function that will be applied to the input data
-
-### tapply() example:
+Extract the first number of each element in the list.
 
 ```r
-# load library tidyverse
-library(tidyverse)
-
-# print head of diamonds dataset
-print("Head of data:")
-head(diamonds)
-
-# apply tapply function to get average price by cut
-print("Average price for each cut of diamond:")
-tappy(diamonds$price, diamonds$cut, mean)
+sapply(x, function(i) i[1])
 ```
 
-### Output:
-# "Head of data:"
+```# Output:
+[1] 1 3
 ```
 
-[carat] [cut]    [color] [clarity] [depth] [table] [price]  [x]     [y]     [z]
- 0.23   Ideal       E       SI2     61.5     55      326   3.95    3.98    2.43
- 0.21   Premium     E       SI1     59.8     61      326   3.89    3.84    2.31
- 0.23   Good        E       VS1     56.9     65      327   4.05    4.07    2.31
- 0.29   Premium     I       VS2     62.4     58      334   4.20    4.23    2.63
- 0.31   Good        J       SI2     63.3     58      335   4.34    4.35    2.75
- 0.24   Very Good   J      VVS2     62.8     57      336   3.94    3.96    2.48
+A data.frame can also be given as input. Add 5 to each element of data.frame.
+
+```r
+df <- data.frame(a = 1:2, b = 3:4, c = 5:6, d = 7:8)
+df
 ```
 
-# "Average price for each cut of diamond:"
 ```
-[Fair] 4358.75776397516
-[Good] 3928.86445169181
-[Very Good] 3981.75989074657
-[Premium] 4584.25770429991
-[Ideal] 3457.5419702102
+# Output:     
+  a b c d
+1 1 3 5 7
+2 2 4 6 8
+``` 
+
+```r
+sapply(df, function(i){ 
+  i+5
+  })
+```   
+
 ```
+# Output:
+     a b c  d
+[1,] 6 8 10 12
+[2,] 7 9 11 13
+```  
+
+Given a data frame order as follows:
+```
+  subtotal  salestax  shipping
+1 29.67     2.24      4.25
+2 26.49     2.00      1.35
+3 42.61     3.22      1.00
+4 26.35     1.99      2.12
+5 46.06     3.48      4.23
+```
+
+Compute the total amount for each **order** (add all columns row wise):
+```r
+order <- data.frame(subtotal = c(29.67, 26.49, 42.61, 26.35, 46.06),
+                    salestax = c(2.24, 2.00, 3.22, 1.99, 3.48),
+                    shipping = c(4.25, 1.35, 1.00, 2.12, 4.23)) 
+sapply(1:nrow(order), function(i) {
+  sum(order[i, ])
+})
+```
+
+```
+# Output:
+[1] 36.16 29.84 46.83 30.46 53.77 
+``` 
+
+
+
 ### lapply()
 
 lapply: Applies a function over a vector or a list. It always return elements in the form of list. sapply and lapply are almost the same, except that sapply can return a vector, dataframe or list, whereas lapply only returns a list.
@@ -1147,6 +1182,107 @@ $b
 $c
 [1] 121 144 169 196 225
 ```
+
+The variable **x** runs through each element of the list, squaring each element.
+
+
+Compute the total amount for each order (add all columns row wise):
+
+```r
+order <- data.frame(subtotal = c(29.67, 26.49, 42.61, 26.35, 46.06),
+                    salestax = c(2.24, 2.00, 3.22, 1.99, 3.48),
+                    shipping = c(4.25, 1.35, 1.00, 2.12, 4.23)) 
+lapply(1:nrow(order), function(i) {
+  sum(order[i, ])
+})
+```
+
+```
+# Output:
+[[1]]   
+[1] 36.16
+
+[[2]]
+[1] 29.84
+
+[[3]]
+[1] 46.83
+
+[[4]]
+[1] 30.46
+
+[[5]]
+[1] 53.77
+```
+
+```r
+lapply(order,sum) 
+```
+
+```
+# Output:
+$subtotal
+[1] 171.18    
+$salestax
+[1] 12.93
+$shipping     
+[1] 12.95
+``` 
+
+### tapply()
+tapply: Applies a function over subsets of a vector. It is used to apply a function to each subset of a vector, grouped by one or more factors.
+
+Syntax: tapply(**X**, **INDEX**, **FUN**)
+- **X**: a vector to which function is applied.
+- **INDEX**: list of factors or groups of same length.
+- **FUN** : can be built in functions, like mean, sum, median, or you can add
+your own function.
+
+Given a data frame dat as follows:
+
+```text
+    strategy     result
+1   conservative 7.79
+2   conservative 32.50
+3   conservative 18.16
+4   conservative 56.87
+5   aggressive   47.29
+6   aggressive   49.38
+7   aggressive   6.77
+8   aggressive   44.43
+9   moderate     51.68
+10  moderate     25.05
+11  moderate     29.54
+12  moderate     56.30
+```
+Compute the average value for each strategy:
+```r
+dat <- data.frame(strategy = c("conservative", "conservative",
+                               "conservative","conservative",
+                               "aggressive", "aggressive",
+                               "aggressive", "aggressive", 
+                               "moderate","moderate",
+                               "moderate", "moderate"),
+                  result = c(7.79, 32.50, 
+                             18.16, 56.87, 
+                             47.29, 49.38, 
+                             6.77, 44.43,    
+                             51.68, 25.05, 
+                             29.54, 56.30))
+
+tapply(dat$result, dat$strategy, mean)
+``` 
+
+```
+# Output:
+aggressive conservative     moderate 
+   36.9675      28.8300      40.6425 
+```
+- First argument **dat$result** is the data.
+- Second argument **dat$strategy** is the groups.
+- Third argument **mean** is the function to apply.
+- The **output** is the mean for each strategy.
+
 
 
 
@@ -1194,8 +1330,6 @@ Outline:
 # Contributors
 Xuye Luo
 
-Max Kasbar
-
 # References
 
 https://cran.r-project.org/
@@ -1208,5 +1342,5 @@ https://github.com/imtiaz-emu/Data-Science-with-R
 
 https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#
 
-### **Updated on 06.28.2025**
+### **Updated on 07.05.2025**
 
