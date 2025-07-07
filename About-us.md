@@ -5,23 +5,37 @@
   - we work on projects directly for external stakeholders
 
 ## Our Data Science Community of Practice Team
-### Current Mentors
-#### Sophia Alice
-- Bio: Sophia Alice is a data scientist with a mathematics degree from the University of Chicago. She has worked in education, real estate, and research. Currently working for CoreLogic as an Automation Engineer, she is also very active in the volunteer community, as a volunteer with Hack for LA, co-leading the Data Science Community of Practice, and on the leadership team for Out In Tech.
-- Linkedin: https://www.linkedin.com/in/sophia-alice
-
-#### Karina Lopez
-- Bio: Karina Lopez is a data scientist with a BA from Dartmouth College in neuroscience with a focus on computational modeling. Keeping inclusivity and activism at the forefront, she loves to incorporate research and analyses into direct impact decision-making. She has worked in both academia and industry, currently specializing in subscription and content analytics. As a data lover, she always maintains a mindset of "How can we make this data product as inclusive as possible?" at every step of the research process.
-- LinkedIn: https://www.linkedin.com/in/karinalopez19/
+### Current Team 
+#### Andrew Taylor, Mentor and CoP co-lead
+- Bio: 
+- LinkedIn: 
+#### Bonnie Wolfe, CoP co-lead
+- Bio: 
+- LinkedIn: 
 
 ### Former Members
 #### Ryan Swan
+- Bio:
+- LinkedIn:
 
-### Product Manager
-#### Abe
-- Bio: Abe
+#### Sophia Alice, Mentor and Cop Co-Lead
+- Bio: Sophia Alice is a data scientist with a mathematics degree from the University of Chicago. She has worked in education, real estate, and research. Currently working for CoreLogic as an Automation Engineer, she is also very active in the volunteer community, as a volunteer with Hack for LA, co-leading the Data Science Community of Practice, and on the leadership team for Out In Tech.
+- Linkedin: https://www.linkedin.com/in/sophia-alice
+
+#### Karina Lopez, Mentor and Cop Co-Lead
+- Bio: Karina Lopez is a data scientist with a BA from Dartmouth College in neuroscience with a focus on computational modeling. Keeping inclusivity and activism at the forefront, she loves to incorporate research and analyses into direct impact decision-making. She has worked in both academia and industry, currently specializing in subscription and content analytics. As a data lover, she always maintains a mindset of "How can we make this data product as inclusive as possible?" at every step of the research process.
+- LinkedIn: https://www.linkedin.com/in/karinalopez19/
+
+#### Abe Khaleghi, Product Manger
+- Bio: 
 - LinkedIn: https://www.linkedin.com/in/akhaleghi
+
 #### Tania Khan
+- Bio: 
+- LinkedIn: 
+
+
+
 
 ### Members
 See our [member's highlights](https://www.hackforla.org/wins/?role=Data)
