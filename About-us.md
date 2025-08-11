@@ -10,7 +10,7 @@
 - Bio: 
 - LinkedIn: https://www.linkedin.com/in/andrew-wellman-taylor
 #### Bonnie Wolfe, CoP co-lead
-- Bio: Bonnie bridges the gap between data science, product strategy, and civic impact. She has led the design of scalable data structures, streamlined analytics workflows, and championed governance practices that make Hack for LA’s shared data both reliable and actionable. With experience spanning product management, research operations, and cross-project collaboration, Bonnie focuses on meaningful, actionable data projects that drive better products and stronger community outcomes.
+- Bio: Bonnie bridges the gap between data science, product strategy, and civic impact. She has led the design of scalable data structures, streamlined analytics workflows, and championed governance practices that make Hack for LA’s shared data both reliable and actionable. With experience spanning product management, research operations, and cross-project collaboration, Bonnie focuses on projects that drive better products and stronger community outcomes.
 - LinkedIn: https://www.linkedin.com/in/bonnieawolfe
 
 ### Former Members
