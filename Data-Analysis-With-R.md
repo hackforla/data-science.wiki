@@ -7,9 +7,9 @@ this guide offers a curated list of resources that are both practical
 and insightful, tailored to the needs of data scientists working with
 **Hack For LA**.
 
-# Introduction to R
+## Introduction to R
 
-## **Overview of R**
+### **Overview of R**
 
 R is a powerful, open-source programming language and software
 environment specifically designed for statistical computing and
@@ -25,7 +25,7 @@ R's active community continually contributes to its development,
 ensuring that it remains at the cutting edge of data science and
 statistical analysis.
 
-## **Benefits of using R**
+### **Benefits of using R**
 
 R offers significant coding convenience, including vectorized operations
 and the ability to read and write data in many file formats, as well as
@@ -33,7 +33,7 @@ call other command line programs. It is efficient, with parallel support
 for multicore processors, GPUs, and MPI. The flexibility of R is evident
 in its customizable software and object-oriented design.
 
-## **Installing R and RStudio**
+### **Installing R and RStudio**
 
 Installing R and RStudio is a crucial first step for any new data
 scientist looking to leverage the power of R for data analysis. R, an
@@ -48,7 +48,12 @@ efficient setup that streamlines coding, debugging, and visualization
 tasks, making it easier to focus on data-driven insights and project
 outcomes.
 
-# Getting Started with R
+### Online R service
+
+To try R without installing it, you can use an online R service like
+[**rdrr.io**](https://rdrr.io/snippets/). This platform allows you to run R scripts directly in your web browser, making it a convenient option for quick experiments or learning R without the need for local installation. However, for your **safety**, you should assume that everything you put into the service is **public**.
+
+## Getting Started with R
 
 Installing R and RStudio is a crucial first step for any new data
 scientist looking to leverage the power of R for data analysis. R, an
@@ -63,8 +68,7 @@ efficient setup that streamlines coding, debugging, and visualization
 tasks, making it easier to focus on data-driven insights and project
 outcomes.
 
-## **Installing R**
-
+### **Installing R**
 
 **1. Download R**:
 
@@ -86,7 +90,7 @@ Download the .pkg file for the latest R version.
 
 Open the downloaded file and follow the installation instructions.
 
-## **Installing RStudio**
+### **Installing RStudio**
 
 **1. Download RStudio**:
 
@@ -113,11 +117,11 @@ Here is a simple video about installing R and RStudio on Windows:
 
 [https://youtu.be/YrEe2TLr3MI?si=LRXDA0G6FquejNdC](https://youtu.be/YrEe2TLr3MI?si=LRXDA0G6FquejNdC)
 
-## **Running your first R script**
+### **Running your first R script**
 
 Here's a step-by-step guide to help you get started:
 
-### Writing the Script:
+#### Writing the Script
 
 **1. Open RStudio:**
 
@@ -131,6 +135,7 @@ Go to File  New File  R Script or use the shortcut Ctrl+Shift+N
 **3. Write Your Script:**
 
 Enter the following basic R code into the script editor:
+
 ```r
 # My First R Script
 
@@ -163,6 +168,7 @@ mean_value <- mean(numbers)
 print(mean_value)
 
 ```
+
 **4. Save Your Script:**
 
 Save your script by going to File  Save or using the shortcut Ctrl+S
@@ -171,9 +177,9 @@ Save your script by going to File  Save or using the shortcut Ctrl+S
 Choose a location on your computer and name your script (e.g.,
 first_script.R).
 
-### **Running the Script**
+#### **Running the Script**
 
-**1. Run the Entire Script:**
+##### **1. Run the Entire Script:**
 
 To run the entire script, you can either click the Source button in the
 top-right corner of the script editor or use the shortcut
@@ -182,7 +188,7 @@ Ctrl+Shift+Enter (Windows/Linux) or Cmd+Shift+Enter (macOS).
 The script will execute, and you will see the output in the console at
 the bottom of RStudio.
 
-**2. Run Selected Lines:**
+##### **2. Run Selected Lines:**
 
 To run specific lines of code, highlight the lines you want to execute
 and press Ctrl+Enter (Windows/Linux) or Cmd+Enter (macOS).
@@ -190,10 +196,11 @@ and press Ctrl+Enter (Windows/Linux) or Cmd+Enter (macOS).
 The selected lines will execute, and the output will appear in the
 console.
 
-**3. Viewing the Output**
+##### **3. Viewing the Output**
 
 The output of your script will be displayed in the console. You should
 see the printed messages and results from your script, such as:
+
 ```r
 [1] "Hello, world!"
 
@@ -201,6 +208,7 @@ see the printed messages and results from your script, such as:
 
 [1] 3
 ```
+
 By following these steps, you can write, save, and run your first R
 script in RStudio. This process allows you to automate repetitive tasks,
 analyze data, and generate reports efficiently. As you become more
@@ -211,9 +219,7 @@ Here is a simple video showing how to use RStudio:
 
 [https://youtu.be/FIrsOBy5k58?si=R7O3i1gI07X-0zWx](https://youtu.be/FIrsOBy5k58?si=R7O3i1gI07X-0zWx)
 
-# 
-
-# Tidyverse:
+## Tidyverse
 
 Tidyverse is a collection of R packages designed for data science,
 sharing an underlying design philosophy, grammar, and data structures
@@ -233,53 +239,55 @@ interventions.
 Here's an overview of the core packages in the Tidyverse and their
 primary functions:
 
-1.  **ggplot2**: Used for data visualization, it implements the grammar
+1. **ggplot2**: Used for data visualization, it implements the grammar
      of graphics, providing a powerful and flexible system for
     creating  a wide range of visualizations.
 
-2.  **dplyr**: Provides a set of functions for data manipulation, 
+2. **dplyr**: Provides a set of functions for data manipulation,
     including filtering rows, selecting columns, rearranging rows, and
      summarizing data.
 
-3.  **tidyr**: Helps tidy data, ensuring that data sets are consistent
-     and easy to work with by transforming them into a tidy format 
-    where each variable is a column, each observation is a row, and 
+3. **tidyr**: Helps tidy data, ensuring that data sets are consistent
+     and easy to work with by transforming them into a tidy format
+    where each variable is a column, each observation is a row, and
     each type of observational unit is a table.
 
-4.  **readr**: Facilitates the reading of rectangular data, such as CSV
-     files, into R. It is designed to be fast and to handle a wide 
+4. **readr**: Facilitates the reading of rectangular data, such as CSV
+     files, into R. It is designed to be fast and to handle a wide
     range of data formats.
 
-5.  **purrr**: Enhances R's functional programming tools, making it 
+5. **purrr**: Enhances R's functional programming tools, making it
     easier to apply functions to data and work with lists.
 
-6.  **tibble**: Provides a modern take on data frames, offering a data
+6. **tibble**: Provides a modern take on data frames, offering a data
      structure that is simpler and more user-friendly than base R data
      frames.
 
-7.  **stringr**: Simplifies string manipulation by providing a 
-    consistent set of functions designed to make working with strings 
+7. **stringr**: Simplifies string manipulation by providing a
+    consistent set of functions designed to make working with strings
     easier and more intuitive.
 
-8.  **forcats**: Aims to make working with categorical data (factors) 
-    easier, providing a suite of tools for creating, modifying, and 
+8. **forcats**: Aims to make working with categorical data (factors)
+    easier, providing a suite of tools for creating, modifying, and
     analyzing factors.
 
 To get started with Tidyverse, you can install it in R using the
 following command:
 
-```r 
+```r
 install.packages("tidyverse") 
 ```
 
 Once installed, you can load the Tidyverse packages with:
-```r 
+
+```r
 library(tidyverse)
 ```
+
 This command will load ggplot2, dplyr, tidyr, readr, purrr, tibble,
 stringr, and forcats, along with any other packages they depend on.
 
-# CRAN
+## CRAN
 
 CRAN, which stands for the [**Comprehensive R Archive
 Network**](https://cran.r-project.org/), is a repository
@@ -288,7 +296,7 @@ and graphics. It is one of the main resources for R users to find and
 download R packages, which are collections of R functions, data, and
 compiled code that extend the functionality of the base R environment.
 
-## **Key Features of CRAN:**
+### **Key Features of CRAN:**
 
 1. **Package Repository**: CRAN hosts thousands of R packages covering
 a wide range of topics, from data manipulation and visualization to
@@ -315,29 +323,26 @@ checks and must pass several automated tests before they are accepted.
 This ensures that packages are reliable and compatible with the R
 environment.
 
-## How to Use CRAN:
+### How to Use CRAN
 
-1. **Installing Packages:** 
+#### 1. **Installing Packages**
 
 R users can install packages from CRAN using the **`install.packages()`** function in R. For example, **`install.packages("ggplot2")`** will install the ggplot2 package from CRAN.
 
-
-2. **Browsing Packages**: 
+#### 2. **Browsing Packages**
   
-Users can browse available packages on the CRAN website, where they can search for packages by name or topic. 
+Users can browse available packages on the CRAN website, where they can search for packages by name or topic.
 
-3. **Updating Packages**: 
+#### 3. **Updating Packages**
 
-Installed packages can be updated to their latest versions using the **`update.packages()`** function. 
+Installed packages can be updated to their latest versions using the **`update.packages()`** function.
 
-**CRAN** plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows. 
+**CRAN** plays a central role in the R ecosystem, providing a robust and reliable platform for the distribution of R packages, which is crucial for the development of statistical methods and data analysis workflows.
 
-Guide to R packages installation: 
+Guide to R packages installation:
 [https://www.datacamp.com/tutorial/r-packages-guide](https://www.datacamp.com/tutorial/r-packages-guide)
 
-
-
-# Read/Write files in R
+## Read/Write files in R
 
 - One of the most common way to store data is saving it as
 files.
@@ -348,25 +353,23 @@ other.
 - Useful in loading data in R environment and performing
 necessary analysis on it.
 
-## Reading data from files
+### Reading data from files
 
 Example: Read a file named **cars.txt** in R environment.
 
-- Download file [cars.txt](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link) https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link
+- Download file [cars.txt](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link) <https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link>
 - Move it to folder **Rtutorial**
 - Open RStudio, set the working directory to **Rtutorial**
 
-
-```r 
+```r
 setwd("your/path/to/Rtutorial")
 ```
 
-![](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.23.23.86tlxityh2.webp)
-
+![Screenshot of setting the working directory in RStudio](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.23.23.86tlxityh2.webp)
 
 - In Console area, type the code as shown in the image below:
   
-```r 
+```r
 cars = read.table(file = "cars.txt", sep = "\t", header = TRUE,stringsAsFactors = FALSE)
 ```
 
@@ -380,9 +383,10 @@ To see the other parameters, type **?read.table()** for further details.
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.30.12.54xpxlx6w7.webp)
 
-## Data frames
+### Data frames
 
-### Cars is a data frame that we can apply plenty of functions upon.
+#### Cars is a data frame that we can apply plenty of functions upon
+
 ```r
 cars <- read.table("cars.txt", header = T, sep = "\t")
 nrow(cars) # get the number of rows
@@ -394,7 +398,8 @@ head(cars) # preview the data
 
 **`read.table()`** documentation: [https://www.rdocumentation.org/packages/utils/versions/3.6.2/topics/read.table](https://www.rdocumentation.org/packages/utils/versions/3.6.2/topics/read.table)
 
-### Extracting the rows or columns.
+#### Extracting the rows or columns
+
 ```r
 cars[1, ] # extract the first row
 cars[1:3, ] # extract the first 3 rows
@@ -406,13 +411,14 @@ cars[2:6, 2:4] # extract the elements at that range
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.38.31.45n61lhzb.webp)
 
+### Writing data to a file
 
-## Writing data to a file
+#### Setup steps
 
-### Setup steps
 ```r
 write.table(x, file, row.names, col.names, quote, sep )
 ```
+
 **x**: data you want to write on a file
 
 **file**: name of the file on which you want to write
@@ -423,43 +429,50 @@ write.table(x, file, row.names, col.names, quote, sep )
 
 **sep**: how do you want to separate the data. Can be space or "**\t**" (tab)
 
-### In Console area, type the code as shown in the image below.
+#### In Console area, type the code as shown in the image below
 
 ```r
 write.table(x = cars,file = "modified_cars.txt",row.names = FALSE,sep= "\t")
 ```
+
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-18-at-14.49.05.2rv3ges2y0.webp)
 
-### Reading a csv file
+#### Reading a csv file
 
 A csv file can be read in the following two ways:
 
-1) 
-    ```r
+##### 1)
+
+```r
     data <- read.table("filename.csv", header = T, sep = ",")
-    ```
+```
+
 Note: we only changed name of the file from .txt to .csv and sep is changed to ",".
 
-2) 
-   ```r
+##### 2)
+
+```r
    data <- read.csv("filename.csv", header = T)
-   ```
+```
 
 All the **`read.table()`** parameters are also applicable for **`read.csv()`**.
 
-
-### Writing a csv file
+#### Writing a csv file
 
 Data can be saved as a csv file in the following two ways:
 
-1) 
-    ```r
+##### 1
+
+```r
     write.table(x = data, file = "filename.csv", sep = ",")
-     ```
-2) 
-   ```r
+ ```
+
+##### 2
+
+```r
    write.csv(x = data, file = "filename.csv")
-   ```
+```
+
 All the **`write.table()`** parameters are also applicable for **`write.csv()`**.
 
 R provides its own format for saving or loading the data or R objects.
@@ -468,7 +481,7 @@ The two formats are RData or RDS.
 
 These formats are useful in compressing the data and uses less space on computer disk.
 
-### Save data as RData:
+#### Save data as RData
 
 You can save one or more r objects or variables as RData.
 
@@ -484,7 +497,7 @@ save(cars,x,file = "cars.RDdat")
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.13.13.wiixtg3pw.webp)
 
-### Save data as RDS:
+#### Save data as RDS
 
 You can save only one r object or a variable in RDS format.
 
@@ -493,14 +506,11 @@ You can save only one r object or a variable in RDS format.
 saveRDS(cars, file = "cars.RDS")
 ```
 
-<font color=red>Note: You can use **`compress = FALSE`** as a parameter in save function to not
-compress the file.</font>
+> **Note:** You can use **`compress = FALSE`** as a parameter in the save function to not compress the file.
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.16.05.7w6sfptmxh.webp)
 
-### Load RData in R environment
-
-
+#### Load RData in R environment
 
 ```r
 # load(file = "filename to load.RData")
@@ -509,11 +519,10 @@ load(file = "cars.RDdata")
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.18.53.9gwjf6uh94.webp)
 
-
-### Read RDS file in R environment
+#### Read RDS file in R environment
 
 ```r
-# readRDS( file = "filename toread.RDS")
+# readRDS( file = "filename to read.RDS")
 newcar = readRDS( file = "cars.RDS")
 ```
 
@@ -521,7 +530,7 @@ You can assign a new name to the RDS data.
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-25-at-15.21.53.6bh1g93wnf.webp)
 
-### Installing packages
+#### Installing packages
 
  A package stores functions of a certain domain. For example, stats
 package contains functions in statistics.
@@ -538,6 +547,7 @@ You can install **`ggplot2`** R package by running:
 install.packages("ggplot2")
 # then following the download and install instructions.
 ```
+
 Every time you run R/RStudio, it only loads standard packages. In order to
 use other installed packages, we need to load them.
 
@@ -547,8 +557,7 @@ library("ggplot2")
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.27.36.m2tlblrt.webp)
 
-
-### Using **`ggplot2`** R package
+#### Using **`ggplot2`** R package
 
 Setup steps: create a vector of random numbers:
 
@@ -570,17 +579,17 @@ print(data)
 ggplot(data, aes(x = x, y = y)) + 
   geom_point()
 ```
+
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.36.32.32hyutqw0k.webp)
 
 The plot will display in R's default plotting window. In RStudio, the plot will appear in the Plots pane (typically in the lower-right corner).
 You can export it as an image or PDF using the "Export" button.
 
+For further information about **`ggplot2`** R package, see: <https://ggplot2-book.org>
 
-For further information about **`ggplot2`** R package, see: https://ggplot2-book.org
+## Control flow
 
-# Control flow
-
-## Conditional execution
+### Conditional execution
 
 We use conditional statements when we want to execute some commands only when certain conditions are met.
 
@@ -589,7 +598,7 @@ program based on the condition.
 
 ```r
 if (condition) {
-# execute this part if conditionholds true
+# execute this part if condition holds true
 }
 ```
 
@@ -603,10 +612,10 @@ if ( n %% 2 == 0 ) {
   print(paste(n, "is a even number"))
 }
 ```
+
 **%%** is the modulo operator and calculates the remainder. The line if(n %% 2==0) in essence means "Is the remainder of n divided by 2 equals to 0 ?", If n=10, then yes, it is. If n=11, or any odd number for that matter, then the remainder is not 0 and thus does not meet the condition.
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.45.35.9dcyspo0fd.webp)
-
 
 ex: of conditions:
 
@@ -630,9 +639,7 @@ if ( x == 10 ) {
 }
 ```
 
-
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.51.26.m2tm5caa.webp)
-
 
 We saw examples where condition is true, suppose we also want to execute different commands when the condition is false.
 
@@ -640,9 +647,9 @@ For that we add an else statement.
 
 ```r
 if (condition) {
-# execute this part if conditionholds true
+# execute this part if condition holds true
 }else {
-# execute this part if conditionis false
+# execute this part if condition is false
 }
 ```
 
@@ -657,11 +664,9 @@ if( n %% 2 == 0 ){
 }
 ```
 
-
-
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-10-28-at-16.55.33.7ax64o2age.webp)
 
-### Nested **if**
+#### Nested **if**
 
 ```r
 if (condition_1) { # 1-1
@@ -675,6 +680,7 @@ if (condition_1) { # 1-1
   } # 3-2
 } # 1-2
 ```
+
 Curly braces are important here, they defines the scope of the statement for
 Example, curly braces **1-1 & 1-2** is the opening and closing of the first if statement which means, both if else are part of it and executed only when the first if is true.
 
@@ -690,6 +696,7 @@ if (condition_2) { # 3-1
 } # 3-2
 } # 2-2
 ```
+
 You can directly use '**else if (condition)**':
 
 ```r
@@ -732,10 +739,9 @@ if (numericGrade>=90) {
 letterGrade
 ```
 
-
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-01-12-at-18.07.04.3gohmfrh5e.webp)
 
-### while loop
+#### while loop
 
 A loop is a mechanism to repeat a group of statements many times. Two most popular kind of loops are while-loop and for-loop
 
@@ -744,6 +750,7 @@ while (condition) {
 # do something
 }
 ```
+
 The code inside the while-loop will be executed repeatedly until the condition becomes false.
 If the condition never gets to be false, then the loop is called infinite loop and the program runs forever. This situation must be avoided.
 
@@ -760,6 +767,7 @@ k, your loop would not end as k is 1 every time and
 condition would be True every time.
 
 R Code:
+
 ```r
 k = 1 
 while (k <= 5)
@@ -769,10 +777,11 @@ while (k <= 5)
 }
 
 ```
+
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.03.52.8hgmxi5zds.webp)
 
-
 Control flow of the while loop example:
+
 ```r
 k = 1 # 1 
 while (k <= 5) # 2, 5, 8, 11, 14, 17
@@ -781,8 +790,8 @@ while (k <= 5) # 2, 5, 8, 11, 14, 17
   k = k + 1 # 4, 7, 10, 13, 16
 }
 ```
-![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.09.40.1vyt6h80wv.webp)
 
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.09.40.1vyt6h80wv.webp)
 
 | **Step No.** | **k** | **operation** |
 | :----: | :----: | :----: |
@@ -799,7 +808,7 @@ while (k <= 5) # 2, 5, 8, 11, 14, 17
 | ...|    |        |
 | ...|    |        |
 | 17 | 6  | While condition: FALSE   |
-||   |        Exit from the loop
+||   |        Exit from the loop  |
 
 ```r
 myVector <- c()
@@ -813,8 +822,7 @@ while (k <= 9) {
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.12.12.1lc11cenck.webp)
 
-
-###  for-loop
+#### for-loop
 
 **for-loop** is more appropriate in situations of counting or indexing.
 
@@ -825,7 +833,6 @@ for (i in aVector) {
 ```
 
 At every iteration, **i** is set to the value of an element from **aVector**.
-
 
 Examples:
 
@@ -843,8 +850,8 @@ for (i in x) {
   print(i)
 }
 ```
-![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.19.22.3uv1ku7uml.webp)
 
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.19.22.3uv1ku7uml.webp)
 
 ```r
 x = seq(2,10,2)
@@ -877,7 +884,7 @@ Note: The green numbers in the example is the order by which code would be execu
 | 8  | 8  | Print(i) : 8      |
 | 9  | 10  |      |
 | 10 | 10  | Print(i) : 10      |
-||   |        Exit from the loop
+||   |        Exit from the loop |
 
 More examples:
 
@@ -891,7 +898,6 @@ for (n in c(3,4,7)) {
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.30.03.4n7x2l27s6.webp)
 
-
 ```r
 mat = matrix(rep(0,9),nrow = 3)
 for (i in 1:ncol(mat)) {
@@ -904,9 +910,9 @@ for (i in 1:ncol(mat)) {
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.30.54.8l0aj9ea0b.webp)
 
-# Implicit loop
+## Implicit loop
 
-## What is an implicit loop?
+### What is an implicit loop?
 
 In R, an implicit loop refers to performing operations on entire data structures (vectors, matrices, lists, etc.) without writing explicit for or while loops. Instead of looping over elements manually, you apply a function or operation that works on the whole object at once.
 
@@ -918,7 +924,7 @@ Examples include:
 
 - Functions like colSums(), rowMeans(), etc.
 
-## How is this different from other languages?
+### How is this different from other languages?
 
 | Feature                | R                    | Python (without NumPy)                | C / Java                              |
 | ---------------------- | -------------------- | ------------------------------------- | ------------------------------------- |
@@ -932,7 +938,7 @@ Examples include:
 
 - In languages like C or Java, you'd have to write explicit loops.
 
-## Why use implicit loops in R?
+### Why use implicit loops in R?
 
 Using implicit loops in R is a powerful feature that enhances the efficiency and readability of your code. Here are some key reasons why implicit loops are preferred in R:
 
@@ -944,23 +950,21 @@ Using implicit loops in R is a powerful feature that enhances the efficiency and
 
 - R’s design philosophy — R was built for statistical computing and works best when you think in terms of operations on whole datasets rather than individual elements.
 
-## Implicit loop functions:
+### Implicit loop functions
 
 R provides a mechanism called implicit loop, which does the same thing as **for**- and **while**- loop, but more convenient and effective in R data structures(data frame, list, …).
 
 **Implicit loop**: family of apply() function: **sapply()**, **lapply()**, **apply()** , **tapply()**, …, meaning a function is applied to the data.
 
+#### apply()
 
-### apply():
-
- 
 Applying a function to margins of an array or matrix.
 
 Syntax: **apply(X, MARGIN,FUN)**
 
 - **X**: input data, name of the array or matrix.
-- **MARGIN**: 
- 
+- **MARGIN**:
+
   **1** : indicates rows, manipulation is performed on rows.
   
   **2** : indicates columns, manipulation is performed on columns.
@@ -970,7 +974,7 @@ Syntax: **apply(X, MARGIN,FUN)**
 
  Gives output in the form of vector, list or array.
 
-#### apply() example:
+##### apply() example
 
 Given a matrix **mtx** as follows (note: `byrow = TRUE` fills the matrix row-wise, so each row is filled before moving to the next):
 
@@ -982,7 +986,8 @@ mtx
 ```
 
 Output:
-```
+
+```markdown
      [,1] [,2] [,3]
 [1,]    1    2    3
 [2,]    4    5    6
@@ -991,25 +996,31 @@ Output:
 ```
 
 Extract the min value of each row:
+
 ```r
 apply(mtx, 1, min)
 ```
 
 Output:
-```
+
+```markdown
 [1] 1 4 7
 ```
 
 The second argument is set to **1** to specify that the function is applied to **rows**. If it’s set to **2**, then the function will be applied to **columns**.
 
 Extract the sum of each column:
+
 ```r
 apply(mtx, 2, sum)
 ```
+
 Output:
-```
+
+```markdown
 [1] 12 15 18
 ```
+
 The second argument is set to **2** to specify that the function is applied to **columns**. (This is equivalent to the **colSums()** function.)
 
 You can create your own function.
@@ -1021,15 +1032,15 @@ apply(mtx, 1, function(x) x^2)
 ```
 
 Output:
-```
+
+```markdown
      [,1] [,2] [,3]
 [1,]    1    4    9
 [2,]   16   25   36
 [3,]   49   64   81
 ```
 
-
-### sapply():
+#### sapply()
 
 sapply(): s stands for simplified.
 
@@ -1038,11 +1049,12 @@ It takes vector, list or data frame as input.
 Gives vector, list or data frame as output.
 
 Syntax: **sapply(X, FUN)**
+
 - **X**: input data, name of the vector, list or data.frame.
 - **FUN**: can be built in functions, like mean, sum, median or you can
 add your own function.
 
-#### sapply() example:
+##### sapply() example
 
 ```r
 # create a list
@@ -1050,9 +1062,9 @@ my_list <- list(1:10)
 # apply a function to each element of the list
 result <- sapply(my_list, function(x) x^2)
 print(result)
-``` 
-
 ```
+
+```markdown
 # Output:   
 [1]   1   4   9  16  25  36  49  64  81 100
 ```
@@ -1066,27 +1078,28 @@ Compute S = 1 + 1/2 + 1/3 +.. + 1/100
 ```r
 s = sapply(1:100, function(i) 1/i)
 sum(s)
-``` 
-
 ```
+
+```markdown
 # Output:
 [1] 5.187378
 ```
 
 Given a list x as follows:
+
 ```r
 x <- list(1:2, 3:5)
 x
 ```
 
-```
+```markdown
 # Output:   
 [[1]]
 [1] 1 2
 
 [[2]]
 [1] 3 4 5
-``` 
+```
 
 Extract the first number of each element in the list.
 
@@ -1105,20 +1118,20 @@ df <- data.frame(a = 1:2, b = 3:4, c = 5:6, d = 7:8)
 df
 ```
 
-```
+```markdown
 # Output:     
   a b c d
 1 1 3 5 7
 2 2 4 6 8
-``` 
+```
 
 ```r
 sapply(df, function(i){ 
   i+5
   })
-```   
-
 ```
+
+```markdown
 # Output:
      a b c  d
 [1,] 6 8 10 12
@@ -1126,7 +1139,8 @@ sapply(df, function(i){
 ```  
 
 Given a data frame order as follows:
-```
+
+```markdown
   subtotal  salestax  shipping
 1 29.67     2.24      4.25
 2 26.49     2.00      1.35
@@ -1136,6 +1150,7 @@ Given a data frame order as follows:
 ```
 
 Compute the total amount for each **order** (add all columns row wise):
+
 ```r
 order <- data.frame(subtotal = c(29.67, 26.49, 42.61, 26.35, 46.06),
                     salestax = c(2.24, 2.00, 3.22, 1.99, 3.48),
@@ -1145,25 +1160,23 @@ sapply(1:nrow(order), function(i) {
 })
 ```
 
-```
+```output
 # Output:
 [1] 36.16 29.84 46.83 30.46 53.77 
-``` 
+```
 
-
-
-### lapply()
+#### lapply()
 
 lapply: Applies a function over a vector or a list. It always return elements in the form of list. sapply and lapply are almost the same, except that sapply can return a vector, dataframe or list, whereas lapply only returns a list.
 
-Syntax: **lpply(X, FUN)**
+Syntax: **lapply(X, FUN)**
 
 - **X**: input data, name of the vector, list or data.frame.
 
 - **FUN**: can be built in functions, like mean, sum , median or you can add
 your own function.
 
-#### lapply() example:
+##### lapply() example
 
 ```r
 # create a list
@@ -1173,7 +1186,7 @@ result <- lapply(my_list, function(x) x^2)
 print(result) 
 ```
 
-```
+```output
 # Output:
 $a
 [1]  1  4  9 16 25  
@@ -1184,7 +1197,6 @@ $c
 ```
 
 The variable **x** runs through each element of the list, squaring each element.
-
 
 Compute the total amount for each order (add all columns row wise):
 
@@ -1197,7 +1209,7 @@ lapply(1:nrow(order), function(i) {
 })
 ```
 
-```
+```output
 # Output:
 [[1]]   
 [1] 36.16
@@ -1219,7 +1231,7 @@ lapply(1:nrow(order), function(i) {
 lapply(order,sum) 
 ```
 
-```
+```output
 # Output:
 $subtotal
 [1] 171.18    
@@ -1227,12 +1239,14 @@ $salestax
 [1] 12.93
 $shipping     
 [1] 12.95
-``` 
+```
 
-### tapply()
+#### tapply()
+
 tapply: Applies a function over subsets of a vector. It is used to apply a function to each subset of a vector, grouped by one or more factors.
 
 Syntax: tapply(**X**, **INDEX**, **FUN**)
+
 - **X**: a vector to which function is applied.
 - **INDEX**: list of factors or groups of same length.
 - **FUN** : can be built in functions, like mean, sum, median, or you can add
@@ -1255,7 +1269,9 @@ Given a data frame dat as follows:
 11  moderate     29.54
 12  moderate     56.30
 ```
+
 Compute the average value for each strategy:
+
 ```r
 dat <- data.frame(strategy = c("conservative", "conservative",
                                "conservative","conservative",
@@ -1271,31 +1287,192 @@ dat <- data.frame(strategy = c("conservative", "conservative",
                              29.54, 56.30))
 
 tapply(dat$result, dat$strategy, mean)
-``` 
-
 ```
+
+```output
 # Output:
 aggressive conservative     moderate 
    36.9675      28.8300      40.6425 
 ```
+
 - First argument **dat$result** is the data.
 - Second argument **dat$strategy** is the groups.
 - Third argument **mean** is the function to apply.
 - The **output** is the mean for each strategy.
 
+#### Dealing with **NA** values
+
+Within practical experiments, sometimes the data cannot be collected. For instance, a mouse dies ahead of the measurement time, or a person quits in the middle of the experiment.
+
+In those cases, empty data will be marked by **NA** (Not Applicable).
+
+These **NA** slots affect most of the functions in R. Most of the time,
+you need to exclude those NAs before doing the computation.
+
+For example:
+
+```r
+x <- c(10, 20, NA, NA, 50)
+mean(x)
+sum(x)
+```
+
+```output
+# Output:
+[1] NA
+[1] NA
+```
+
+Note: **sum()** and **mean()** give **NA** results because some elements are **NAs**.
+
+Find positions of NA elements
+
+```r
+x <- c(10, 20, NA, NA, 50)
+is.na(x)
+which(is.na(x))
+```
+
+```output
+# Output:
+[1] FALSE FALSE  TRUE  TRUE FALSE
+[1] 3 4 
+``` 
+
+Exclude NA from the vector
+
+```r
+x <- c(10, 20, NA, NA, 50)      
+mean(x, na.rm = TRUE)
+sum(x, na.rm = TRUE)
+```   
+  
+```output     
+# Output:
+[1] 26.66667
+[1] 80
+```
+or
+
+```r
+x <- c(10, 20, NA, NA, 50)   
+x[!is.na(x)]
+mean(x[!is.na(x)])
+sum(x[!is.na(x)])  
+``` 
+
+```output
+# Output:  
+[1] 10 20 50
+[1] 26.66667
+[1] 80
+```
+
+```r
+x <- c(10, 20, NA, NA, 50)   
+sapply(x, function(i) i^2)
+sapply(x, function(i) i^2, na.rm = TRUE)
+sapply(x[!is.na(x)], function(i) i^2)
+```
+
+```output
+# Output:       
+[1] 100 400   NA   NA 2500
+[1] 100 400 2500
+[1] 100 400 2500
+``` 
+
+On a data frame named order:
+
+```r
+order <- data.frame(
+  subtotal = c(49.92, 49.30, 38.20, 44.55, 42.33),
+  salestax = c(3.77, 3.73, 2.89, 3.37, 3.20),
+  shipping = c(2.67, NA, 4.91, NA, 3.62)
+)
+order
+colSums(order)
+```
+
+```output 
+# Output:
+  subtotal salestax shipping
+1    49.92     3.77    2.67
+2    49.30     3.73      NA   
+3    38.20     2.89    4.91
+4    44.55     3.37      NA 
+5    42.33     3.20    3.62
+
+[1] 224.30  16.96  NA     
+
+``` 
+
+Some functions integrate **NA** removal into the parameter, **na.rm** means “remove NA”.
+
+```r  
+apply(order, 2, mean)
+apply(order, 2, mean, na.rm = TRUE)
+```
+
+```output
+# Output:
+subtotal salestax shipping 
+  44.860    3.392       NA 
+
+ subtotal  salestax  shipping 
+44.860000  3.392000  3.733333 
+``` 
+
+Further reading
+
+apply
+https://www.youtube.com/watch?v=f0U74ZvLfQo
+
+lapply and sapply
+https://www.youtube.com/watch?v=ejVWRKidi9M
+
+tapply
+https://www.youtube.com/watch?v=HmBPDTtb6Bg
+
+## Plotting in R
+
+### Basic plotting
+
+Generic function to plot: **plot()**.
+
+Generic arguments:
+
+• type: plot type. **p** for points, **l** for lines, b for both points and lines, h for histogram-like vertical lines, s for stair steps, n for no plotting.
+
+• main: title of the plot.
+
+• xlab: label of x-axis.
+
+• ylab: label of y-axis.
+
+Example: plot the function y = sin(x):
+
+```r
+x <- seq(0, 2 * pi, length.out = 100)
+y <- sin(x)
+plot(x, y)
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-11-at-16.01.35.2dp0ov59ay.webp)
+
+```r
+plot(x,y,type = "l", main = "Graph of sinus function")
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-11-at-16.04.20.2rvgfqggqc.webp)
 
 
 
-# To be continued...
+## To be continued
 
-# Other Chapters:
+## Other Chapters
 
-# Plotting in R
-
-# String manipulation
-
-
-
+## String manipulation
 
 Outline:
 
@@ -1307,9 +1484,9 @@ Outline:
 
 ✅ 4. Control Flow (Completed)
 
-🟡 5. Implicit Loops (Upcoming)
+✅ 5. Implicit Loops (Upcoming)
 
-🔜 6. Plotting in R (Upcoming)
+🟡  6. Plotting in R (Upcoming)
 
 🔜 7. String Manipulation (Upcoming)
 
@@ -1321,26 +1498,26 @@ Outline:
 
 ❓Package Development (Advanced)
 
+## Issues used in the creation of this page
 
-
-# Issues used in the creation of this page
 (Some of these issues may be closed or open/in progress.)
+
 - [#145](https://github.com/hackforla/data-science/issues/145)
 
-# Contributors
+## Contributors
+
 Xuye Luo
 
-# References
+## References
 
-https://cran.r-project.org/
+<https://cran.r-project.org/>
 
-https://posit.co/download/rstudio-desktop
+<https://posit.co/download/rstudio-desktop>
 
-https://www.w3schools.com/R/
+<https://www.w3schools.com/R/>
 
-https://github.com/imtiaz-emu/Data-Science-with-R
+<https://github.com/imtiaz-emu/Data-Science-with-R>
 
-https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#
+<https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 07.05.2025**
-
+### **Updated on 08.11.2025**
