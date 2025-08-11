@@ -1,3 +1,18 @@
+#### Issue 
+Should Hack for LA sponsor the use of data analysis of Los Angeles crime data published by the city or county
+#### Problem Statement
+We believe that there are serious ethical concerns with published crime data, and Hack for LA has a "do no harm" policy that prohibits us from working on projects that risk harming Los Angeles residents.
+
+#### Potential Solution
+Analyze Crime data
+
+#### Feasibility Determination
+We will not be visualizing any crime data.
+
+Summary:
+Ethically, the main issue is that these visualizations can cause real-world harm—to individuals (through privacy violations), to communities (through stigmatization), and to society (through policy misuse and bias reinforcement). Even if the government makes the data public, it’s not ethically neutral to present it visually without deep consideration of these impacts.
+
+Details:
 Ethical Reasons to Avoid or Greatly Limit Crime Data Visualizations
 1. Reinforcing Harmful Stereotypes
 Crime datasets reflect where police focus their attention, not where crime truly happens.
@@ -34,5 +49,3 @@ Even if the government releases it, ethical responsibility still lies with the d
 💡 Little-known ethical pitfall:
 Some cities’ “crime map” portals automatically refresh and republish new incidents, meaning your visualization might unknowingly show active investigations or ongoing victim locations—creating real-time safety risks.
 
-Summary
-Ethically, the main issue is that these visualizations can cause real-world harm—to individuals (through privacy violations), to communities (through stigmatization), and to society (through policy misuse and bias reinforcement). Even if the government makes the data public, it’s not ethically neutral to present it visually without deep consideration of these impacts.
