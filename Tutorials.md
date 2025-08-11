@@ -20,6 +20,6 @@ Resources are arranged in a roughly hierarchical order with the most important c
 - [Data Transformations](data-transformations) with SQL and Python
 
 ## Advanced Specialization
-- [Stats](https://github.com/hackforla/data-science/wiki/Almighty-Statistics): Logistic/Linear Regression, Experimental Design, Significance Testing, Bayesian Analysis
+- [Stats](https://github.com/hackforla/data-science/wiki/Statistics): Logistic/Linear Regression, Experimental Design, Significance Testing, Bayesian Analysis
 - [Machine Learning/Stats](https://github.com/hackforla/data-science/wiki/Machine-Learning): XGBoost, Random Forest
 - [Deep Learning](https://github.com/hackforla/data-science/wiki/Deep-Learning): PyTorch, Keras, HuggingFace
