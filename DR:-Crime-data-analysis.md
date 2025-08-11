@@ -37,3 +37,6 @@ Ethical Reasons to Avoid or Greatly Limit Crime Data Visualizations
 💡 Little-known ethical pitfall:
 Some cities’ “crime map” portals automatically refresh and republish new incidents, meaning your visualization might unknowingly show active investigations or ongoing victim locations—creating real-time safety risks.
 
+---
+
+See all [Decision Records](https://github.com/hackforla/data-science/wiki/Decision-Records)
