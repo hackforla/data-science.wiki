@@ -7,7 +7,11 @@
 ## Our Data Science Community of Practice Team
 ### Current Team 
 #### Andrew Taylor, Mentor and CoP co-lead
-- Bio: 
+- Bio: Andrew Taylor is a Los Angeles–based AI researcher and engineer, now completing an M.S. in Artificial Intelligence at Johns Hopkins University’s Whiting School of Engineering. He leads the Data Science team at Hack for LA, building reproducible, responsible ML systems for civic impact. His research has spanned fairness and bias mitigation, robust representation learning, and practical retrieval-augmented generation, with recent work exploring information-theoretic debiasing and graph-based models. He applies his research to real-world problems—from fraud detection to computer vision—prioritizing transparency, measurable outcomes, and reliable deployment. He applies his research to real-world problems—from fraud detection to computer vision—prioritizing transparency, measurable outcomes, and reliable deployment.  
+
+Andrew is also the founder of Artificial Arts, an AI-film studio whose projects won Best Movie and Best Animation at the AI International Film Festival. He applies his research to real-world problems—from fraud detection to computer vision—prioritizing transparency, measurable outcomes, and reliable deployment. Before engineering, Andrew worked as a financial advisor at Wells Fargo and UBS. He holds B.A. degrees in Philosophy and Chinese from the University of Arizona.  
+
+
 - LinkedIn: https://www.linkedin.com/in/andrew-wellman-taylor
 #### Bonnie Wolfe, CoP co-lead
 - Bio: Bonnie bridges the gap between data science, product strategy, and civic impact. She has led the design of scalable data structures, streamlined analytics workflows, and championed governance practices that make Hack for LA’s shared data both reliable and actionable. With experience spanning product management, research operations, and cross-project collaboration, Bonnie focuses on projects that drive better products and stronger community outcomes.
