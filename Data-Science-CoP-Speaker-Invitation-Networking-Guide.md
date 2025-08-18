@@ -1,4 +1,4 @@
-![HfLA DS Logo](https://github.com/user-attachments/assets/10a2e7aa-74ec-44d4-81fc-8d8b3f555527)
+<img width="140" height="140" alt="HfLA_DS_Logo_outlined" src="https://github.com/user-attachments/assets/10a2e7aa-74ec-44d4-81fc-8d8b3f555527)" />
 
 # Hack for LA Data Science CoP — Speaker Networking Guide
 
