@@ -1337,7 +1337,7 @@ which(is.na(x))
 # Output:
 [1] FALSE FALSE  TRUE  TRUE FALSE
 [1] 3 4 
-``` 
+```
 
 Exclude NA from the vector
 
@@ -1345,13 +1345,14 @@ Exclude NA from the vector
 x <- c(10, 20, NA, NA, 50)      
 mean(x, na.rm = TRUE)
 sum(x, na.rm = TRUE)
-```   
+```
   
-```output     
+```output
 # Output:
 [1] 26.66667
 [1] 80
 ```
+
 or
 
 ```r
@@ -1359,7 +1360,7 @@ x <- c(10, 20, NA, NA, 50)
 x[!is.na(x)]
 mean(x[!is.na(x)])
 sum(x[!is.na(x)])  
-``` 
+```
 
 ```output
 # Output:  
@@ -1380,7 +1381,7 @@ sapply(x[!is.na(x)], function(i) i^2)
 [1] 100 400   NA   NA 2500
 [1] 100 400 2500
 [1] 100 400 2500
-``` 
+```
 
 On a data frame named order:
 
@@ -1394,7 +1395,7 @@ order
 colSums(order)
 ```
 
-```output 
+```output
 # Output:
   subtotal salestax shipping
 1    49.92     3.77    2.67
@@ -1405,9 +1406,9 @@ colSums(order)
 
 [1] 224.30  16.96  NA     
 
-``` 
+```
 
-Some functions integrate **NA** removal into the parameter, **na.rm** means “remove NA”.
+Some functions integrate **NA** removal into the parameter, **na.rm** means "remove NA".
 
 ```r  
 apply(order, 2, mean)
@@ -1421,18 +1422,18 @@ subtotal salestax shipping
 
  subtotal  salestax  shipping 
 44.860000  3.392000  3.733333 
-``` 
+```
 
 Further reading
 
 apply
-https://www.youtube.com/watch?v=f0U74ZvLfQo
+[https://www.youtube.com/watch?v=f0U74ZvLfQo](https://www.youtube.com/watch?v=f0U74ZvLfQo)
 
 lapply and sapply
-https://www.youtube.com/watch?v=ejVWRKidi9M
+[lapply and sapply](https://www.youtube.com/watch?v=ejVWRKidi9M)
 
 tapply
-https://www.youtube.com/watch?v=HmBPDTtb6Bg
+[tapply](https://www.youtube.com/watch?v=HmBPDTtb6Bg)
 
 ## Plotting in R
 
@@ -1458,15 +1459,80 @@ y <- sin(x)
 plot(x, y)
 ```
 
-![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-11-at-16.01.35.2dp0ov59ay.webp)
+![point plot](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-11-at-16.01.35.2dp0ov59ay.webp)
 
 ```r
 plot(x,y,type = "l", main = "Graph of sinus function")
 ```
 
-![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-11-at-16.04.20.2rvgfqggqc.webp)
+![line plot](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-11-at-16.04.20.2rvgfqggqc.webp)
 
+### Save plots to files
+Remember to set working directory so that the files go to the right place.
+Save as bitmap file:
 
+```r
+bmp("sinus.bmp") # open/create the file
+plot(x,y,type = "l", main = "Graph of sinus function")
+dev.off() # close the file
+```
+
+Save as jpeg file: just different at the command to open the file
+
+```r
+jpeg("sinus.jpg") # open/create the file
+plot(x,y,type = "l", main = "Graph of sinus function")
+dev.off() # close the file
+```
+
+Save as png file:
+
+```r
+png("sinus.png") # open/create the file
+plot(x,y,type = "l", main = "Graph of sinus function")
+dev.off() # close the file
+```
+
+Save as pdf file:
+
+```r    
+pdf("sinus.pdf") # open/create the file
+plot(x,y,type = "l", main = "Graph of sinus function")
+dev.off() # close the file
+```
+
+Or you can save the image directly from the plot window.
+
+Scatter plot:
+
+The plot of the next example is called scatter plot. Basically, it shows the
+relationship of two variables. And when you have data for two variables,
+scatter plot would be the first to consider.
+
+Another example: **cars** data frame, which is built-in R:
+
+```r
+data(cars)
+head(cars)
+plot(cars$speed, cars$dist, main = "Cars data", xlab = "Speed (mph)", ylab = "Distance (ft)", pch = 19, col = "blue")
+```
+```output
+  speed dist
+1     4    2
+2     4   10
+3     7    4
+4     7   22
+5     8   16
+6     9   10
+```
+
+![car](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.4xuvbhje3h.webp)
+
+cars has two variables:
+
+speed: miles per hour
+
+dist: distance to stop (feet)
 
 ## To be continued
 
@@ -1520,4 +1586,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 08.11.2025**
+### **Updated on 08.18.2025**
