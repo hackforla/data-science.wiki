@@ -1,4 +1,5 @@
-<img width="140" height="140" alt="HfLA_DS_Logo_outlined" src="https://github.com/user-attachments/assets/10a2e7aa-74ec-44d4-81fc-8d8b3f555527)" />
+<img width="140" height="140" alt="HfLA_DS_Logo_outlined" src="https://github.com/user-attachments/assets/7b230027-8788-4fdd-a9a7-948771d1ab1f" />
+
 
 # Hack for LA Data Science CoP — Speaker Networking Guide
 
