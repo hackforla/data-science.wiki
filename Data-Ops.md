@@ -35,7 +35,7 @@ At Hack for LA, DataOps is not just about moving data efficiently — it’s abo
 - **Documented onboarding guides** to enable new volunteers to pick up work with minimal disruption  
 - **Data validation scripts** to catch anomalies early in the pipeline  
 
-## Additional reading
+## References & Resources
 - [What is DataOps?](https://www.geeksforgeeks.org/what-is-dataops/)
 - [A Comprehensive Guide to DataOps](https://satoricyber.com/dataops/a-comprehensive-guide-to-dataops/)
 
