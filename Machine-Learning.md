@@ -31,7 +31,7 @@ In this Wiki we will cover the ML process and lifecycle, starting from the begin
 ![ML Process](https://d33idl3etu5qjr.cloudfront.net/acorn/images/ml_process.width-1200.png)  
 
 *Image 1: The ML Process steps 2-6*  
-*Image Credit: [Models of Machine Learning at Oak Tree Technologies](https://oak-tree.tech/blog/ml-models)*    
+*Image Credit: Link 1 (see bottom)*    
 
 <br>
 
@@ -77,11 +77,11 @@ Define the business problem, success metrics, and project scope. Determine wheth
 
 ![Requirements Gathering Techniques](https://www.h2kinfosys.com/blog/wp-content/uploads/2022/09/Info1-36-Important-RGT.png)   
 *Image 2: Requirements Gathering Techniques*  
-*Image Credit: [Importance of Requirements Gathering for Business Analysts](https://www.h2kinfosys.com/blog/the-importance-of-requirements-gathering-for-a-business-analyst/)*  
+*Image Credit: Link 2*  
 
 ![Why Requirements](https://media.geeksforgeeks.org/wp-content/uploads/20240131170524/Why-is-Requirement-Gathering-important-in-Software-Development.webp)  
 *Image 3: Why Requirements Gathering is Important*  
-*Image Credit: [Importance of Requirements Gathering in Software Development](https://www.geeksforgeeks.org/importance-of-requirement-gathering-in-software-development/)*  
+*Image Credit: Link 3*  
 
 <br>
 
@@ -90,7 +90,7 @@ Gather relevant datasets from internal systems, public sources, or third-party p
 
 ![ML Data Process](https://media.geeksforgeeks.org/wp-content/uploads/data-processing.png)  
 *Image 4: The Data Process in ML*  
-*Image Credit: [ML | Understanding Data Processing](https://www.geeksforgeeks.org/ml-understanding-data-processing/)*  
+*Image Credit: Link 4*  
 
 <br>
 
@@ -99,12 +99,12 @@ Create new features from existing data through transformations, combinations, or
 
 ![Feature Engineering Phases](https://www.tenupsoft.com/images/blogs/building-robust-ml-pipelines-internal-image-1.png)  
 *Image 5: Feature Engineering Phases*  
-*Image Credit: [Building Robust ML Pipelines: Focus on Data Preprocessing and Feature Engineering](https://www.tenupsoft.com/blog/building-robust-ml-pipelines-focus-on-data-preprocessing-and-feature-engineering.html)*  
+*Image Credit: Link 5*  
 
 
 ![Feature Engineering](https://serokell.io/files/nl/nl5ojqwx.Feature__Engineering_pic4.png)   
 *Image 6: Some Feature Engineering Techniques*  
-*Image Credit: [Feature Engineering for Machine Learning](https://serokell.io/blog/feature-engineering-for-machine-learning)*  
+*Image Credit: Link 6*  
 
 - **Data Splitting happens here**: Here you divide your dataset into training, validation, and test sets with proper stratification for classification problems and time-based splits for temporal data. The training set is to prepare and teach the model, the validation set is to tune the model, and the test set is provide the final performance metrics of how the model is doing. The usual split is 50-80% training data and 10-25% each for the validation and test sets. What's not included here? Unseen data. This is the data that will come in later on during deployment when the model is actually in service. Data splitting has to happen before feature scaling so there isn't data leakage of the test set characteristics into the training data.
 
@@ -122,7 +122,7 @@ Choose appropriate algorithms based on your problem type, data size, and interpr
 ![Model Selection](https://i.pinimg.com/originals/f7/5a/2a/f75a2a1625160d090b2e435def7012a3.png)  
 
 *Image 7: Model Selection SEQUENTIAL Process (Each step in order)*  
-*Image Credit: [Model Selection at Schinema](https://schinema.blogspot.com/2023/12/model-selection-machine-learning.html)*  
+*Image Credit: Link 7*  
 
 <br>
 
@@ -133,19 +133,19 @@ Optimize model parameters using techniques like grid search, random search, or B
 ![Post-Model Selection Model Evaluation](https://daxg39y63pxwu.cloudfront.net/images/blog/model-selection-in-machine-learning/Model_Evaluation_and_Selection_in_Data_Mining.png)  
 
 *Image 8: Data Mining for Model evaluation*  
-*Image Credit: [Model Selection at ProjectPro](https://www.projectpro.io/article/model-selection-in-machine-learning/824)*  
+*Image Credit: Link 8*  
 
 ![K-Fold Cross Validation](https://miro.medium.com/v2/resize:fit:720/format:webp/0*4Kx7gSi8lvab825d.png)  
 
 *Image 9: K-Fold Cross Validation*    
-*Image Credit:  [K-Fold Cross Validation at Medium](https://medium.com/@lakshmiprabharamesh1993/working-of-k-fold-cross-validation-c2174a14823e)*  
+*Image Credit:  Link 9*  
 
 There is also a variant of K-Fold validation for multi-class or imbalanced class problems called Stratified K-Fold that is important to use for your model to learn correctly when trained for these problems. This preserves the class proportions across all folds:
 
 ![Stratified K-Fold Cross Validation](https://dataaspirant.com/wp-content/uploads/2020/12/8-Stratified-K-Fold-Cross-Validation-2048x1376.png)  
 
 *Image 10: Stratified K-Fold Cross-Validation*  
-*Image Credit: [Cross-Validation at Data Aspirant](https://dataaspirant.com/cross-validation/)*
+*Image Credit: Link 10*
 
 When datasets are small, we use a technique called "Leave-One-Out Validation", which you can read about at the above link if you are facing that problem, for instance, if your dataset is only 100 observations or fewer.
 
@@ -157,14 +157,14 @@ Deploy the model to production environments using appropriate infrastructure. Im
 ![Online Deployment Diagram](https://miro.medium.com/v2/resize:fit:720/format:webp/1*T9QYbMN_kSMXcaRb59dK8Q.png)  
 
 *Image 11: Online Deployment Overview*  
-*Image Credit: [Real-Time ML Operational Deployment Pipeline](https://medium.com/@FrankAdams7/step-by-step-breakdown-of-real-time-ml-operational-deployment-pipeline-848f290eb5d9)  
+*Image Credit: Link 11*  
 
 *Don't be daunted by the above diagram, this only applies to deploying an online inference service. You may not need to do that.*
 
 ![MLOps](https://miro.medium.com/v2/resize:fit:720/format:webp/1*Lse1JGjCnuelQeUwkkKNKw.jpeg)  
 
 *Image 12: MLOps Overview*  
-*Image Credit: [Best Practices to Deploying your ML Model at Medium](https://blog.devops.dev/best-practices-to-deploying-your-ml-model-d640a0f071f1)*
+*Image Credit: Link 12*
 
 <br>
 
@@ -173,12 +173,12 @@ Monitor model performance, data drift, and system health in production with aler
 
 ![Monitoring ML](https://usenotioncms.com/proxy/block/26d57220-3adc-41ff-b1be-901666feed99%2Ff6d2bdc1-b8c0-414a-86dc-d503943a98e1%2Fmonitoring_flow_light_(2).jpg)  
 *Image 13: The Post-Deployment Monitoring Workflow*  
-*Image Credit: [Monitoring Workflow for ML Systems at nannyML](https://www.nannyml.com/blog/machine-learning-monitoring-workflow)*    
+*Image Credit: Link 13*    
 
 ![Post-Deployment Tests](https://miro.medium.com/v2/resize:fit:720/format:webp/1*LFnVVlLrgrvXQ5ScrHVKjg.jpeg)  
   
 *Image 14: Post-Deployment Tests*  
-*Image Credit: [Testing in Production, the safe Way at Medium](https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1)*    
+*Image Credit: Link 14*    
  
 
 Now let's look deeper into each section with an eye to detail. 
@@ -1534,3 +1534,21 @@ Success in ML projects isn't just about achieving good model performance - it's 
 Remember that ML is as much about the process as the destination. A systematic, well-documented approach that delivers modest improvements consistently is far more valuable than heroic efforts that achieve spectacular results once but can't be replicated or maintained.
 
 The ML lifecycle presented here provides a framework, not a rigid prescription. Adapt it to your organization's needs, constraints, and culture. The goal is to build sustainable ML capabilities that create lasting business value, not just impressive demos. With careful planning, systematic execution, and judicious use of modern AI tools to augment human expertise, you can dramatically increase your chances of ML project success.
+
+
+### Image Credit Links
+
+1. [Models of Machine Learning at Oak Tree Technologies](https://oak-tree.tech/blog/ml-models)
+2. [Importance of Requirements Gathering for Business Analysts](https://www.h2kinfosys.com/blog/the-importance-of-requirements-gathering-for-a-business-analyst/)
+3. [Importance of Requirements Gathering in Software Development](https://www.geeksforgeeks.org/importance-of-requirement-gathering-in-software-development/)
+4.[ML | Understanding Data Processing](https://www.geeksforgeeks.org/ml-understanding-data-processing/)
+5.[Building Robust ML Pipelines: Focus on Data Preprocessing and Feature Engineering](https://www.tenupsoft.com/blog/building-robust-ml-pipelines-focus-on-data-preprocessing-and-feature-engineering.html)
+6.[Feature Engineering for Machine Learning](https://serokell.io/blog/feature-engineering-for-machine-learning)
+7.[Model Selection at Schinema](https://schinema.blogspot.com/2023/12/model-selection-machine-learning.html)
+8.[Model Selection at ProjectPro](https://www.projectpro.io/article/model-selection-in-machine-learning/824)
+9.[K-Fold Cross Validation at Medium](https://medium.com/@lakshmiprabharamesh1993/working-of-k-fold-cross-validation-c2174a14823e)
+10.[Cross-Validation at Data Aspirant](https://dataaspirant.com/cross-validation/)
+11.[Real-Time ML Operational Deployment Pipeline](https://medium.com/@FrankAdams7/step-by-step-breakdown-of-real-time-ml-operational-deployment-pipeline-848f290eb5d9)
+12.[Best Practices to Deploying your ML Model at Medium](https://blog.devops.dev/best-practices-to-deploying-your-ml-model-d640a0f071f1)
+13.[Monitoring Workflow for ML Systems at nannyML](https://www.nannyml.com/blog/machine-learning-monitoring-workflow)
+14.[Testing in Production, the safe Way at Medium](https://copyconstruct.medium.com/testing-in-production-the-safe-way-18ca102d0ef1)
