@@ -21,5 +21,5 @@ Resources are arranged in a roughly hierarchical order with the most important c
 
 ## Advanced Specialization
 - [Stats](https://github.com/hackforla/data-science/wiki/Statistics): Logistic/Linear Regression, Experimental Design, Significance Testing, Bayesian Analysis
-- [Machine Learning/Stats](https://github.com/hackforla/data-science/wiki/Machine-Learning): XGBoost, Random Forest
+- [Machine Learning/Stats](https://github.com/hackforla/data-science/wiki/Machine-Learning): Crafting a pipeline for production, and running it
 - [Deep Learning](https://github.com/hackforla/data-science/wiki/Deep-Learning): PyTorch, Keras, HuggingFace
