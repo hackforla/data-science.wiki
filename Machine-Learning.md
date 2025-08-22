@@ -530,6 +530,27 @@ The Data phase comes next, and is aimed at finding and preparing the right data 
 
 The quality of your data fundamentally determines the ceiling of your model's performance. Investing time in this phase pays dividends throughout the entire ML lifecycle. The unseen data that will arrive during deployment will test every assumption and decision made during this phase, so thorough preparation is crucial for long-term success.
 
+
+### **2.5 Data Splitting Strategy**
+**Objective**: Create appropriate train/validation/test splits that enable unbiased model evaluation and proper hyperparameter tuning.
+
+**Key Tasks:**
+- **Training Set (60-70%)**: Used for model training and parameter learning
+- **Validation Set (15-20%)**: Used for hyperparameter tuning and model selection
+- **Test Set (15-20%)**: Used for final, unbiased performance evaluation
+- Implement proper stratification for classification problems to maintain class balance
+- Use time-based splits for temporal data to prevent data leakage
+- Consider cross-validation strategies for small datasets
+- Apply group-based splits for hierarchical or clustered data
+
+**Critical Questions to Ask:**
+- Is our split strategy appropriate for our data's temporal or hierarchical structure?
+- Are we maintaining representativeness across all splits?
+- Have we avoided any form of data leakage between sets?
+- Is our test set large enough to provide reliable performance estimates?
+- Should we consider specialized splitting strategies for our specific domain?
+
+
 **Summary of Step 2**
 
 In short, the data phase involves systematically collecting, exploring, and preparing your datasets to ensure they can effectively support your machine learning objectives. This begins with identifying and acquiring relevant data sources while ensuring legal compliance and data quality, followed by comprehensive exploratory data analysis to understand distributions, patterns, relationships, and potential issues in your data. The preprocessing stage handles missing values, removes duplicates, manages outliers, and applies appropriate scaling and encoding techniques to transform raw data into a format suitable for machine learning algorithms. Critical data quality assessment throughout this phase helps identify biases, inconsistencies, and gaps that could undermine model performance. The data phase concludes with proper documentation of all transformations and decisions made, establishing a reproducible pipeline that can be applied to new data during deployment. Data quality fundamentally determines the ceiling of your model's performance - no amount of sophisticated modeling can compensate for poor, biased, or inadequate data. This phase requires close collaboration between data scientists, domain experts, and business stakeholders to ensure that the processed data accurately represents the problem you're trying to solve and that all preprocessing decisions align with both technical requirements and business constraints. The deliverable from this phase should be a clean, well-documented dataset with clear train/validation/test splits, comprehensive data dictionaries, and detailed documentation of all preprocessing steps and assumptions.
@@ -599,26 +620,8 @@ In short, the data phase involves systematically collecting, exploring, and prep
 - Should we use different feature sets for different models in our ensemble?
 - Can we establish clear business justification for our selected features?
 
-### **3.4 Data Splitting Strategy**
-**Objective**: Create appropriate train/validation/test splits that enable unbiased model evaluation and proper hyperparameter tuning.
 
-**Key Tasks:**
-- **Training Set (60-70%)**: Used for model training and parameter learning
-- **Validation Set (15-20%)**: Used for hyperparameter tuning and model selection
-- **Test Set (15-20%)**: Used for final, unbiased performance evaluation
-- Implement proper stratification for classification problems to maintain class balance
-- Use time-based splits for temporal data to prevent data leakage
-- Consider cross-validation strategies for small datasets
-- Apply group-based splits for hierarchical or clustered data
-
-**Critical Questions to Ask:**
-- Is our split strategy appropriate for our data's temporal or hierarchical structure?
-- Are we maintaining representativeness across all splits?
-- Have we avoided any form of data leakage between sets?
-- Is our test set large enough to provide reliable performance estimates?
-- Should we consider specialized splitting strategies for our specific domain?
-
-### **3.5 Feature Scaling and Normalization Post-Selection**
+### **3.4 Feature Scaling and Normalization Post-Selection**
 **Objective**: Apply final scaling and normalization to selected features, ensuring optimal conditions for model training.
 
 **Key Tasks:**
@@ -635,7 +638,7 @@ In short, the data phase involves systematically collecting, exploring, and prep
 - Should different feature types receive different scaling treatments?
 - Are there any features that shouldn't be scaled due to interpretability requirements?
 
-### **3.6 Data Documentation & Versioning**
+### **3.5 Data Documentation & Versioning**
 **Objective**: Establish comprehensive documentation and version control for reproducible ML workflows.
 
 **Key Tasks:**
@@ -654,7 +657,7 @@ In short, the data phase involves systematically collecting, exploring, and prep
 - How do we ensure data privacy and security throughout the process?
 - What metadata do we need to capture for future model updates and feature evolution?
 
-### **3.7 Final Validation & Model Readiness Assessment**
+### **3.6 Final Validation & Model Readiness Assessment**
 **Objective**: Ensure feature-engineered data is ready for model development and meets all quality and business requirements.
 
 **Key Tasks:**
