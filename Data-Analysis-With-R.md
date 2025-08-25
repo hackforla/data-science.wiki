@@ -1503,7 +1503,7 @@ dev.off() # close the file
 
 Or you can save the image directly from the plot window.
 
-Scatter plot:
+### Scatter plot:
 
 The plot of the next example is called scatter plot. Basically, it shows the
 relationship of two variables. And when you have data for two variables,
@@ -1533,6 +1533,73 @@ cars has two variables:
 speed: miles per hour
 
 dist: distance to stop (feet)
+
+### Bar plot:
+
+Bar plot is used to show the distribution of a categorical variable.
+Example: **mtcars** data frame, which is built-in R:
+
+```r
+data(mtcars)
+head(mtcars)
+table(mtcars$cyl)
+barplot(table(mtcars$cyl), main = "Number of cylinders", xlab = "Cylinders", ylab = "Frequency", col = "lightblue")
+```
+
+```output
+                   mpg cyl disp  hp drat    wt  qsec vs am gear carb
+Mazda RX4         21.0   6  160 110 3.90 2.620 16.46  0  1    4    4
+Mazda RX4 Wag     21.0   6  160 110 3.90 2.875 17.02  0  1    4    4
+Datsun 710        22.8   4  108  93 3.85 2.320 18.61  1  1    4    1
+Hornet 4 Drive    21.4   6  258 110 3.08 3.215 19.44  1  0    3    1
+Hornet Sportabout 18.7   8  360 175 3.15 3.440 17.02  0  0    3    2
+Valiant           18.1   6  225 105 2.76 3.460 20.22  1  0    3    1
+
+ 4  6  8 
+11  7 14 
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.41ye60rfen.webp)
+
+### Pie plot:
+Pie plot is also used to show the distribution of a categorical variable.
+Example: **mtcars** data frame, which is built-in R:
+
+```r
+data(mtcars)
+table(mtcars$cyl)
+pie(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "lightgreen", "lightpink"))
+``` 
+
+```output
+ 4  6  8 
+11  7 14
+```     
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-25-at-15.29.41.1vyzk94494.webp)
+
+The `labels` variable is used to display the details that each slice represents in the pie chart.
+```r
+pct <- round(table(mtcars$cyl)/sum(table(mtcars$cyl))*100)
+pielabels <- paste(c("4 cyl", "6 cyl", "8 cyl"), "\n", pct, "%", sep = "")
+pie(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "lightgreen", "lightpink"), labels = pielabels) 
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-25-at-15.33.12.5j4j7s4h02.webp)
+
+#### 3D Pie plot:
+
+3D pie chart is more attractive than 2D pie chart.
+Package needed: `plotrix`. Install it first if you do not have it.  
+
+```r
+library(plotrix)
+pct <- round(table(mtcars$cyl)/sum(table(mtcars$cyl))*100 )
+pielabels <- paste(c("4 cyl", "6 cyl", "8 cyl"), "\n", pct, "%", sep = "")
+pie3D(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "lightgreen", "lightpink"), labels = pielabels, explode = 0.1)
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-25-at-15.37.53.51ehj792b2.webp)
 
 ## To be continued
 
@@ -1586,4 +1653,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 08.18.2025**
+### **Updated on 08.25.2025**
