@@ -7,6 +7,16 @@
 
 At Hack for LA, DataOps is not just about moving data efficiently — it’s about ensuring the sustainability, accuracy, and usefulness of civic tech data pipelines in a volunteer-driven environment. While the core principles align with industry practices like automation, version control, and cross-functional collaboration, our implementation reflects the unique constraints and opportunities of a civic tech ecosystem.
 
+### [Core Pillars of DataOps](http://ibm.com/think/topics/dataops-framework)
+
+1. __Data Orchestration__: Orchestration is the automation of the data pipeline, from ingestion all the way down to the analysis. 
+
+1. __Data Governance__: Governance ensures that the data is not only accurate, and consistent, but also compliant with data security laws and protocols. 
+
+1. __Continuous integration and continuous deployment (CI/CD)__: rapid development and integration of data automation processes.
+
+1. __Data monitoring and observability__: Checking the health and status of the data itself, as well as the pipelines.
+
 ### How HfLA’s DataOps is Similar to Industry
 - **Automation of repetitive tasks** — We use scripts, cloud workflows, and dashboards to reduce manual intervention in data ingestion, cleaning, and reporting.  
 - **Version-controlled data schemas and ETL logic** — GitHub repositories act as our source of truth for transformation logic, ensuring changes are auditable.  
