@@ -35,10 +35,20 @@ At Hack for LA, DataOps is not just about moving data efficiently — it’s abo
 - **Documented onboarding guides** to enable new volunteers to pick up work with minimal disruption  
 - **Data validation scripts** to catch anomalies early in the pipeline  
 
+## Definitions
+| Term | Definition |
+| :------- | :------ |
+| CI/CD | Continuous Integration/Continuous Development: the concept of iteratively maintaining the automation of data, its models, and analytics |
+| ETL | Extract, Transform, Load: the process from which raw data is _extracted_ from its source, _transformed_ into its appropriate format, then _loaded_ into a target data storage |
+| Schema governance | process that ensures the structure and format of data stays consistent and accurate as it evolves across updates |
+| Human-in-the-loop | Concept that embeds the expertise of human judgement into the automation loop. Ensures that data is still relevant, and understandable to the end users, while maintaining the speed of automation | 
+| Version Control | Concept of keeping track of the different iterations and updates a codebase experiences. A system/software that accomplishes this (such as GitHub) is called a Version Control System (VCS) |
+
 ## References & Resources
 - [What is DataOps?](https://www.geeksforgeeks.org/what-is-dataops/)
 - [A Comprehensive Guide to DataOps](https://satoricyber.com/dataops/a-comprehensive-guide-to-dataops/)
 
 ### Contributors
 - [max1million](max1million)
+- [akiokaki](akiokaki)
 - [Bonnie Wolfe](experimentsinhonesty) - LinkedIn: https://www.linkedin.com/in/bonnieawolfe
