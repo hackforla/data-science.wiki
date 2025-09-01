@@ -27,7 +27,7 @@ Prioritize people who…
 * Represent **Los Angeles** institutions: City of LA, LA County, LA Metro, LAHSA, LAUSD, USC, UCLA, local non‑profits, journalism, community orgs.
 * Can speak to **ethical & equitable** data use, responsible AI, and community engagement.
 
-**Sample roles to target**: Data/ML engineers, applied scientists, analytics engineers, civic data officers, geospatial analysts, data journalists, public health data leads, academic lab leads, non‑profit data directors, responsible AI practitioners.
+**Sample roles to target**: Data/ML engineers, applied scientists, analytics engineers, civic data officers, geospatial analysts, data journalists, public health data leads, academic lab leads, non‑profit data directors, responsible AI practitioners. Their roles have to be relatable and aspirational to people who want to get jobs in enterprise.
 
 ## 3) Where to Find Speakers (LA‑first)
 
