@@ -129,7 +129,7 @@ Use a brief form or email thread to capture:
 
 ## 9) Tracking Pipeline (simple CRM)
 
-**Stages:** Prospect → Contacted → Warm lead → Booked → Confirmed → Delivered → Follow‑up → Alumni.
+**Stages:** Prospect → HfLA Managment Approval → Contacted → Warm lead → Booked → Confirmed → Delivered → Follow‑up → Alumni.
 
 **Sheet fields:** Name • Org • Role • Channel found • Topic fit • DEI tags • Contacted on • Last touch • Status • Date held • Consent status • Notes • Referrer.
 
