@@ -88,7 +88,7 @@ Use these prospecting channels weekly; capture everything in the tracker (see §
 
 **A) Warm Intro (email/LinkedIn)**
 
-> Hi \[Name] — I help organize Hack for LA’s Data Science Community of Practice (volunteer civic tech in LA). We loved your work on \[project/talk], and our members (students to senior practitioners) build data tools for social impact. Would you be open to a 30–40 min talk + Q\&A on \[proposed topic] this month or next? We’d highlight your work, share recording/slides (if you’re comfortable), and connect you with practitioners using LA City/County data. A couple options: \[Tue, mm/dd 6pm PT] or \[Thu, mm/dd 6pm PT]. If easier, I can send a short brief + sample questions. Thank you!
+> Hi \[Name] — I help organize Hack for LA’s Data Science Community of Practice (volunteer civic tech in LA). We loved your work on \[project/talk], and our members (students to senior practitioners) build data tools for social impact. Would you be open to a 30–40 min talk + Q\&A on \[proposed topic] this month or next? We’d highlight your work, share recording/slides (if you’re comfortable), and connect you with practitioners and early career professionals in the data science field. A couple options: \[Tue, mm/dd 6pm PT] or \[Thu, mm/dd 6pm PT]. If easier, I can send a short brief + sample questions. Thank you!
 
 **B) Cold Outreach (tight ask)**
 
