@@ -116,7 +116,7 @@ Use a brief form or email thread to capture:
 
 ## 8) Run‑of‑Show & Timeline (default)
 
-* **T–4 weeks:** Confirm topic + speaker; share example questions via GitHub issue or Google Form; create calendar hold.
+* **T–4 to 6 weeks:** Confirm topic + speaker; share example questions via GitHub issue or Google Form; create calendar hold.
 * **T–2 weeks:** Collate questions → themes; confirm final title/abstract; draft promo (Slack, Meetup if public).
 * **T–1 week:** Tech check (slides, demos, Zoom). Confirm recording & consent.
 * **Day‑of (60 min):**
