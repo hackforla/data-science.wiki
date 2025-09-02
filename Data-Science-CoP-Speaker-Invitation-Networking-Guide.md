@@ -33,11 +33,10 @@ Prioritize people who…
 
 Use these prospecting channels weekly; capture everything in the tracker (see §9).
 
-* **Civic Tech & Open Data**
+* **LinkedIn/GitHub/Twitter**
 
-  * City of LA Open Data & GeoHub (project owners, dataset publishers)
-  * LA County Open Data (publishers, program leads)
-  * City Planning/Open Data pages (authors of datasets, PMs)
+  * Search for LA‑based data folks mentioning City/County datasets, public interest tech, or non‑profit analytics; look at recent talk posts or pinned repos.
+
 * **Universities & Labs** (research → practice speakers)
 
   * UCLA: Statistics & Data Science, Data Science Education initiatives, Library Data Science Center
@@ -48,9 +47,12 @@ Use these prospecting channels weekly; capture everything in the tracker (see §
 * **Civic Tech Network**
 
   * Code for America Brigade network (organizers & showcase project leads)
-* **LinkedIn/GitHub/Twitter**
 
-  * Search for LA‑based data folks mentioning City/County datasets, public interest tech, or non‑profit analytics; look at recent talk posts or pinned repos.
+* **Civic Tech & Open Data**
+
+  * City of LA Open Data & GeoHub (project owners, dataset publishers)
+  * LA County Open Data (publishers, program leads)
+  * City Planning/Open Data pages (authors of datasets, PMs)
 
 ## 4) Prospecting Queries & Tactics (copy/paste)
 
