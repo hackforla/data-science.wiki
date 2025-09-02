@@ -69,7 +69,7 @@ Use these prospecting channels weekly; capture everything in the tracker (see §
 
 **GitHub**
 
-* `topic:"open-data" location:"Los Angeles" language:Python`
+* `topic:"open-data" location:"Los Angeles" language:Python` or 'language:R'
 * Search repos that reference `data.lacity.org`, `data.lacounty.gov`, or LA Metro GTFS; check contributors.
 
 **Slack/Discord**
