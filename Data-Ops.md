@@ -87,9 +87,9 @@ Organizations adopting DataOps typically see faster time-to-insight, improved da
 ## References & Resources
 - [What is DataOps?](https://www.geeksforgeeks.org/what-is-dataops/)
 - [A Comprehensive Guide to DataOps](https://satoricyber.com/dataops/a-comprehensive-guide-to-dataops/)
-- [What Is DataOps? A Beginner’s Guide to Automating Data Workflows] (https://www.refontelearning.com/blog/what-is-dataops-a-beginners-guide-to-automating-data-workflows)
+- [What Is DataOps? A Beginner’s Guide to Automating Data Workflows](https://www.refontelearning.com/blog/what-is-dataops-a-beginners-guide-to-automating-data-workflows)
 
 ## Contributors
-- [max1million](max1million)
 - [akiokaki](https://github.com/akiokaki)
+- [max1million](max1million)
 - [Bonnie Wolfe](experimentsinhonesty) - LinkedIn: https://www.linkedin.com/in/bonnieawolfe
