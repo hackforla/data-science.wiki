@@ -1601,6 +1601,89 @@ pie3D(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "lig
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-25-at-15.37.53.51ehj792b2.webp)
 
+### Histogram:
+
+A **histogram** is a simple yet powerful tool to visualize the distribution of numeric data. It works by splitting the range of values into intervals (called bins) and counting how many data points fall into each interval. The counts are then displayed as bars.
+
+Example Code:
+
+```r
+# suppose our data are 100 random numbers created by rnorm()
+x <- rnorm(100)
+# plot the histogram
+hist(x)
+```
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.39lj8cfrmw.webp)
+
+The histogram shows:
+
+- X-axis (horizontal) → the range of values.
+
+- Y-axis (vertical) → the frequency (number of observations) in each bin.
+
+Since the data come from a normal distribution, the histogram typically looks like a “bell curve,” with most values around 0 and fewer values toward the extremes.
+
+Customizing the Histogram: 
+
+The `hist()` function has several options to make your plots clearer and more informative:
+
+```r
+hist(x,
+     breaks = 20,                   # number of bins
+     col = "lightblue",             # bar color
+     border = "white",              # border color
+     main = "Histogram of Normal Data", # title
+     xlab = "Value",                # x-axis label
+     ylab = "Frequency")            # y-axis label
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.4uba7tikdv.webp)
+
+### Density plot
+
+A **density plot** is a smoothed version of a histogram that estimates the probability density function of a continuous variable. It provides a continuous curve that represents the distribution of the data, making it easier to visualize the shape of the distribution.
+Example Code:
+
+```r
+# suppose our data are 100 random numbers created by rnorm()
+x <- rnorm(100)
+# plot the density    
+plot(density(x),
+     main = "Density Plot of Normal Data", # title
+     xlab = "Value",                        # x-axis label
+     ylab = "Density",                      # y-axis label
+     col = "blue",                          # line color
+     lwd = 2)                               # line width
+```
+
+Note that the vertical axis becomes **%**,not count numbers anymore.
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.9rjr1nyl72.webp)
+
+### Box plot
+A **box plot** (or box-and-whisker plot) is a graphical representation of the distribution of a dataset that highlights its central tendency, variability, and potential outliers. It provides a visual summary of key statistical measures, including the median, quartiles, and extremes.
+Example Code:
+
+```r
+#Using the built-in data frame mtcars
+data(mtcars)
+# Create a box plot of miles per gallon (mpg) grouped by the number of cylinders
+boxplot(mpg ~ cyl, data = mtcars,
+        main = "Box Plot of MPG by Number of Cylinders", # title
+        xlab = "Number of Cylinders",                     # x-axis label            
+        ylab = "Miles Per Gallon (MPG)",                 # y-axis label
+        col = c("lightblue", "lightgreen", "lightpink")) # box colors
+        # boxplot of mpg by cylinders
+```
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.1vz04begew.webp)
+
+### Plotting the data
+
+
+
+
+
 ## To be continued
 
 ## Other Chapters
@@ -1653,4 +1736,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 08.25.2025**
+### **Updated on 09.08.2025**
