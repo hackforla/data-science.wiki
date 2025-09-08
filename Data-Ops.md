@@ -5,7 +5,11 @@
 
 ### Introduction to DataOps
 
+DataOps is a methodology that applies DevOps principles and practices from traditional software engineering to data analytics and data management workflows. It's designed to improve the speed, quality, and reliability of data analytics by fostering better collaboration between data teams and automating many of the processes involved in getting data from source systems to analytical insights.
+
 At Hack for LA, DataOps is not just about moving data efficiently — it’s about ensuring the sustainability, accuracy, and usefulness of civic tech data pipelines in a volunteer-driven environment. While the core principles align with industry practices like automation, version control, and cross-functional collaboration, our implementation reflects the unique constraints and opportunities of a civic tech ecosystem.
+
+Organizations adopting DataOps typically see faster time-to-insight, improved data quality, better collaboration between teams, and more reliable data systems. However, implementation can be challenging, as it requires cultural change, significant tooling investment, and often a restructuring of how data teams operate.
 
 ### [Core Pillars of DataOps](http://ibm.com/think/topics/dataops-framework)
 
@@ -45,7 +49,7 @@ At Hack for LA, DataOps is not just about moving data efficiently — it’s abo
 - **Documented onboarding guides** to enable new volunteers to pick up work with minimal disruption  
 - **Data validation scripts** to catch anomalies early in the pipeline  
 
-## Definitions
+### Definitions
 | Term | Definition |
 | :------- | :------ |
 | CI/CD | Continuous Integration/Continuous Development: the concept of iteratively maintaining the automation of data, its models, and analytics |
@@ -54,11 +58,11 @@ At Hack for LA, DataOps is not just about moving data efficiently — it’s abo
 | Human-in-the-loop | Concept that embeds the expertise of human judgement into the automation loop. Ensures that data is still relevant, and understandable to the end users, while maintaining the speed of automation | 
 | Version Control | Concept of keeping track of the different iterations and updates a codebase experiences. A system/software that accomplishes this (such as GitHub) is called a Version Control System (VCS) |
 
-## References & Resources
+### References & Resources
 - [What is DataOps?](https://www.geeksforgeeks.org/what-is-dataops/)
 - [A Comprehensive Guide to DataOps](https://satoricyber.com/dataops/a-comprehensive-guide-to-dataops/)
 
 ### Contributors
 - [max1million](max1million)
-- [akiokaki](akiokaki)
+- [akiokaki](https://github.com/akiokaki)
 - [Bonnie Wolfe](experimentsinhonesty) - LinkedIn: https://www.linkedin.com/in/bonnieawolfe
