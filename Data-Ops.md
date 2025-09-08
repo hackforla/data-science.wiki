@@ -3,7 +3,7 @@
 (Some of these issues may be closed or open/in progress.)
 - [#154](https://github.com/hackforla/data-science/issues/154)
 
-### Introduction to DataOps
+## Introduction to DataOps
 
 DataOps is a methodology that applies DevOps principles and practices from traditional software engineering to data analytics and data management workflows. It's designed to improve the speed, quality, and reliability of data analytics by fostering better collaboration between data teams and automating many of the processes involved in getting data from source systems to analytical insights.
 
@@ -20,6 +20,32 @@ Organizations adopting DataOps typically see faster time-to-insight, improved da
 1. __Continuous integration and continuous deployment (CI/CD)__: rapid development and integration of data automation processes.
 
 1. __Data monitoring and observability__: Checking the health and status of the data itself, as well as the pipelines.
+
+### Implementing DataOps
+
+#### Data Pipeline and Version Control
+
+- Assess current processes to identify pain points and set clear improvement goals
+
+- Implement version control for all data assets (scripts, queries, configurations) using Git
+
+- Automate pipelines with orchestration tools like Airflow to replace manual workflows
+
+#### Quality & Reliability
+
+- Add testing and monitoring using frameworks, with automated alerts for anomalies or failures. Common tools include Great Expectations, dbt
+
+- Establish CI/CD pipelines to automatically test and deploy data changes when code is updated
+
+
+#### Cultural & Scaling
+
+- Build collaborative culture through regular team communication, shared dashboards, and cross-functional training
+
+- Iterate and scale gradually by starting with pilot projects, learning from experience, and expanding successful practices across the organization
+
+
+## DataOps at HfLA
 
 ### How HfLA’s DataOps is Similar to Industry
 - **Automation of repetitive tasks** — We use scripts, cloud workflows, and dashboards to reduce manual intervention in data ingestion, cleaning, and reporting.  
@@ -42,14 +68,14 @@ Organizations adopting DataOps typically see faster time-to-insight, improved da
 - **Product Board & Issue Health Dashboard** — Aggregates GitHub issue activity across projects, surfacing backlog health, stale issues, and contributor load to help product managers prioritize work.  
 - **311 Data Visualization** — Ingests the City of Los Angeles 311 service request dataset from the public open data portal, cleans and standardizes the data, and powers a web app that visualizes requests on an interactive map. Users can filter by neighborhood council boundaries or by service category (e.g., streetlights, graffiti, illegal dumping, bulky item pickup). The DataOps workflow ensures the dataset stays up-to-date, supports performant filtering in the UI, and maintains geographic accuracy for civic engagement and advocacy.
 
-### Key Tools & Practices We Use
+## Key Tools & Practices We Use
 - **GitHub** for code, schema, and ETL version control  
 - **Google Sheets & Google Apps Script** for lightweight data manipulation and reporting  
 - **Looker** for dashboards and data visualization  
 - **Documented onboarding guides** to enable new volunteers to pick up work with minimal disruption  
 - **Data validation scripts** to catch anomalies early in the pipeline  
 
-### Definitions
+## Definitions
 | Term | Definition |
 | :------- | :------ |
 | CI/CD | Continuous Integration/Continuous Development: the concept of iteratively maintaining the automation of data, its models, and analytics |
@@ -58,11 +84,12 @@ Organizations adopting DataOps typically see faster time-to-insight, improved da
 | Human-in-the-loop | Concept that embeds the expertise of human judgement into the automation loop. Ensures that data is still relevant, and understandable to the end users, while maintaining the speed of automation | 
 | Version Control | Concept of keeping track of the different iterations and updates a codebase experiences. A system/software that accomplishes this (such as GitHub) is called a Version Control System (VCS) |
 
-### References & Resources
+## References & Resources
 - [What is DataOps?](https://www.geeksforgeeks.org/what-is-dataops/)
 - [A Comprehensive Guide to DataOps](https://satoricyber.com/dataops/a-comprehensive-guide-to-dataops/)
+- [What Is DataOps? A Beginner’s Guide to Automating Data Workflows] (https://www.refontelearning.com/blog/what-is-dataops-a-beginners-guide-to-automating-data-workflows)
 
-### Contributors
+## Contributors
 - [max1million](max1million)
 - [akiokaki](https://github.com/akiokaki)
 - [Bonnie Wolfe](experimentsinhonesty) - LinkedIn: https://www.linkedin.com/in/bonnieawolfe
