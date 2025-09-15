@@ -17,7 +17,6 @@ This project builds a reproducible pipeline that:
 ## Process
 ### 1. Data Acquisition
 - Downloaded 311 Service Request data from the city’s open data portal
-- Stored raw files to ensure reproducibility
 - Users can dynamically select the year they want to process and download in the notebook. (Refer to the notebook for the code snippet that maps each year to the corresponding CSV URL.)
 
 ### 2. Data Cleaning
@@ -68,6 +67,8 @@ For instructions on cloning the repo, installing dependencies, and running the n
 
 ## Deliverables
 - Annotated Jupyter Notebook with the full data pipeline
+   -[Github](https://github.com/hackforla/data-science/tree/177-create-311-data-csv-files-that-can-be-accessed-through-a-jupyter-notebook/311-data/CSV_files)
+   -[Colab](https://colab.research.google.com/drive/1_HFqnSOIDqDCtF3jmslmzkZ82eho10lY?usp=sharing)
 - Cleaned and partitioned datasets available via Colab runtime
 - [Cleaning Rules Documentation](https://github.com/hackforla/data-science/blob/main/311-data/CSV_files/Docs/CleaningRules.txt)
 
