@@ -66,13 +66,13 @@ Note: Files exist only during your Colab session. Be sure to download anything y
 For instructions on cloning the repo, installing dependencies, and running the notebook on your machine, please see the project’s [README](https://github.com/hackforla/data-science/blob/main/311-data/README.md).
 
 ## Deliverables
-- Annotated Jupyter Notebook with the full data pipeline
-   -[Github](https://github.com/hackforla/data-science/tree/177-create-311-data-csv-files-that-can-be-accessed-through-a-jupyter-notebook/311-data/CSV_files)
-   -[Colab](https://colab.research.google.com/drive/1_HFqnSOIDqDCtF3jmslmzkZ82eho10lY?usp=sharing)
-- Cleaned and partitioned datasets available via Colab runtime
-- [Cleaning Rules Documentation](https://github.com/hackforla/data-science/blob/main/311-data/CSV_files/Docs/CleaningRules.txt)
+1. Annotated Jupyter Notebook with the full data pipeline
+      - [Github](https://github.com/hackforla/data-science/tree/177-create-311-data-csv-files-that-can-be-accessed-through-a-jupyter-notebook/311-data/CSV_files)
+      - [Colab](https://colab.research.google.com/drive/1_HFqnSOIDqDCtF3jmslmzkZ82eho10lY?usp=sharing)
+2. Cleaned and partitioned datasets available via Colab runtime
+3. [Cleaning Rules Documentation](https://github.com/hackforla/data-science/blob/main/311-data/CSV_files/Docs/CleaningRules.txt)
 
 ## References
-- [Cleaning Rules Documentation](https://github.com/hackforla/data-science/blob/main/311-data/CSV_files/Docs/CleaningRules.txt)
 - [Project README](https://github.com/hackforla/data-science/blob/main/311-data/README.md)
+- [Related GitHub Issue](https://github.com/hackforla/data-science/issues/177#issuecomment-3268661316)
 - Older 311 data can be found at: [LA City Open Data Portal](https://data.lacity.org/browse?q=311+data&sortBy=relevance&pageSize=20)
