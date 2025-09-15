@@ -1680,8 +1680,32 @@ boxplot(mpg ~ cyl, data = mtcars,
 
 ### Plotting the data
 
+#### Individuals and variables
 
+Individuals are objects described in the dataset. Individuals can be people, animals, or things.
 
+A variable is a characteristic of an individual. A variable can take different values for different individuals.
+
+| Name      | Year      | Gender | Grade |
+|-----------|-----------|--------|-------|
+| Luke      | Sophomore | F      | 95    |
+| Jennifer  | Freshman  | M      | 92    |
+| Sam       | Sophomore | M      | 78    |
+| Anna      | Junior    | F      | 75    |
+
+For example, in a class roster, each student is an individual. Name,
+Year, Gender, Grade are variables.
+
+#### Categorical vs. Quantitative variables
+
+A categorical variable places an individual into one of several groups or categories.
+
+A quantitative variable takes numerical values for which arithmetic operations such as adding and averaging make sense.
+
+In the class roster example, Year and Gender are categorical variables; Grade is a quantitative variable
+
+The distribution of a variable tells us what values it takes and how
+often it takes these values.
 
 
 ## To be continued
@@ -1700,7 +1724,7 @@ Outline:
 
 ✅ 4. Control Flow (Completed)
 
-✅ 5. Implicit Loops (Upcoming)
+✅ 5. Implicit Loops (Completed)
 
 🟡  6. Plotting in R (Upcoming)
 
@@ -1736,4 +1760,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 09.08.2025**
+### **Updated on 09.15.2025**
