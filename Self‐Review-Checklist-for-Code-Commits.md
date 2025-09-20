@@ -1,6 +1,8 @@
 # Deep Pre-Commit / Pre-PR Self-Review Checklist
 
-Use this before every commit or PR. It combines IDE checks, GitHub checks, and ChatGPT prompts that surface bugs and improvements you would likely miss.
+Use this before every commit or PR. It combines IDE checks, GitHub checks, and ChatGPT prompts that surface bugs and improvements you would likely miss. If any of this is unfamiliar ask ChatGPT to explain. You can also paste in this checklist and have it guide you through. 
+
+With [ChatGPT Connectors](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) or [Claude Code](https://docs.claude.com/en/docs/claude-code/overview), you can give it access to the repo and just run the checklist for you (fastest). If you haven't learned about this, and "agentic swarm coding", you should get up to speed FAST if you plan to work in software development (as of 2025). 
 
 ---
 
