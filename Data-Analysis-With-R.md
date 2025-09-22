@@ -1707,6 +1707,107 @@ In the class roster example, Year and Gender are categorical variables; Grade is
 The distribution of a variable tells us what values it takes and how
 often it takes these values.
 
+#### Graphs for categorical variables
+
+The values of a categorical variable are labels for the categories, for example **Male** and **Female**.
+
+The distribution of a categorical variable lists the categories and gives either the count or the percent of individuals who fall in each category.
+
+Example: distribution of the highest education level for people aged 25-34
+
+| Education                | Count (millions, approx.) | Percent (%) |
+|--------------------------|---------------------------|-------------|
+| Less than high school    | 25.5                      | 9.0         |
+| High school graduate     | 79.2                      | 28.0        |
+| Some college             | 42.4                      | 15.0        |
+| Associate degree         | 28.2                      | 10.0        |
+| Bachelor's degree        | 65.0                      | 23.0        |
+| Advanced degree          | 39.6                      | 14.0        |
+
+##### Bar chart and pie chart
+
+```r
+# Load ggplot2
+library(ggplot2)
+
+# Reference: https://www.census.gov/newsroom/press-releases/2023/educational-attainment-data.html
+edu_data <- data.frame(
+  Education = c("Less than high school",
+                "High school graduate",
+                "Some college",
+                "Associate degree",
+                "Bachelor's degree",
+                "Advanced degree"),
+  Count_millions = c(25.5, 79.2, 42.4, 28.2, 65.0, 39.6),
+  Percent = c(9.0, 28.0, 15.0, 10.0, 23.0, 14.0)
+)
+
+# Bar plot with ggplot2
+ggplot(edu_data, aes(x = Education, y = Count_millions, fill = Education)) +
+  geom_col(width = 0.7, show.legend = FALSE) +
+  geom_text(aes(label = Count_millions),
+            vjust = -0.5, size = 4) +
+  scale_fill_brewer(palette = "Blues") +
+  labs(title = "Educational Attainment of U.S. Adults (25+, 2022)",
+       subtitle = "Source: U.S. Census Bureau, Educational Attainment Data",
+       x = "Education level",
+       y = "Count (millions)") +
+  theme_minimal(base_size = 13) +
+  theme(axis.text.x = element_text(angle = 30, hjust = 1),
+        plot.title = element_text(face = "bold", size = 16))
+        
+# Pie chart of Percent
+ggplot(edu_data, aes(x = "", y = Percent, fill = Education)) +
+  geom_col(width = 1, color = "white") +
+  coord_polar(theta = "y") +
+  geom_text(aes(label = paste0(Percent, "%")),
+            position = position_stack(vjust = 0.5), size = 4, color = "white") +
+  scale_fill_brewer(palette = "Set3") +
+  labs(title = "Educational Attainment of U.S. Adults (25+, 2022)",
+       subtitle = "Share by education level",
+       fill = "Education") +
+  theme_void(base_size = 13) +
+  theme(plot.title = element_text(face = "bold", size = 16))
+
+```
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.2328jp9a7i.webp)
+
+![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.2328jpd7qz.webp)
+
+#### Graphs for Quantitative Variables
+
+##### Histogram
+
+A **histogram** divides the range of a quantitative variable into intervals (called bins or classes) and displays the count or percentage of observations within each interval. To accurately represent the distribution, bins should be of equal width.
+
+**Example:**  
+Exam scores: [70,80), [80,90), ..., [150,160]
+
+The number of individuals in each bin is called the frequency.
+
+```r
+set.seed(123)  # for reproducibility
+scores <- round(rnorm(100, mean = 110, sd = 15))  # 100 exam scores, mean ~110
+
+# Quick summary
+summary(scores)
+
+# Histogram
+hist(scores,
+  breaks = seq(70, 160, by = 10),  # bins: [70,80), [80,90), ..., [150,160]
+  main = "Distribution of Exam Scores",
+  xlab = "Score",
+  ylab = "Frequency",
+  col = "lightblue",
+  border = "white")
+```
+
+![Histogram of Exam Scores](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.8dx8hl92ds.webp)
+
+Histograms are useful for visualizing the shape, center, and spread of quantitative data, and for identifying outliers or unusual patterns.
+
+
+
 
 ## To be continued
 
@@ -1760,4 +1861,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 09.15.2025**
+### **Updated on 09.22.2025**
