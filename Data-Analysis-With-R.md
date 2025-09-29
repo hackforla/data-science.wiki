@@ -1468,6 +1468,7 @@ plot(x,y,type = "l", main = "Graph of sinus function")
 ![line plot](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-11-at-16.04.20.2rvgfqggqc.webp)
 
 ### Save plots to files
+
 Remember to set working directory so that the files go to the right place.
 Save as bitmap file:
 
@@ -1495,7 +1496,7 @@ dev.off() # close the file
 
 Save as pdf file:
 
-```r    
+```r
 pdf("sinus.pdf") # open/create the file
 plot(x,y,type = "l", main = "Graph of sinus function")
 dev.off() # close the file
@@ -1503,7 +1504,7 @@ dev.off() # close the file
 
 Or you can save the image directly from the plot window.
 
-### Scatter plot:
+### Scatter plot
 
 The plot of the next example is called scatter plot. Basically, it shows the
 relationship of two variables. And when you have data for two variables,
@@ -1516,6 +1517,7 @@ data(cars)
 head(cars)
 plot(cars$speed, cars$dist, main = "Cars data", xlab = "Speed (mph)", ylab = "Distance (ft)", pch = 19, col = "blue")
 ```
+
 ```output
   speed dist
 1     4    2
@@ -1534,7 +1536,7 @@ speed: miles per hour
 
 dist: distance to stop (feet)
 
-### Bar plot:
+### Bar plot
 
 Bar plot is used to show the distribution of a categorical variable.
 Example: **mtcars** data frame, which is built-in R:
@@ -1561,7 +1563,8 @@ Valiant           18.1   6  225 105 2.76 3.460 20.22  1  0    3    1
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.41ye60rfen.webp)
 
-### Pie plot:
+### Pie plot
+
 Pie plot is also used to show the distribution of a categorical variable.
 Example: **mtcars** data frame, which is built-in R:
 
@@ -1569,16 +1572,17 @@ Example: **mtcars** data frame, which is built-in R:
 data(mtcars)
 table(mtcars$cyl)
 pie(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "lightgreen", "lightpink"))
-``` 
+```
 
 ```output
  4  6  8 
 11  7 14
-```     
+```
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-25-at-15.29.41.1vyzk94494.webp)
 
 The `labels` variable is used to display the details that each slice represents in the pie chart.
+
 ```r
 pct <- round(table(mtcars$cyl)/sum(table(mtcars$cyl))*100)
 pielabels <- paste(c("4 cyl", "6 cyl", "8 cyl"), "\n", pct, "%", sep = "")
@@ -1587,7 +1591,7 @@ pie(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "light
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-25-at-15.33.12.5j4j7s4h02.webp)
 
-#### 3D Pie plot:
+#### 3D Pie plot
 
 3D pie chart is more attractive than 2D pie chart.
 Package needed: `plotrix`. Install it first if you do not have it.  
@@ -1601,7 +1605,7 @@ pie3D(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "lig
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-08-25-at-15.37.53.51ehj792b2.webp)
 
-### Histogram:
+### Histogram
 
 A **histogram** is a simple yet powerful tool to visualize the distribution of numeric data. It works by splitting the range of values into intervals (called bins) and counting how many data points fall into each interval. The counts are then displayed as bars.
 
@@ -1613,6 +1617,7 @@ x <- rnorm(100)
 # plot the histogram
 hist(x)
 ```
+
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.39lj8cfrmw.webp)
 
 The histogram shows:
@@ -1623,7 +1628,7 @@ The histogram shows:
 
 Since the data come from a normal distribution, the histogram typically looks like a “bell curve,” with most values around 0 and fewer values toward the extremes.
 
-Customizing the Histogram: 
+Customizing the Histogram:
 
 The `hist()` function has several options to make your plots clearer and more informative:
 
@@ -1661,6 +1666,7 @@ Note that the vertical axis becomes **%**,not count numbers anymore.
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.9rjr1nyl72.webp)
 
 ### Box plot
+
 A **box plot** (or box-and-whisker plot) is a graphical representation of the distribution of a dataset that highlights its central tendency, variability, and potential outliers. It provides a visual summary of key statistical measures, including the median, quartiles, and extremes.
 Example Code:
 
@@ -1770,13 +1776,14 @@ ggplot(edu_data, aes(x = "", y = Percent, fill = Education)) +
   theme(plot.title = element_text(face = "bold", size = 16))
 
 ```
+
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.2328jp9a7i.webp)
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.2328jpd7qz.webp)
 
 #### Graphs for Quantitative Variables
 
-##### Histogram
+##### Histograms
 
 A **histogram** divides the range of a quantitative variable into intervals (called bins or classes) and displays the count or percentage of observations within each interval. To accurately represent the distribution, bins should be of equal width.
 
@@ -1806,8 +1813,128 @@ hist(scores,
 
 Histograms are useful for visualizing the shape, center, and spread of quantitative data, and for identifying outliers or unusual patterns.
 
+#### Examining a Distribution
 
+When analyzing a graph of data, look for the overall pattern as well as any notable deviations from that pattern. You can describe the overall pattern of a distribution by considering its shape, center, and spread.
 
+- **Outliers**: Values that fall outside the general pattern.
+- **Modes**: Major peaks in the distribution. A distribution is called *unimodal* if it has one major peak (as in the Exam Score example).
+- **Symmetry**: A distribution is *symmetric* if values below and above its midpoint are mirror images of each other (the Exam Score histogram is symmetric).
+- **Skewness**: A distribution is *skewed to the right* if the right tail (larger values) is much longer than the left tail (smaller values).
+
+Histogram with outliers:
+
+```r
+set.seed(123)  # for reproducibility
+scores_with_outliers <- c(round(rnorm(95, mean = 110, sd = 15)), 30, 45, 180, 200, 220)  # add some outliers   
+# Quick summary
+summary(scores_with_outliers) 
+# Histogram 
+hist(scores_with_outliers,
+     breaks = seq(20, 230, by = 10),  # bins: [20,30), [30,40), ..., [220,230)
+     main = "Distribution of Exam Scores with Outliers",
+     xlab = "Score",
+     ylab = "Frequency",
+     col = "lightcoral",
+     border = "white")
+```
+
+![image](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.67xu5qhfjg.webp)
+
+Right-skewed histogram:
+
+```r  
+set.seed(123)  # for reproducibility  
+scores_right_skewed <- c(round(rnorm(80, mean = 100, sd = 10)), round(rnorm(20, mean = 150, sd = 10)))  # right-skewed data
+# Quick summary
+summary(scores_right_skewed)  
+# Histogram
+hist(scores_right_skewed,
+     breaks = seq(60, 180, by = 10),  # bins: [60,70), [70,80), ..., [170,180)
+     main = "Right-Skewed Distribution of Exam Scores",
+     xlab = "Score",
+     ylab = "Frequency",  
+     col = "lightgreen", 
+     border = "white")
+```
+
+![image](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.5c1cqaabu4.webp)
+
+#### Measuring the center
+
+- **Mean**: the average value
+  - If the $n$ observations are $x_1, x_2, ..., x_n$, their mean is: $\bar{x} = \frac{x_1 + x_2 + ... + x_n}{n}$
+- **Median**: the middle value
+  - Arrange all observations from smallest to largest.
+  - If $n$ is odd, the median is the center observation in the ordered list.
+  - If $n$ is even, the median is the mean of the two center observations in the ordered list.
+- **Mean vs. Median**
+  - There are 100 people in a village. 99 people who are poor have to share 1 chicken. The one rich person has 99 chickens.
+  - Mean: each person has 1 chicken on average $\rightarrow$ people are doing OK
+  - Median: the middle person has 1/99 chicken $\rightarrow$ people are hungry
+
+Example: Exam scores
+
+```r
+set.seed(123)
+scores <- c(round(rnorm(95, mean = 110, sd = 15)), 300, 350, 400, 450, 500)  # 95 normal scores + 5 extreme outliers
+mean_score <- mean(scores)
+median_score <- median(scores)
+mean_score
+median_score
+```
+  
+```output
+# Output:
+[1] 125.64
+[1] 112
+```
+
+#### Measuring the spread
+
+- Measure of center alone can be misleading.
+  - Two countries A and B have the same family income. (same mean/median)
+  - A has extremes of wealth and poverty. B has little variation among families.
+  - $\rightarrow$ Both **measure of center** and **measure of spread** are needed.
+
+- Quartiles $Q_1$ and $Q_3$
+  - Arrange all observations from smallest to largest and locate the median M.
+  - The *first quartile* $Q_1$ is the median of those on the left of M.
+  - The *third quartile* $Q_3$ is the median of those on the right of M.
+
+- Examples
+  - Sorted list: 19 22 23 23 23 25 **26** 27 28 29 29 31 32
+  - Q1 = median(19 22 23 23 23 25) = 23
+  - Q3 = median(27 28 29 29 31 32) = 29
+
+    <br>
+
+  - Sorted list: 55 73 75 80 80 85 90 92 93 98
+  - Q1 = median(55 73 75 80 80) = 75
+  - Q3 = median(85 90 92 93 98) = 92
+
+#### Five-number summary
+
+- A descriptive statistics consists of 5 numbers from a set of observations:
+  - The min value
+  - The first quartile Q1
+  - The median
+  - The third quartile Q3
+  - The max value
+
+- In R, use `fivenum()` function
+
+```r
+> x <- c(19,22,23,23,23,25,26,27,28,29,29,31,32)
+> fivenum(x)
+[1] 19 23 26 29 32
+```
+
+```r
+> y <- c(55,73,75,80,80,85,90,92,93,98)
+> fivenum(y)
+[1] 55.0 75.0 82.5 92.0 98.0
+```
 
 ## To be continued
 
@@ -1861,4 +1988,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 09.22.2025**
+### **Updated on 09.29.2025**
