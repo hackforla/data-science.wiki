@@ -2101,4 +2101,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 09.29.2025**
+### **Updated on 10.13.2025**
