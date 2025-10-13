@@ -1936,6 +1936,119 @@ median_score
 [1] 55.0 75.0 82.5 92.0 98.0
 ```
 
+#### Boxplots
+
+A **boxplot** (or box-and-whisker plot) is a graphical representation of the five-number summary of a dataset. It provides a visual summary of key statistical measures, including the minimum, first quartile (Q1), median, third quartile (Q3), and maximum. Boxplots are useful for comparing distributions across different groups or categories.
+
+Minimum, Q1, Median (M), Q3, Maximum
+
+A central box spans the quartiles Q1 and Q3, representing the interquartile range (IQR), which is calculated as $Q_3 - Q_1$.
+
+A line in the box marks the median M
+
+Lines called "whiskers" extend from the box out to the smallest and largest observations that are not considered outliers; if there are outliers, the whiskers do not reach the absolute minimum or maximum.
+
+Example Code:
+
+```r
+# Using the built-in data frame mtcars
+data(mtcars)
+# Create a box plot of miles per gallon (mpg) grouped by the number of cylinders      
+boxplot(mpg ~ cyl, data = mtcars,
+        main = "Box Plot of MPG by Number of Cylinders", # title
+        xlab = "Number of Cylinders",                     # x-axis label            
+        ylab = "Miles Per Gallon (MPG)",                 # y-axis label
+        col = c("lightblue", "lightgreen", "lightpink")) # box colors
+stats <- boxplot(mpg ~ cyl, data = mtcars, plot = FALSE)$stats
+
+x_pos <- 1:ncol(stats)
+
+for (i in x_pos) {
+  text(x = i + 0.25, y = stats[1, i], labels = paste0("Min=", round(stats[1, i], 1)), pos = 4, cex = 0.7)
+  text(x = i + 0.25, y = stats[2, i], labels = paste0("Q1=", round(stats[2, i], 1)), pos = 4, cex = 0.7)
+  text(x = i + 0.25, y = stats[3, i], labels = paste0("M=", round(stats[3, i], 1)), pos = 4, cex = 0.7)
+  text(x = i + 0.25, y = stats[4, i], labels = paste0("Q3=", round(stats[4, i], 1)), pos = 4, cex = 0.7)
+  text(x = i + 0.25, y = stats[5, i], labels = paste0("Max=", round(stats[5, i], 1)), pos = 4, cex = 0.7)
+}
+```
+
+![image](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.1zing0dmfq.webp)
+
+#### Interquartile range - IQR
+
+The interquartile range (IQR) is a measure of statistical dispersion, or spread, in a dataset. It is calculated as the difference between the third quartile (Q3) and the first quartile (Q1):
+$$ IQR = Q_3 - Q_1 $$ 
+The IQR represents the range within which the central 50% of the data points lie. It is a robust measure of spread that is less affected by outliers compared to the range (which is the difference between the maximum and minimum values).
+
+Rule for outliers: an observation N is considered a
+suspected outlier if:
+
+- N > Q3 + 1.5 * IQR, or
+ N < Q1 - 1.5 * IQR
+- A modified boxplot is a boxplot with suspected
+outliers. R uses modified boxplots.
+
+Example Code:
+
+```r
+# Load the built-in dataset mtcars
+data(mtcars)
+
+# Extract the mpg (miles per gallon) variable
+x <- mtcars$mpg
+
+# Calculate quartiles and IQR
+Q1 <- quantile(x, 0.25)   # First quartile (25th percentile)
+Q3 <- quantile(x, 0.75)   # Third quartile (75th percentile)
+IQR_value <- IQR(x)       # Interquartile range (Q3 - Q1)
+
+# Define the lower and upper bounds for suspected outliers
+lower_bound <- Q1 - 1.5 * IQR_value
+upper_bound <- Q3 + 1.5 * IQR_value
+
+# Identify suspected outliers
+outliers <- x[x < lower_bound | x > upper_bound]
+
+# Print results
+cat("Q1 =", Q1, "\n")
+cat("Q3 =", Q3, "\n")
+cat("IQR =", IQR_value, "\n")
+cat("Lower bound =", lower_bound, "\n")
+cat("Upper bound =", upper_bound, "\n")
+cat("Suspected outliers:", outliers, "\n")
+
+# Create a modified boxplot (R automatically marks suspected outliers with dots)
+boxplot(x,
+        main = "Modified Boxplot with Suspected Outliers",
+        ylab = "Miles Per Gallon (MPG)",
+        col = "lightblue")
+
+# Add labels for Q1, Q3, and IQR
+text(x = 1.2, y = Q1, labels = paste0("Q1 = ", round(Q1, 2)), pos = 4, cex = 0.8)
+text(x = 1.2, y = Q3, labels = paste0("Q3 = ", round(Q3, 2)), pos = 4, cex = 0.8)
+text(x = 1.2, y = (Q1 + Q3) / 2, labels = paste0("IQR = ", round(IQR_value, 2)), pos = 4, cex = 0.8)
+
+# Optionally add labels for outliers
+if (length(outliers) > 0) {
+  for (o in outliers) {
+    text(x = 0.8, y = o, labels = paste("Outlier:", round(o, 1)), pos = 2, col = "red", cex = 0.8)
+  }
+}
+```
+
+```output
+# Output:
+Q1 = 15.425 
+Q3 = 22.8 
+IQR = 7.375 
+Lower bound = 4.7875 
+Upper bound = 33.4375 
+Suspected outliers: 33.9
+```
+
+![image](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.361yom9qpv.webp)
+
+
 ## To be continued
 
 ## Other Chapters
