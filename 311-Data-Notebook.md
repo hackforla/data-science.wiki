@@ -1,4 +1,4 @@
-# 311 Data Cleaning & Hosting Overview with Colab Guide
+# 311 Data Notebook, Cleaning & Hosting Overview with Google Colab
 
 ## Background
 The 311 service request dataset is very large and challenging to host or query in in-browser environments. To make this data more accessible and usable, the project aims to process, clean, and split it into manageable files, enabling users to work with the data efficiently.
