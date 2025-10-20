@@ -1977,7 +1977,9 @@ for (i in x_pos) {
 #### Interquartile range - IQR
 
 The interquartile range (IQR) is a measure of statistical dispersion, or spread, in a dataset. It is calculated as the difference between the third quartile (Q3) and the first quartile (Q1):
-$$ IQR = Q_3 - Q_1 $$ 
+
+$$ IQR = Q_3 - Q_1 $$
+
 The IQR represents the range within which the central 50% of the data points lie. It is a robust measure of spread that is less affected by outliers compared to the range (which is the difference between the maximum and minimum values).
 
 Rule for outliers: an observation N is considered a
@@ -2055,6 +2057,80 @@ Suspected outliers: 33.9
 
 ## String manipulation
 
+### Strings in Programming
+
+- There are different data types in programming. We’ve gone over
+several, like vectors, dataframes, matrices, etc.
+- A string is a data type used to represent text.
+
+Example:
+
+```r
+x <- 27
+mode(x)
+y <- "27"
+mode(y)
+```
+
+```output
+# Output:
+[1] "numeric"
+[1] "character"
+```
+
+The first example above shows x as a numeric vector, the second
+shows y as a character string.
+
+### Functions dealing with string data
+
+- Concatenate 2 strings
+
+```r
+str1 <- "Hello"
+str2 <- "World"
+result <- paste(str1, str2)
+print(result)
+```
+
+```output
+# Output:
+[1] "Hello World"
+```
+
+- Concatenate multiple strings
+
+```r  
+str1 <- "Data"
+str2 <- "Science"
+str3 <- "with"
+str4 <- "R"
+result <- paste(str1, str2, str3, str4)
+print(result)
+```
+
+```output
+# Output:
+[1] "Data Science with R"
+```
+
+- Concatenate strings with defined separator
+
+```r
+str1 <- "10"
+str2 <- "20"
+str3 <- "2025"
+date <- paste(str1, str2, str3, sep = "-")
+print(date)
+path = paste("home", "user", "documents", sep = "/")
+print(path)
+```
+
+```output# Output:
+[1] "10-20-2025"
+[1] "home/user/documents"
+```
+
+
 Outline:
 
 ✅ 1. Introduction to R (Completed)
@@ -2067,10 +2143,11 @@ Outline:
 
 ✅ 5. Implicit Loops (Completed)
 
-🟡  6. Plotting in R (Upcoming)
+✅  6. Plotting in R (Completed)
 
-🔜 7. String Manipulation (Upcoming)
+🟡 7. String Manipulation (Upcoming)
 
+🔜 
 ❓ TBD (To Be Determined)
 
 ❓Statistical Analysis
@@ -2101,4 +2178,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 10.13.2025**
+### **Updated on 10.20.2025**
