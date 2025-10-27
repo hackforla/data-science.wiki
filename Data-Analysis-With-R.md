@@ -2130,6 +2130,79 @@ print(path)
 [1] "home/user/documents"
 ```
 
+- nchar(): returns the number of characters in the given string
+  
+```r
+str <- "Hello, World!"
+length <- nchar(str)
+print(length)
+```
+
+```output
+# Output:
+[1] 13
+```
+
+Note:
+
+ `length(x)` returns the number of elements in a vector, not the number of characters in a string. For a character vector containing a single string, `length(x)` returns 1. To count the number of characters in a string, use `nchar(x)`.
+
+ Spaces are characters and are counted by `nchar()`.
+
+- substr(): returns the substring in the given position
+
+```r
+str <- "Hello, World!"
+sub_str <- substr(str, 8, 12)
+print(sub_str)  
+substr(str, 1, 5)
+substr(str, 8, 8)
+```
+
+```output
+# Output:
+[1] "World"
+[1] "Hello"
+[1] "W"
+```
+- strsplit(): split the string with a given separator
+  
+```r
+str <- "apple,banana,cherry"
+fruits <- strsplit(str, ",")
+print(fruits)
+``` 
+
+```output
+# Output:
+[[1]]
+[1] "apple"  "banana" "cherry"  
+```
+
+- Using unlist() allows you to get a specific entry from y:
+
+```r
+str <- "apple,banana,cherry"
+fruits <- unlist(strsplit(str, ","))
+fruits[2]
+```
+
+```output
+# Output:
+[1] "banana"
+```
+
+```r
+str <- "apple,banana,cherry"
+strsplit(str, "a")
+```
+
+```output
+# Output:
+[[1]]
+[1] ""        "pple,b"  "n"       "n"       ",cherry"
+```
+
 
 Outline:
 
@@ -2178,4 +2251,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 10.20.2025**
+### **Updated on 10.27.2025**
