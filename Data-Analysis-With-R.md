@@ -2203,6 +2203,134 @@ strsplit(str, "a")
 [1] ""        "pple,b"  "n"       "n"       ",cherry"
 ```
 
+- grep(pattern, vector): returns the index of the string where pattern is a substring
+  
+```r
+fruits <- c("apple", "banana", "cherry", "date")  
+index <- grep("a", fruits)
+print(index)
+index <- grep("b", fruits)
+print(index)
+index <- grep("c", fruits)
+print(index)
+index <- grep("d", fruits)
+print(index)
+```
+
+```output
+# Output:     
+[1] 1 2 4
+[1] 2
+[1] 3
+[1] 4
+```
+
+When vector has only 1 element, grep() helps to determine whether the pattern is a substring.
+
+```r
+str <- "Hello, World!"
+index <- grep("World", str)
+print(index)
+index <- grep("world", str)
+print(index)
+```
+
+```output
+# Output:
+[1] 1
+integer(0)
+```
+
+- regexpr(pattern, string): returns the first position of pattern if it’s a substring, returns -1 otherwise. regexpr stands for regular expression.
+  
+```r
+str <- "Hello, World!"  
+position <- regexpr("World", str)
+print(position)
+position <- regexpr("world", str)
+print(position)
+``` 
+
+```output
+# Output:
+[1] 8
+attr(,"match.length")
+[1] 5
+attr(,"index.type")
+[1] "chars"
+attr(,"useBytes")
+[1] TRUE
+[1] -1
+attr(,"match.length")
+[1] -1  
+attr(,"index.type")
+[1] "chars"
+attr(,"useBytes")
+[1] TRUE  
+```
+
+- gregexpr(pattern, string): returns all starting positions if pattern is a substring, return -1 otherwise.
+
+```r
+str <- "banana" 
+positions <- gregexpr("an", str)        
+print(positions)
+positions <- gregexpr("na", str)        
+print(positions)
+positions <- gregexpr("xy", str)        
+print(positions)
+```
+
+```output
+# Output:
+[[1]]
+[1] 2 4
+attr(,"match.length")
+[1] 2 2
+attr(,"useBytes")
+[1] TRUE
+[[1]]
+[1] 3 5 
+attr(,"match.length")
+[1] 2 2
+attr(,"useBytes")
+[1] TRUE
+[[1]]
+[1] -1
+attr(,"match.length")
+[1] -1
+attr(,"useBytes")
+[1] TRUE
+```
+
+- sub(pattern, replacement, string): substitutes the pattern by the replacement at its first occurrence.
+  
+```r
+str <- "Hello, World! Welcome to the World of R."
+new_str <- sub("World", "Universe", str)  
+print(new_str)
+```
+
+```output
+# Output:
+[1] "Hello, Universe! Welcome to the World of R."
+```
+
+- gsub(pattern, replacement, string): substitutes the pattern by the replacement at ALL occurrences.
+
+IMPORTANT NOTE: A pattern may be used in place of specific characters
+in this function.
+
+```r
+str <- "Hello, World! Welcome to the World of R." 
+new_str <- gsub("World", "Universe", str)  
+print(new_str)
+```
+
+```output
+# Output: 
+[1] "Hello, Universe! Welcome to the Universe of R."
+```
 
 Outline:
 
@@ -2251,4 +2379,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 10.27.2025**
+### **Updated on 11.10.2025**
