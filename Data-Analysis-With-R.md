@@ -2332,6 +2332,84 @@ print(new_str)
 [1] "Hello, Universe! Welcome to the Universe of R."
 ```
 
+### Regular expressions
+
+Also called regex. A regular expression is a string that describes a search pattern used to match text.
+
+Key syntax and examples
+
+- Character classes
+  - `[a-z]` — any lowercase letter
+  - `[A-Z]` — any uppercase letter
+  - `[0-9]` or `\d` — any digit
+  - `[a-zA-Z0-9]` — any single alphanumeric character
+  - `[^abc]` — any character except `a`, `b`, or `c` (negation inside brackets)
+- Quantifiers
+  - `*` — 0 or more occurrences (e.g., `(a)*` matches `""`, `a`, `aa`, ...)
+  - `+` — 1 or more occurrences (e.g., `(a)+` matches `a`, `aa`, ...)
+  - `?` — 0 or 1 occurrence
+  - `{n}`, `{n,}`, `{n,m}` — exact or ranged repeats (e.g., `[0-9]{3}` matches three digits)
+- Anchors
+  - `^` — start of string
+  - `$` — end of string
+  - Example: `[a-z]*com$` matches strings that end with `com`
+- Common tokens
+  - `\s` — whitespace (space, tab, newline)
+  - `\S` — non-whitespace
+  - `\w` — word character (letter, digit, underscore)
+  - `.` — any character except newline (use `.` with care)
+- Examples (simple)
+  - `CS[1-7][0-9]{2}` — course codes like `CS158`
+  - `[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}` — a basic email pattern (simplified)
+  - `\s+` — one or more whitespace characters
+
+Notes for R
+
+- R strings interpret backslashes, so patterns often need double escapes. Example: to match whitespace use `"\\s+"` in R code.
+- Useful R functions:
+  - `grep(pattern, x)` — indices of matches
+  - `grepl(pattern, x)` — logical vector (TRUE if match)
+  - `regexpr(pattern, text)` — position and length of first match
+  - `gregexpr(pattern, text)` — positions and lengths of all matches
+  - `sub(pattern, replacement, text)` — replace first match
+  - `gsub(pattern, replacement, text)` — replace all matches
+
+R examples
+
+```r
+texts <- c("user@example.com", "no-at-sign", "CS158")
+
+# test for email-like strings (simplified)
+grepl("[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}", texts, ignore.case = TRUE)
+
+# find course codes
+grep("^CS[1-7][0-9]{2}$", texts)
+
+# replace whitespace with single space
+gsub("\\s+", " ", "a\tb\nc")
+```
+
+```output
+# Output:
+[1]  TRUE FALSE FALSE
+[1] 3
+[1] "a b c"
+```
+
+Caveats
+
+- Real-world email validation requires more complex rules than a simple regex.
+- Behavior of `.` and character classes may vary with flags (e.g., multiline, dotall).
+- Test patterns on representative inputs and consider edge cases.
+
+Further reading
+
+- Wikipedia: Regular expression (search "regular expression") or any regex tutorial for details and flavors.
+
+## Statistical Analysis
+
+
+
 Outline:
 
 ✅ 1. Introduction to R (Completed)
@@ -2344,14 +2422,15 @@ Outline:
 
 ✅ 5. Implicit Loops (Completed)
 
-✅  6. Plotting in R (Completed)
+✅ 6. Plotting in R (Completed)
 
-🟡 7. String Manipulation (Upcoming)
+✅ 7. String Manipulation (Completed)
+
+🟡 8.Statistical Analysis (Upcoming)
+
 
 🔜 
 ❓ TBD (To Be Determined)
-
-❓Statistical Analysis
 
 ❓Writing Custom Functions
 
@@ -2379,4 +2458,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 11.10.2025**
+### **Updated on 11.17.2025**
