@@ -2406,9 +2406,65 @@ Further reading
 
 - Wikipedia: Regular expression (search "regular expression") or any regex tutorial for details and flavors.
 
-## Statistical Analysis
+## Statistical Analysis in R
+
+- R is an excellent tool for data manipulation and plotting.
+- It is also great for statistical analysis.
+
+- R has functions for most of the most
+famous statistical distributions, such as
+normal, chi-square, and binomial.
+
+### Binomial test
+
+#### Consider the following binomial problem:
 
 
+DNA is composed of four nucleotides: adenine, thymine, cytosine, and guanine. Suppose that each nucleotide is equally likely to occur, meaning the probability of finding any specific nucleotide is 25%. A researcher suspects that thymine occurs more frequently than expected. In a sequence of 20 nucleotides, 7 are found to be thymine. At a 0.05 significance level, determine if there is sufficient evidence to support the researcher's claim.
+
+#### Solving the problem
+
+
+For those who need a refresher or have limited experience in statistics, solving a statistical problem typically involves these five steps:
+
+1. **State the Hypotheses and Significance Level**: Define the null hypothesis ($H_0$), the alternative hypothesis ($H_A$), the level of significance ($\alpha$), and select the appropriate statistical test.
+2. **Collect Data**: Gather or identify the relevant sample data.
+3. **Calculate the Test Statistic and P-value**: Use the chosen test to determine the probability of observing the data under the assumption that $H_0$ is true.
+4. **Make a Decision**: Compare the p-value to $\alpha$. If $p \le \alpha$, reject $H_0$; otherwise, fail to reject $H_0$.
+5. **State the Conclusion**: Provide a formal statement interpreting the results in the context of the original problem.
+
+#### Steps
+
+##### 1. State the Hypotheses and Significance Level
+- **Null Hypothesis ($H_0$):** $\pi = 0.25$ (The probability of a nucleotide being thymine is 25%).
+- **Alternative Hypothesis ($H_A$):** $\pi > 0.25$ (The probability of a nucleotide being thymine is greater than 25%).
+- **Significance Level ($\alpha$):** 0.05.
+- **Statistical Test:** One-sample Binomial Test.
+
+##### 2. Collect Data
+- **Sample Size ($n$):** 20.
+- **Observed Successes ($x$):** 7 (number of thymine nucleotides found).
+
+##### 3. Calculate the Test Statistic and P-value
+Manual calculation for binomial problems involves summing probabilities for the observed result and all "more extreme" cases. R handles this efficiently using the `binom.test()` function:
+
+```r
+# x: successes, n: trials, p: hypothesized probability
+result <- binom.test(x = 7, n = 20, p = 0.25, alternative = "greater")
+result$p.value
+# [1] 0.2142157
+```
+
+##### 4. Make a Decision
+Compare the calculated p-value to the significance level ($\alpha$):
+- **P-value:** ~0.214
+- **Threshold ($\alpha$):** 0.05
+- **Decision:** Since $p > \alpha$, we **fail to reject** the null hypothesis ($H_0$).
+
+##### 5. State the Conclusion
+At the 0.05 significance level, there is insufficient evidence to conclude that thymine occurs more frequently than 25% in the DNA sequence.
+
+### Chi-Square test:
 
 Outline:
 
@@ -2458,4 +2514,4 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 11.17.2025**
+### **Updated on 02.08.2026**
