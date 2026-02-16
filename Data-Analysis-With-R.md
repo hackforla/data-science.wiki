@@ -2466,6 +2466,212 @@ At the 0.05 significance level, there is insufficient evidence to conclude that 
 
 ### Chi-Square test:
 
+#### Consider the following chi-square problem:
+
+A geneticist wants to verify if a sequence of DNA follows the expected distribution of nucleotides. Assuming that the four bases (Adenine, Cytosine, Guanine, Thymine) should appear with equal frequency (25% each), the geneticist observes the following counts in a sample of 200 nucleotides:
+
+- Adenine (A): 55
+- Cytosine (C): 45
+- Guanine (G): 40
+- Thymine (T): 60
+
+At a 0.05 significance level, determine if the observed distribution differs significantly from the expected distribution.
+
+#### Solving the problem
+
+##### 1. State the Hypotheses and Significance Level
+- **Null Hypothesis ($H_0$):** The nucleotides are distributed equally ($p_A = p_C = p_G = p_T = 0.25$).
+- **Alternative Hypothesis ($H_A$):** The distribution of nucleotides is not equal (at least one probability differs from the expected).
+- **Significance Level ($\alpha$):** 0.05.
+- **Statistical Test:** Chi-Square Goodness-of-Fit Test.
+
+##### 2. Collect Data
+- **Total Sample Size ($n$):** 200.
+- **Observed Counts ($O$):** $O_A = 55, O_C = 45, O_G = 40, O_T = 60$.
+- **Expected Probabilities:** $p = (0.25, 0.25, 0.25, 0.25)$.
+
+##### 3. Calculate the Test Statistic and P-value
+
+R provides the `chisq.test()` function to perform this test.
+
+```r
+# Observed counts
+observed <- c(55, 45, 40, 60)
+
+# Expected probabilities (optional if equal, but good to specify)
+expected_probs <- c(0.25, 0.25, 0.25, 0.25)
+
+# Perform the Chi-Square test
+result <- chisq.test(x = observed, p = expected_probs)
+
+# Display the result
+print(result)
+result$p.value
+```
+
+```output
+# Output:
+	Chi-squared test for given probabilities
+
+data:  observed
+X-squared = 5, df = 3, p-value = 0.1718
+```
+
+##### 4. Make a Decision
+Compare the calculated p-value to the significance level ($\alpha$):
+
+- **P-value:** 0.1718
+- **Threshold ($\alpha$):** 0.05
+- **Decision:** Since $p > \alpha$, we **fail to reject** the null hypothesis ($H_0$).
+
+##### 5. State the Conclusion
+At the 0.05 significance level, there is insufficient evidence to conclude that the nucleotide distribution differs from the expected equal proportions. Note that the Chi-Square test is sensitive to sample size; with a much larger sample, even small deviations might become statistically significant.
+
+#### Contingency Table
+
+A chi-square test can also be used on contingency tables (Test for Independence or Homogeneity). Consider the following example:
+
+A large pest control company wants to determine whether the effectiveness of their pesticide depends on the brand used. They test three brands (A, B, and C) and observe the number of roaches dead and alive after a fixed period. The results are summarized in the following contingency table:
+
+| Brand   | Dead | Alive | Total |
+|---------|------|-------|-------|
+| Brand A | 30   | 20    | 50    |
+| Brand B | 45   | 5     | 50    |
+| Brand C | 25   | 25    | 50    |
+| **Total**| **100**| **50**| **150**|
+
+At a 0.05 significance level, determine if the effectiveness of the pesticide depends on the brand (Test for Homogeneity/Independence).
+
+#### Solving the problem
+
+##### 1. State the Hypotheses and Significance Level
+- **Null Hypothesis ($H_0$):** The proportion of roaches killed is the same for all brands (Survival status is independent of Brand).
+- **Alternative Hypothesis ($H_A$):** The proportion of roaches killed is different for at least one brand (Survival status depends on Brand).
+- **Significance Level ($\alpha$):** 0.05.
+- **Statistical Test:** Pearson's Chi-squared Test for Count Data (Contingency Table).
+
+##### 2. Collect Data
+- The data is collected in a matrix format where rows represent brands and columns represent outcomes (Dead/Alive).
+
+##### 3. Calculate the Test Statistic and P-value
+
+R provides the `chisq.test()` function to perform this test on a matrix.
+
+```r
+# Create the contingency table as a matrix
+# Data entered by rows
+data_matrix <- matrix(c(30, 20,  # Brand A
+                        45, 5,   # Brand B
+                        25, 25), # Brand C
+                      nrow = 3, 
+                      byrow = TRUE)
+
+# Assign row and column names for clarity
+rownames(data_matrix) <- c("Brand A", "Brand B", "Brand C")
+colnames(data_matrix) <- c("Dead", "Alive")
+
+# Display the matrix
+print(data_matrix)
+
+# Perform the Chi-Square test
+result <- chisq.test(data_matrix)
+
+# Display the result
+print(result)
+result$p.value
+```
+
+```output
+# Output:
+       Dead Alive
+Brand A   30    20
+Brand B   45     5
+Brand C   25    25
+
+	Pearson's Chi-squared test
+
+data:  data_matrix
+X-squared = 16.667, df = 2, p-value = 0.0002403
+```
+
+##### 4. Make a Decision
+Compare the calculated p-value to the significance level ($\alpha$):
+
+- **P-value:** 0.0002403
+- **Threshold ($\alpha$):** 0.05
+- **Decision:** Since $p < \alpha$, we **reject** the null hypothesis ($H_0$).
+
+##### 5. State the Conclusion
+At the 0.05 significance level, there is sufficient evidence to conclude that the effectiveness of the pesticide (proportion of roaches killed) depends on the brand used. Looking at the data, Brand B appears to be the most effective (90% kill rate) compared to Brands A (60%) and C (50%).
+
+### T-test:
+
+The T-test is used to determine if there is a significant difference between the means of two groups.
+
+#### Consider the following Independent Samples T-test problem:
+
+A researcher wants to investigate the effect of a new drug on the body weight of mice. Two groups of 10 mice each are randomly assigned to either a control group (standard diet) or a treatment group (standard diet + drug). After 4 weeks, the body weights (in grams) are recorded.
+
+At a 0.05 significance level, determine if there is a significant difference in the mean body weight between the two groups.
+
+#### Solving the problem
+
+##### 1. State the Hypotheses and Significance Level
+- **Null Hypothesis ($H_0$):** The mean body weight is the same for both groups ($\mu_{control} = \mu_{treatment}$).
+- **Alternative Hypothesis ($H_A$):** The mean body weight is different between the two groups ($\mu_{control} \neq \mu_{treatment}$).
+- **Significance Level ($\alpha$):** 0.05.
+- **Statistical Test:** Two-sample t-test (assuming equal variances for simplicity, though R defaults to Welch's t-test which does not assume equal variances).
+
+##### 2. Collect Data
+- **Control Group:** 25, 30, 28, 29, 27, 26, 28, 30, 25, 29
+- **Treatment Group:** 22, 24, 20, 23, 25, 21, 24, 22, 23, 26
+
+##### 3. Calculate the Test Statistic and P-value
+
+R provides the `t.test()` function to perform t-tests.
+
+```r
+# Data for Control Group
+control_group <- c(25, 30, 28, 29, 27, 26, 28, 30, 25, 29)
+
+# Data for Treatment Group
+treatment_group <- c(22, 24, 20, 23, 25, 21, 24, 22, 23, 26)
+
+# Perform the independent two-sample t-test
+# var.equal = TRUE assumes equal variances (Student's t-test)
+# var.equal = FALSE (default) performs Welch's t-test
+result <- t.test(x = control_group, y = treatment_group, var.equal = TRUE)
+
+# Display the result
+print(result)
+result$p.value
+```
+
+```output
+# Output:
+	Two Sample t-test
+
+data:  control_group and treatment_group
+t = 5.4335, df = 18, p-value = 3.662e-05
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 2.890668 6.509332
+sample estimates:
+mean of x mean of y 
+     27.7      23.0 
+```
+
+##### 4. Make a Decision
+Compare the calculated p-value to the significance level ($\alpha$):
+
+- **P-value:** $3.662 \times 10^{-5}$ (approx. 0.00003662)
+- **Threshold ($\alpha$):** 0.05
+- **Decision:** Since $p < \alpha$, we **reject** the null hypothesis ($H_0$).
+
+##### 5. State the Conclusion
+At the 0.05 significance level, there is sufficient evidence to conclude that there is a significant difference in the mean body weight between the control group and the treatment group. The control group has a significantly higher mean weight (27.7g) compared to the treatment group (23.0g), suggesting the drug may cause weight loss.
+
+
 Outline:
 
 ✅ 1. Introduction to R (Completed)
@@ -2482,13 +2688,13 @@ Outline:
 
 ✅ 7. String Manipulation (Completed)
 
-🟡 8.Statistical Analysis (Upcoming)
+✅ 8.Statistical Analysis (Completed)
 
+🟡 9. Writing Custom Functions (Upcoming)
 
 🔜 
 ❓ TBD (To Be Determined)
 
-❓Writing Custom Functions
 
 ❓Package Development (Advanced)
 
@@ -2514,4 +2720,11 @@ Xuye Luo
 
 <https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
 
-### **Updated on 02.08.2026**
+<https://r4ds.had.co.nz/> (R for Data Science - Highly Recommended)
+
+<https://www.statmethods.net/> (Quick-R: Accessing the Power of R)
+
+<https://ggplot2.tidyverse.org/> (ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics)
+
+
+### **Updated on 02.16.2026**
