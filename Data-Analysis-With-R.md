@@ -240,36 +240,29 @@ Here's an overview of the core packages in the Tidyverse and their
 primary functions:
 
 1. **ggplot2**: Used for data visualization, it implements the grammar
-     of graphics, providing a powerful and flexible system for
-    creating  a wide range of visualizations.
-
+   of graphics, providing a powerful and flexible system for
+   creating  a wide range of visualizations.
 2. **dplyr**: Provides a set of functions for data manipulation,
-    including filtering rows, selecting columns, rearranging rows, and
-     summarizing data.
-
+   including filtering rows, selecting columns, rearranging rows, and
+   summarizing data.
 3. **tidyr**: Helps tidy data, ensuring that data sets are consistent
-     and easy to work with by transforming them into a tidy format
-    where each variable is a column, each observation is a row, and
-    each type of observational unit is a table.
-
+   and easy to work with by transforming them into a tidy format
+   where each variable is a column, each observation is a row, and
+   each type of observational unit is a table.
 4. **readr**: Facilitates the reading of rectangular data, such as CSV
-     files, into R. It is designed to be fast and to handle a wide
-    range of data formats.
-
+   files, into R. It is designed to be fast and to handle a wide
+   range of data formats.
 5. **purrr**: Enhances R's functional programming tools, making it
-    easier to apply functions to data and work with lists.
-
+   easier to apply functions to data and work with lists.
 6. **tibble**: Provides a modern take on data frames, offering a data
-     structure that is simpler and more user-friendly than base R data
-     frames.
-
+   structure that is simpler and more user-friendly than base R data
+   frames.
 7. **stringr**: Simplifies string manipulation by providing a
-    consistent set of functions designed to make working with strings
-    easier and more intuitive.
-
+   consistent set of functions designed to make working with strings
+   easier and more intuitive.
 8. **forcats**: Aims to make working with categorical data (factors)
-    easier, providing a suite of tools for creating, modifying, and
-    analyzing factors.
+   easier, providing a suite of tools for creating, modifying, and
+   analyzing factors.
 
 To get started with Tidyverse, you can install it in R using the
 following command:
@@ -299,29 +292,24 @@ compiled code that extend the functionality of the base R environment.
 ### **Key Features of CRAN:**
 
 1. **Package Repository**: CRAN hosts thousands of R packages covering
-a wide range of topics, from data manipulation and visualization to
-machine learning and bioinformatics. These packages are contributed by
-the R community and are regularly updated.
-
+   a wide range of topics, from data manipulation and visualization to
+   machine learning and bioinformatics. These packages are contributed by
+   the R community and are regularly updated.
 2. **Mirrors**: CRAN is mirrored across the globe, meaning there are
-multiple servers around the world that host copies of CRAN to ensure
-fast access and reliability for users worldwide.
-
+   multiple servers around the world that host copies of CRAN to ensure
+   fast access and reliability for users worldwide.
 3. **Documentation**: Each package on CRAN comes with extensive
-documentation, including manuals, vignettes, and examples that help
-users understand how to use the package effectively.
-
+   documentation, including manuals, vignettes, and examples that help
+   users understand how to use the package effectively.
 4. **CRAN Task Views**: These are curated lists of packages grouped by
-topic, providing an easy way to find relevant packages for specific
-tasks like Bayesian analysis, econometrics, or machine learning.
-
+   topic, providing an easy way to find relevant packages for specific
+   tasks like Bayesian analysis, econometrics, or machine learning.
 5. **Version Control**: CRAN maintains different versions of R
-packages, allowing users to install a specific version if needed.
-
+   packages, allowing users to install a specific version if needed.
 6. **Quality Control**: Packages on CRAN are subjected to rigorous
-checks and must pass several automated tests before they are accepted.
-This ensures that packages are reliable and compatible with the R
-environment.
+   checks and must pass several automated tests before they are accepted.
+   This ensures that packages are reliable and compatible with the R
+   environment.
 
 ### How to Use CRAN
 
@@ -330,7 +318,7 @@ environment.
 R users can install packages from CRAN using the **`install.packages()`** function in R. For example, **`install.packages("ggplot2")`** will install the ggplot2 package from CRAN.
 
 #### 2. **Browsing Packages**
-  
+
 Users can browse available packages on the CRAN website, where they can search for packages by name or topic.
 
 #### 3. **Updating Packages**
@@ -345,19 +333,19 @@ Guide to R packages installation:
 ## Read/Write files in R
 
 - One of the most common way to store data is saving it as
-files.
+  files.
 - Files can be of many formats like plain text, csv, excel
-spreadsheet, RData etc.
+  spreadsheet, RData etc.
 - It helps in transferring the data from one computer system to
-other.
+  other.
 - Useful in loading data in R environment and performing
-necessary analysis on it.
+  necessary analysis on it.
 
 ### Reading data from files
 
 Example: Read a file named **cars.txt** in R environment.
 
-- Download file [cars.txt](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link) <https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link>
+- Download file [cars.txt](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link) [https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link](https://drive.google.com/file/d/1vFqrSz4v0StwmqIMdFZhFqO3sR7T78BD/view?usp=share_link)
 - Move it to folder **Rtutorial**
 - Open RStudio, set the working directory to **Rtutorial**
 
@@ -368,7 +356,7 @@ setwd("your/path/to/Rtutorial")
 ![Screenshot of setting the working directory in RStudio](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2024-09-17-at-16.23.23.86tlxityh2.webp)
 
 - In Console area, type the code as shown in the image below:
-  
+
 ```r
 cars = read.table(file = "cars.txt", sep = "\t", header = TRUE,stringsAsFactors = FALSE)
 ```
@@ -465,7 +453,7 @@ Data can be saved as a csv file in the following two ways:
 
 ```r
     write.table(x = data, file = "filename.csv", sep = ",")
- ```
+```
 
 ##### 2
 
@@ -585,7 +573,7 @@ ggplot(data, aes(x = x, y = y)) +
 The plot will display in R's default plotting window. In RStudio, the plot will appear in the Plots pane (typically in the lower-right corner).
 You can export it as an image or PDF using the "Export" button.
 
-For further information about **`ggplot2`** R package, see: <https://ggplot2-book.org>
+For further information about **`ggplot2`** R package, see: [https://ggplot2-book.org](https://ggplot2-book.org)
 
 ## Control flow
 
@@ -714,12 +702,12 @@ Example:
 The letter grades of a class are evaluated based on the numeric grades:
 
 | Numeric grade | Letter grade |
-| :----: | :----: |
-| 90-100  | A       |
-| 80-89   | B       |
-| 70-79   | C       |
-| 60-69   | D       |
-| < 60    | F       |
+| :-----------: | :----------: |
+|    90-100    |      A      |
+|     80-89     |      B      |
+|     70-79     |      C      |
+|     60-69     |      D      |
+|     < 60     |      F      |
 
 ```r
 numericGrade<- 80
@@ -761,10 +749,10 @@ Example: Print numbers **1:5** using while loop.
 3) Type "**while**" with **parenthesis**.
 4) Inside the **parenthesis** type your **condition**, since we do not want to go over **5**, our condition would be **k<=5**.
 5) Write commands in the curly braces, here we want to
-print **k**.
+   print **k**.
 6) Do not forget to **increment k**, if you forget to increment
-k, your loop would not end as k is 1 every time and
-condition would be True every time.
+   k, your loop would not end as k is 1 every time and
+   condition would be True every time.
 
 R Code:
 
@@ -793,22 +781,22 @@ while (k <= 5) # 2, 5, 8, 11, 14, 17
 
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-03-17-at-20.09.40.1vyt6h80wv.webp)
 
-| **Step No.** | **k** | **operation** |
-| :----: | :----: | :----: |
-| 1  | 1  |        |
-| 2  | 1  | While condition : TRUE    |
-| 3  | 1  | Print(k): 1       |
-| 4  | 2  | k = k+1      |
-| 5  | 2  | While condition: TRUE       |
-| 6  | 2  | Print(k): 2       |
-| 7  | 3  | k = k + 1       |
-| 8  | 3  | While condition: TRUE       |
-| 9  | 3  | Print(k): 3       |
-| 10 | 4  | k = k + 1       |
-| ...|    |        |
-| ...|    |        |
-| 17 | 6  | While condition: FALSE   |
-||   |        Exit from the loop  |
+| **Step No.** | **k** |  **operation**  |
+| :----------------: | :---------: | :--------------------: |
+|         1         |      1      |                        |
+|         2         |      1      | While condition : TRUE |
+|         3         |      1      |      Print(k): 1      |
+|         4         |      2      |        k = k+1        |
+|         5         |      2      | While condition: TRUE |
+|         6         |      2      |      Print(k): 2      |
+|         7         |      3      |       k = k + 1       |
+|         8         |      3      | While condition: TRUE |
+|         9         |      3      |      Print(k): 3      |
+|         10         |      4      |       k = k + 1       |
+|        ...        |            |                        |
+|        ...        |            |                        |
+|         17         |      6      | While condition: FALSE |
+|                    |            |   Exit from the loop   |
 
 ```r
 myVector <- c()
@@ -873,18 +861,18 @@ Note: The green numbers in the example is the order by which code would be execu
 ![alt text](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/screenshot-2025-04-28-at-20.23.27.5mo0fqwfrn.webp)
 
 | **Step No.** | **k** | **operation** |
-| :----: | :----: | :----: |
-| 1  | 2  |        |
-| 2  | 2  | Print(i) : 2    |
-| 3  | 4  |      |
-| 4  | 4  | Print(i) : 4     |
-| 5  | 6  |        |
-| 6  | 6  | Print(i): 6       |
-| 7  | 8  |      |
-| 8  | 8  | Print(i) : 8      |
-| 9  | 10  |      |
-| 10 | 10  | Print(i) : 10      |
-||   |        Exit from the loop |
+| :----------------: | :---------: | :-----------------: |
+|         1         |      2      |                    |
+|         2         |      2      |    Print(i) : 2    |
+|         3         |      4      |                    |
+|         4         |      4      |    Print(i) : 4    |
+|         5         |      6      |                    |
+|         6         |      6      |     Print(i): 6     |
+|         7         |      8      |                    |
+|         8         |      8      |    Print(i) : 8    |
+|         9         |     10     |                    |
+|         10         |     10     |    Print(i) : 10    |
+|                    |            | Exit from the loop |
 
 More examples:
 
@@ -919,23 +907,19 @@ In R, an implicit loop refers to performing operations on entire data structures
 Examples include:
 
 - Vectorized arithmetic: x + y (adds corresponding elements of x and y)
-
 - The apply() family (apply(), lapply(), sapply(), tapply())
-
 - Functions like colSums(), rowMeans(), etc.
 
 ### How is this different from other languages?
 
-| Feature                | R                    | Python (without NumPy)                | C / Java                              |
-| ---------------------- | -------------------- | ------------------------------------- | ------------------------------------- |
-| Default data structure | Vectorized           | Scalar or list                        | Scalar or array                       |
-| Looping style          | Implicit, vectorized | Explicit or use NumPy                 | Explicit loops                        |
-| Example addition       | `x + y`              | `for i in range(len(x)): x[i] + y[i]` | `for (int i = 0; i < n; i++) { ... }` |
+| Feature                | R                    | Python (without NumPy)                  | C / Java                                |
+| ---------------------- | -------------------- | --------------------------------------- | --------------------------------------- |
+| Default data structure | Vectorized           | Scalar or list                          | Scalar or array                         |
+| Looping style          | Implicit, vectorized | Explicit or use NumPy                   | Explicit loops                          |
+| Example addition       | `x + y`            | `for i in range(len(x)): x[i] + y[i]` | `for (int i = 0; i < n; i++) { ... }` |
 
 - In R, operations apply automatically over entire vectors or matrices.
-
 - In Python, you'd need for loops or NumPy arrays for similar efficiency.
-
 - In languages like C or Java, you'd have to write explicit loops.
 
 ### Why use implicit loops in R?
@@ -943,11 +927,8 @@ Examples include:
 Using implicit loops in R is a powerful feature that enhances the efficiency and readability of your code. Here are some key reasons why implicit loops are preferred in R:
 
 - Performance — Implicit loops are written in C under the hood and are much faster than explicit for loops in R.
-
 - Cleaner code — Operations on entire datasets can often be written in one line, improving readability.
-
 - Fewer errors — No need to manage loop counters or indices manually.
-
 - R’s design philosophy — R was built for statistical computing and works best when you think in terms of operations on whole datasets rather than individual elements.
 
 ### Implicit loop functions
@@ -966,7 +947,7 @@ Syntax: **apply(X, MARGIN,FUN)**
 - **MARGIN**:
 
   **1** : indicates rows, manipulation is performed on rows.
-  
+
   **2** : indicates columns, manipulation is performed on columns.
 
   **c(1,2)** : indicates rows and columns.
@@ -1052,7 +1033,7 @@ Syntax: **sapply(X, FUN)**
 
 - **X**: input data, name of the vector, list or data.frame.
 - **FUN**: can be built in functions, like mean, sum, median or you can
-add your own function.
+  add your own function.
 
 ##### sapply() example
 
@@ -1107,7 +1088,7 @@ Extract the first number of each element in the list.
 sapply(x, function(i) i[1])
 ```
 
-```# Output:
+```#
 [1] 1 3
 ```
 
@@ -1119,7 +1100,7 @@ df
 ```
 
 ```markdown
-# Output:     
+# Output:   
   a b c d
 1 1 3 5 7
 2 2 4 6 8
@@ -1136,7 +1117,7 @@ sapply(df, function(i){
      a b c  d
 [1,] 6 8 10 12
 [2,] 7 9 11 13
-```  
+```
 
 Given a data frame order as follows:
 
@@ -1172,9 +1153,8 @@ lapply: Applies a function over a vector or a list. It always return elements in
 Syntax: **lapply(X, FUN)**
 
 - **X**: input data, name of the vector, list or data.frame.
-
 - **FUN**: can be built in functions, like mean, sum , median or you can add
-your own function.
+  your own function.
 
 ##### lapply() example
 
@@ -1234,10 +1214,10 @@ lapply(order,sum)
 ```output
 # Output:
 $subtotal
-[1] 171.18    
+[1] 171.18  
 $salestax
 [1] 12.93
-$shipping     
+$shipping   
 [1] 12.95
 ```
 
@@ -1250,7 +1230,7 @@ Syntax: tapply(**X**, **INDEX**, **FUN**)
 - **X**: a vector to which function is applied.
 - **INDEX**: list of factors or groups of same length.
 - **FUN** : can be built in functions, like mean, sum, median, or you can add
-your own function.
+  your own function.
 
 Given a data frame dat as follows:
 
@@ -1282,7 +1262,7 @@ dat <- data.frame(strategy = c("conservative", "conservative",
                   result = c(7.79, 32.50, 
                              18.16, 56.87, 
                              47.29, 49.38, 
-                             6.77, 44.43,    
+                             6.77, 44.43,  
                              51.68, 25.05, 
                              29.54, 56.30))
 
@@ -1342,11 +1322,11 @@ which(is.na(x))
 Exclude NA from the vector
 
 ```r
-x <- c(10, 20, NA, NA, 50)      
+x <- c(10, 20, NA, NA, 50)    
 mean(x, na.rm = TRUE)
 sum(x, na.rm = TRUE)
 ```
-  
+
 ```output
 # Output:
 [1] 26.66667
@@ -1377,7 +1357,7 @@ sapply(x[!is.na(x)], function(i) i^2)
 ```
 
 ```output
-# Output:       
+# Output:     
 [1] 100 400   NA   NA 2500
 [1] 100 400 2500
 [1] 100 400 2500
@@ -1404,13 +1384,13 @@ colSums(order)
 4    44.55     3.37      NA 
 5    42.33     3.20    3.62
 
-[1] 224.30  16.96  NA     
+[1] 224.30  16.96  NA   
 
 ```
 
 Some functions integrate **NA** removal into the parameter, **na.rm** means "remove NA".
 
-```r  
+```r
 apply(order, 2, mean)
 apply(order, 2, mean, na.rm = TRUE)
 ```
@@ -1594,7 +1574,7 @@ pie(table(mtcars$cyl), main = "Number of cylinders", col = c("lightblue", "light
 #### 3D Pie plot
 
 3D pie chart is more attractive than 2D pie chart.
-Package needed: `plotrix`. Install it first if you do not have it.  
+Package needed: `plotrix`. Install it first if you do not have it.
 
 ```r
 library(plotrix)
@@ -1623,7 +1603,6 @@ hist(x)
 The histogram shows:
 
 - X-axis (horizontal) → the range of values.
-
 - Y-axis (vertical) → the frequency (number of observations) in each bin.
 
 Since the data come from a normal distribution, the histogram typically looks like a “bell curve,” with most values around 0 and fewer values toward the extremes.
@@ -1652,7 +1631,7 @@ Example Code:
 ```r
 # suppose our data are 100 random numbers created by rnorm()
 x <- rnorm(100)
-# plot the density    
+# plot the density  
 plot(density(x),
      main = "Density Plot of Normal Data", # title
      xlab = "Value",                        # x-axis label
@@ -1676,7 +1655,7 @@ data(mtcars)
 # Create a box plot of miles per gallon (mpg) grouped by the number of cylinders
 boxplot(mpg ~ cyl, data = mtcars,
         main = "Box Plot of MPG by Number of Cylinders", # title
-        xlab = "Number of Cylinders",                     # x-axis label            
+        xlab = "Number of Cylinders",                     # x-axis label          
         ylab = "Miles Per Gallon (MPG)",                 # y-axis label
         col = c("lightblue", "lightgreen", "lightpink")) # box colors
         # boxplot of mpg by cylinders
@@ -1692,12 +1671,12 @@ Individuals are objects described in the dataset. Individuals can be people, ani
 
 A variable is a characteristic of an individual. A variable can take different values for different individuals.
 
-| Name      | Year      | Gender | Grade |
-|-----------|-----------|--------|-------|
-| Luke      | Sophomore | F      | 95    |
-| Jennifer  | Freshman  | M      | 92    |
-| Sam       | Sophomore | M      | 78    |
-| Anna      | Junior    | F      | 75    |
+| Name     | Year      | Gender | Grade |
+| -------- | --------- | ------ | ----- |
+| Luke     | Sophomore | F      | 95    |
+| Jennifer | Freshman  | M      | 92    |
+| Sam      | Sophomore | M      | 78    |
+| Anna     | Junior    | F      | 75    |
 
 For example, in a class roster, each student is an individual. Name,
 Year, Gender, Grade are variables.
@@ -1721,14 +1700,14 @@ The distribution of a categorical variable lists the categories and gives either
 
 Example: distribution of the highest education level for people aged 25-34
 
-| Education                | Count (millions, approx.) | Percent (%) |
-|--------------------------|---------------------------|-------------|
-| Less than high school    | 25.5                      | 9.0         |
-| High school graduate     | 79.2                      | 28.0        |
-| Some college             | 42.4                      | 15.0        |
-| Associate degree         | 28.2                      | 10.0        |
-| Bachelor's degree        | 65.0                      | 23.0        |
-| Advanced degree          | 39.6                      | 14.0        |
+| Education             | Count (millions, approx.) | Percent (%) |
+| --------------------- | ------------------------- | ----------- |
+| Less than high school | 25.5                      | 9.0         |
+| High school graduate  | 79.2                      | 28.0        |
+| Some college          | 42.4                      | 15.0        |
+| Associate degree      | 28.2                      | 10.0        |
+| Bachelor's degree     | 65.0                      | 23.0        |
+| Advanced degree       | 39.6                      | 14.0        |
 
 ##### Bar chart and pie chart
 
@@ -1761,7 +1740,7 @@ ggplot(edu_data, aes(x = Education, y = Count_millions, fill = Education)) +
   theme_minimal(base_size = 13) +
   theme(axis.text.x = element_text(angle = 30, hjust = 1),
         plot.title = element_text(face = "bold", size = 16))
-        
+      
 # Pie chart of Percent
 ggplot(edu_data, aes(x = "", y = Percent, fill = Education)) +
   geom_col(width = 1, color = "white") +
@@ -1787,7 +1766,7 @@ ggplot(edu_data, aes(x = "", y = Percent, fill = Education)) +
 
 A **histogram** divides the range of a quantitative variable into intervals (called bins or classes) and displays the count or percentage of observations within each interval. To accurately represent the distribution, bins should be of equal width.
 
-**Example:**  
+**Example:**
 Exam scores: [70,80), [80,90), ..., [150,160]
 
 The number of individuals in each bin is called the frequency.
@@ -1843,7 +1822,7 @@ hist(scores_with_outliers,
 
 Right-skewed histogram:
 
-```r  
+```r
 set.seed(123)  # for reproducibility  
 scores_right_skewed <- c(round(rnorm(80, mean = 100, sd = 10)), round(rnorm(20, mean = 150, sd = 10)))  # right-skewed data
 # Quick summary
@@ -1883,7 +1862,7 @@ median_score <- median(scores)
 mean_score
 median_score
 ```
-  
+
 ```output
 # Output:
 [1] 125.64
@@ -1893,22 +1872,22 @@ median_score
 #### Measuring the spread
 
 - Measure of center alone can be misleading.
+
   - Two countries A and B have the same family income. (same mean/median)
   - A has extremes of wealth and poverty. B has little variation among families.
   - $\rightarrow$ Both **measure of center** and **measure of spread** are needed.
-
 - Quartiles $Q_1$ and $Q_3$
+
   - Arrange all observations from smallest to largest and locate the median M.
   - The *first quartile* $Q_1$ is the median of those on the left of M.
   - The *third quartile* $Q_3$ is the median of those on the right of M.
-
 - Examples
+
   - Sorted list: 19 22 23 23 23 25 **26** 27 28 29 29 31 32
   - Q1 = median(19 22 23 23 23 25) = 23
   - Q3 = median(27 28 29 29 31 32) = 29
 
     <br>
-
   - Sorted list: 55 73 75 80 80 85 90 92 93 98
   - Q1 = median(55 73 75 80 80) = 75
   - Q3 = median(85 90 92 93 98) = 92
@@ -1916,12 +1895,12 @@ median_score
 #### Five-number summary
 
 - A descriptive statistics consists of 5 numbers from a set of observations:
+
   - The min value
   - The first quartile Q1
   - The median
   - The third quartile Q3
   - The max value
-
 - In R, use `fivenum()` function
 
 ```r
@@ -1953,10 +1932,10 @@ Example Code:
 ```r
 # Using the built-in data frame mtcars
 data(mtcars)
-# Create a box plot of miles per gallon (mpg) grouped by the number of cylinders      
+# Create a box plot of miles per gallon (mpg) grouped by the number of cylinders    
 boxplot(mpg ~ cyl, data = mtcars,
         main = "Box Plot of MPG by Number of Cylinders", # title
-        xlab = "Number of Cylinders",                     # x-axis label            
+        xlab = "Number of Cylinders",                     # x-axis label          
         ylab = "Miles Per Gallon (MPG)",                 # y-axis label
         col = c("lightblue", "lightgreen", "lightpink")) # box colors
 stats <- boxplot(mpg ~ cyl, data = mtcars, plot = FALSE)$stats
@@ -1978,7 +1957,9 @@ for (i in x_pos) {
 
 The interquartile range (IQR) is a measure of statistical dispersion, or spread, in a dataset. It is calculated as the difference between the third quartile (Q3) and the first quartile (Q1):
 
-$$ IQR = Q_3 - Q_1 $$
+$$
+IQR = Q_3 - Q_1
+$$
 
 The IQR represents the range within which the central 50% of the data points lie. It is a robust measure of spread that is less affected by outliers compared to the range (which is the difference between the maximum and minimum values).
 
@@ -1986,9 +1967,9 @@ Rule for outliers: an observation N is considered a
 suspected outlier if:
 
 - N > Q3 + 1.5 * IQR, or
- N < Q1 - 1.5 * IQR
+  N < Q1 - 1.5 * IQR
 - A modified boxplot is a boxplot with suspected
-outliers. R uses modified boxplots.
+  outliers. R uses modified boxplots.
 
 Example Code:
 
@@ -2050,7 +2031,6 @@ Suspected outliers: 33.9
 
 ![image](https://xuyeluo.github.io/picx-images-hosting/HACKFORLA/Rtutorial/screenshot/image.361yom9qpv.webp)
 
-
 ## To be continued
 
 ## Other Chapters
@@ -2060,7 +2040,7 @@ Suspected outliers: 33.9
 ### Strings in Programming
 
 - There are different data types in programming. We’ve gone over
-several, like vectors, dataframes, matrices, etc.
+  several, like vectors, dataframes, matrices, etc.
 - A string is a data type used to represent text.
 
 Example:
@@ -2099,7 +2079,7 @@ print(result)
 
 - Concatenate multiple strings
 
-```r  
+```r
 str1 <- "Data"
 str2 <- "Science"
 str3 <- "with"
@@ -2125,13 +2105,13 @@ path = paste("home", "user", "documents", sep = "/")
 print(path)
 ```
 
-```output# Output:
+```output#
 [1] "10-20-2025"
 [1] "home/user/documents"
 ```
 
 - nchar(): returns the number of characters in the given string
-  
+
 ```r
 str <- "Hello, World!"
 length <- nchar(str)
@@ -2165,13 +2145,14 @@ substr(str, 8, 8)
 [1] "Hello"
 [1] "W"
 ```
+
 - strsplit(): split the string with a given separator
-  
+
 ```r
 str <- "apple,banana,cherry"
 fruits <- strsplit(str, ",")
 print(fruits)
-``` 
+```
 
 ```output
 # Output:
@@ -2204,7 +2185,7 @@ strsplit(str, "a")
 ```
 
 - grep(pattern, vector): returns the index of the string where pattern is a substring
-  
+
 ```r
 fruits <- c("apple", "banana", "cherry", "date")  
 index <- grep("a", fruits)
@@ -2218,7 +2199,7 @@ print(index)
 ```
 
 ```output
-# Output:     
+# Output:   
 [1] 1 2 4
 [1] 2
 [1] 3
@@ -2242,14 +2223,14 @@ integer(0)
 ```
 
 - regexpr(pattern, string): returns the first position of pattern if it’s a substring, returns -1 otherwise. regexpr stands for regular expression.
-  
+
 ```r
 str <- "Hello, World!"  
 position <- regexpr("World", str)
 print(position)
 position <- regexpr("world", str)
 print(position)
-``` 
+```
 
 ```output
 # Output:
@@ -2273,11 +2254,11 @@ attr(,"useBytes")
 
 ```r
 str <- "banana" 
-positions <- gregexpr("an", str)        
+positions <- gregexpr("an", str)      
 print(positions)
-positions <- gregexpr("na", str)        
+positions <- gregexpr("na", str)      
 print(positions)
-positions <- gregexpr("xy", str)        
+positions <- gregexpr("xy", str)      
 print(positions)
 ```
 
@@ -2304,7 +2285,7 @@ attr(,"useBytes")
 ```
 
 - sub(pattern, replacement, string): substitutes the pattern by the replacement at its first occurrence.
-  
+
 ```r
 str <- "Hello, World! Welcome to the World of R."
 new_str <- sub("World", "Universe", str)  
@@ -2410,20 +2391,17 @@ Further reading
 
 - R is an excellent tool for data manipulation and plotting.
 - It is also great for statistical analysis.
-
 - R has functions for most of the most
-famous statistical distributions, such as
-normal, chi-square, and binomial.
+  famous statistical distributions, such as
+  normal, chi-square, and binomial.
 
 ### Binomial test
 
 #### Consider the following binomial problem:
 
-
 DNA is composed of four nucleotides: adenine, thymine, cytosine, and guanine. Suppose that each nucleotide is equally likely to occur, meaning the probability of finding any specific nucleotide is 25%. A researcher suspects that thymine occurs more frequently than expected. In a sequence of 20 nucleotides, 7 are found to be thymine. At a 0.05 significance level, determine if there is sufficient evidence to support the researcher's claim.
 
 #### Solving the problem
-
 
 For those who need a refresher or have limited experience in statistics, solving a statistical problem typically involves these five steps:
 
@@ -2436,16 +2414,19 @@ For those who need a refresher or have limited experience in statistics, solving
 #### Steps
 
 ##### 1. State the Hypotheses and Significance Level
+
 - **Null Hypothesis ($H_0$):** $\pi = 0.25$ (The probability of a nucleotide being thymine is 25%).
 - **Alternative Hypothesis ($H_A$):** $\pi > 0.25$ (The probability of a nucleotide being thymine is greater than 25%).
 - **Significance Level ($\alpha$):** 0.05.
 - **Statistical Test:** One-sample Binomial Test.
 
 ##### 2. Collect Data
+
 - **Sample Size ($n$):** 20.
 - **Observed Successes ($x$):** 7 (number of thymine nucleotides found).
 
 ##### 3. Calculate the Test Statistic and P-value
+
 Manual calculation for binomial problems involves summing probabilities for the observed result and all "more extreme" cases. R handles this efficiently using the `binom.test()` function:
 
 ```r
@@ -2456,12 +2437,15 @@ result$p.value
 ```
 
 ##### 4. Make a Decision
+
 Compare the calculated p-value to the significance level ($\alpha$):
+
 - **P-value:** ~0.214
 - **Threshold ($\alpha$):** 0.05
 - **Decision:** Since $p > \alpha$, we **fail to reject** the null hypothesis ($H_0$).
 
 ##### 5. State the Conclusion
+
 At the 0.05 significance level, there is insufficient evidence to conclude that thymine occurs more frequently than 25% in the DNA sequence.
 
 ### Chi-Square test:
@@ -2480,12 +2464,14 @@ At a 0.05 significance level, determine if the observed distribution differs sig
 #### Solving the problem
 
 ##### 1. State the Hypotheses and Significance Level
+
 - **Null Hypothesis ($H_0$):** The nucleotides are distributed equally ($p_A = p_C = p_G = p_T = 0.25$).
 - **Alternative Hypothesis ($H_A$):** The distribution of nucleotides is not equal (at least one probability differs from the expected).
 - **Significance Level ($\alpha$):** 0.05.
 - **Statistical Test:** Chi-Square Goodness-of-Fit Test.
 
 ##### 2. Collect Data
+
 - **Total Sample Size ($n$):** 200.
 - **Observed Counts ($O$):** $O_A = 55, O_C = 45, O_G = 40, O_T = 60$.
 - **Expected Probabilities:** $p = (0.25, 0.25, 0.25, 0.25)$.
@@ -2518,6 +2504,7 @@ X-squared = 5, df = 3, p-value = 0.1718
 ```
 
 ##### 4. Make a Decision
+
 Compare the calculated p-value to the significance level ($\alpha$):
 
 - **P-value:** 0.1718
@@ -2525,6 +2512,7 @@ Compare the calculated p-value to the significance level ($\alpha$):
 - **Decision:** Since $p > \alpha$, we **fail to reject** the null hypothesis ($H_0$).
 
 ##### 5. State the Conclusion
+
 At the 0.05 significance level, there is insufficient evidence to conclude that the nucleotide distribution differs from the expected equal proportions. Note that the Chi-Square test is sensitive to sample size; with a much larger sample, even small deviations might become statistically significant.
 
 #### Contingency Table
@@ -2533,24 +2521,26 @@ A chi-square test can also be used on contingency tables (Test for Independence 
 
 A large pest control company wants to determine whether the effectiveness of their pesticide depends on the brand used. They test three brands (A, B, and C) and observe the number of roaches dead and alive after a fixed period. The results are summarized in the following contingency table:
 
-| Brand   | Dead | Alive | Total |
-|---------|------|-------|-------|
-| Brand A | 30   | 20    | 50    |
-| Brand B | 45   | 5     | 50    |
-| Brand C | 25   | 25    | 50    |
-| **Total**| **100**| **50**| **150**|
+| Brand           | Dead          | Alive        | Total         |
+| --------------- | ------------- | ------------ | ------------- |
+| Brand A         | 30            | 20           | 50            |
+| Brand B         | 45            | 5            | 50            |
+| Brand C         | 25            | 25           | 50            |
+| **Total** | **100** | **50** | **150** |
 
 At a 0.05 significance level, determine if the effectiveness of the pesticide depends on the brand (Test for Homogeneity/Independence).
 
 #### Solving the problem
 
 ##### 1. State the Hypotheses and Significance Level
+
 - **Null Hypothesis ($H_0$):** The proportion of roaches killed is the same for all brands (Survival status is independent of Brand).
 - **Alternative Hypothesis ($H_A$):** The proportion of roaches killed is different for at least one brand (Survival status depends on Brand).
 - **Significance Level ($\alpha$):** 0.05.
 - **Statistical Test:** Pearson's Chi-squared Test for Count Data (Contingency Table).
 
 ##### 2. Collect Data
+
 - The data is collected in a matrix format where rows represent brands and columns represent outcomes (Dead/Alive).
 
 ##### 3. Calculate the Test Statistic and P-value
@@ -2595,6 +2585,7 @@ X-squared = 16.667, df = 2, p-value = 0.0002403
 ```
 
 ##### 4. Make a Decision
+
 Compare the calculated p-value to the significance level ($\alpha$):
 
 - **P-value:** 0.0002403
@@ -2602,6 +2593,7 @@ Compare the calculated p-value to the significance level ($\alpha$):
 - **Decision:** Since $p < \alpha$, we **reject** the null hypothesis ($H_0$).
 
 ##### 5. State the Conclusion
+
 At the 0.05 significance level, there is sufficient evidence to conclude that the effectiveness of the pesticide (proportion of roaches killed) depends on the brand used. Looking at the data, Brand B appears to be the most effective (90% kill rate) compared to Brands A (60%) and C (50%).
 
 ### T-test:
@@ -2617,12 +2609,14 @@ At a 0.05 significance level, determine if there is a significant difference in 
 #### Solving the problem
 
 ##### 1. State the Hypotheses and Significance Level
+
 - **Null Hypothesis ($H_0$):** The mean body weight is the same for both groups ($\mu_{control} = \mu_{treatment}$).
 - **Alternative Hypothesis ($H_A$):** The mean body weight is different between the two groups ($\mu_{control} \neq \mu_{treatment}$).
 - **Significance Level ($\alpha$):** 0.05.
 - **Statistical Test:** Two-sample t-test (assuming equal variances for simplicity, though R defaults to Welch's t-test which does not assume equal variances).
 
 ##### 2. Collect Data
+
 - **Control Group:** 25, 30, 28, 29, 27, 26, 28, 30, 25, 29
 - **Treatment Group:** 22, 24, 20, 23, 25, 21, 24, 22, 23, 26
 
@@ -2662,6 +2656,7 @@ mean of x mean of y
 ```
 
 ##### 4. Make a Decision
+
 Compare the calculated p-value to the significance level ($\alpha$):
 
 - **P-value:** $3.662 \times 10^{-5}$ (approx. 0.00003662)
@@ -2669,7 +2664,122 @@ Compare the calculated p-value to the significance level ($\alpha$):
 - **Decision:** Since $p < \alpha$, we **reject** the null hypothesis ($H_0$).
 
 ##### 5. State the Conclusion
+
 At the 0.05 significance level, there is sufficient evidence to conclude that there is a significant difference in the mean body weight between the control group and the treatment group. The control group has a significantly higher mean weight (27.7g) compared to the treatment group (23.0g), suggesting the drug may cause weight loss.
+
+### Writing Custom Functions
+
+- A function in R is a set of statements organized together to perform a specific task.
+- You can create your own functions to avoid writing the same code multiple times, which keeps your code clean and readable. 
+- Functions are created using the `function()` directive and are stored as R objects.
+
+#### Syntax of a Function
+
+The general structure of a custom function is as follows:
+
+```r
+my_function <- function(arg1, arg2, ...) {
+  # Function body
+  # Do something with arguments
+  return(result)
+}
+```
+
+#### Creating and Using Functions
+
+- Creating a simple function without arguments:
+
+```r
+say_hello <- function() {
+  print("Hello, World!")
+}
+
+say_hello()
+```
+
+```output
+# Output:
+[1] "Hello, World!"
+```
+
+- Creating a function with arguments:
+
+```r
+add_numbers <- function(x, y) {
+  result <- x + y
+  return(result)
+}
+
+sum_result <- add_numbers(5, 10)
+print(sum_result)
+```
+
+```output
+# Output:
+[1] 15
+```
+
+- Using default arguments:
+
+You can provide default values for arguments. If the user doesn't pass a value for that argument, the default is used.
+
+```r
+greet_person <- function(name = "Guest") {
+  Greeting <- paste("Welcome,", name)
+  return(Greeting)
+}
+
+print(greet_person("Alice"))
+print(greet_person())
+```
+
+```output
+# Output:
+[1] "Welcome, Alice"
+[1] "Welcome, Guest"
+```
+
+#### Returning Values
+
+- The `return()` function can be used to explicitly specify what a function should output.
+- If `return()` is not used, R automatically returns the value of the last evaluated expression in the function body.
+
+```r
+multiply <- function(a, b) {
+  a * b # Implicit return
+}
+
+multiply(4, 5)
+```
+
+```output
+# Output:
+[1] 20
+```
+
+- Returning multiple values:
+
+If you want to return more than one object from a function, you can combine them into a list.
+
+```r
+calculate_stats <- function(x) {
+  avg <- mean(x)
+  med <- median(x)
+  return(list(Mean = avg, Median = med))
+}
+
+data <- c(10, 20, 30, 40, 50)
+calculate_stats(data)
+```
+
+```output
+# Output:
+$Mean
+[1] 30
+
+$Median
+[1] 30
+```
 
 
 Outline:
@@ -2690,11 +2800,10 @@ Outline:
 
 ✅ 8.Statistical Analysis (Completed)
 
-🟡 9. Writing Custom Functions (Upcoming)
+✅ 9. Writing Custom Functions (Completed)
 
-🔜 
+🔜
 ❓ TBD (To Be Determined)
-
 
 ❓Package Development (Advanced)
 
@@ -2710,21 +2819,20 @@ Xuye Luo
 
 ## References
 
-<https://cran.r-project.org/>
+[https://cran.r-project.org/](https://cran.r-project.org/)
 
-<https://posit.co/download/rstudio-desktop>
+[https://posit.co/download/rstudio-desktop](https://posit.co/download/rstudio-desktop)
 
-<https://www.w3schools.com/R/>
+[https://www.w3schools.com/R/](https://www.w3schools.com/R/)
 
-<https://github.com/imtiaz-emu/Data-Science-with-R>
+[https://github.com/imtiaz-emu/Data-Science-with-R](https://github.com/imtiaz-emu/Data-Science-with-R)
 
-<https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#>
+[https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#](https://www.geeksforgeeks.org/r-language/apply-lapply-sapply-and-tapply-in-r/#)
 
-<https://r4ds.had.co.nz/> (R for Data Science - Highly Recommended)
+[https://r4ds.had.co.nz/](https://r4ds.had.co.nz/) (R for Data Science - Highly Recommended)
 
-<https://www.statmethods.net/> (Quick-R: Accessing the Power of R)
+[https://www.statmethods.net/](https://www.statmethods.net/) (Quick-R: Accessing the Power of R)
 
-<https://ggplot2.tidyverse.org/> (ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics)
+[https://ggplot2.tidyverse.org/](https://ggplot2.tidyverse.org/) (ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics)
 
-
-### **Updated on 02.16.2026**
+### **Updated on 02.23.2026**
