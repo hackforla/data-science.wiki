@@ -5,3 +5,12 @@ Hack for LA's Data Science Community of Practice members have a wide variety of 
 
 ### How to pitch us a project
 Write us an email [datascience@hackforla.org](mailto:datascience@hackforla.org) telling us about your project and how you think we can help.
+  
+  
+# Be a Speaker  
+  
+### Deliver a Talk Over Zoom to Reach A Cross-Section of Professionals in Your Field
+Data Science at Hack For LA is interested in all things related to the field, from Data Governance, Analysis, Serving Stakeholders, A.I. and more.
+If you have experience or expertise and want to give back to your community, contact of CoP Head to schedule a half hour talk on a topic of your choice. Please fill out the speaker consent form below:
+
+#### Data Science CoP Speaker Consent Form (coming soon)
