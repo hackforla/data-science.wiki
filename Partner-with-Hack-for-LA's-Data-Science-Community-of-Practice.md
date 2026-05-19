@@ -14,3 +14,7 @@ Data Science at Hack For LA is interested in all things related to the field, fr
 If you have experience or expertise and want to give back to your community, contact of CoP Head to schedule a half hour talk on a topic of your choice. Please fill out the speaker consent form below:
 
 #### Data Science CoP Speaker Consent Form (coming soon)
+
+#### HfLA Data Science Powerpoint Template
+
+[DS_CoP_Presentation_Template_051226.pptx](https://github.com/user-attachments/files/27979891/DS_CoP_Presentation_Template_051226.pptx)
