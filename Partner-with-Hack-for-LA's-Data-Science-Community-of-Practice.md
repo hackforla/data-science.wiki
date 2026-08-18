@@ -13,7 +13,8 @@ Write us an email [datascience@hackforla.org](mailto:datascience@hackforla.org) 
 Data Science at Hack For LA is interested in all things related to the field, from Data Governance, Analysis, Serving Stakeholders, A.I. and more.
 If you have experience or expertise and want to give back to your community, contact of CoP Head to schedule a half hour talk on a topic of your choice. Please fill out the speaker consent form below:
 
-#### Data Science CoP Speaker Consent Form (coming soon)
+#### Data Science CoP Speaker Consent Form 
+[Speakers: CLICK HERE TO FILL OUT THE FORM](https://docs.google.com/forms/d/e/1FAIpQLScpHIfqslnEIiSuPMFjLw5DCJLJfaeRSCZOwWMGizEqu8N99w/viewform?pli=1)
 
 #### HfLA Data Science Powerpoint Template
 
