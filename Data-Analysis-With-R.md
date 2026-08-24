@@ -25,28 +25,18 @@ R's active community continually contributes to its development,
 ensuring that it remains at the cutting edge of data science and
 statistical analysis.
 
+Most people write and run R in [**RStudio**](https://posit.co/download/rstudio-desktop) (now part of Posit), an integrated development environment (IDE). RStudio adds syntax highlighting, direct code execution, and workspace management on top of the R language. R itself is the engine for data manipulation, statistical computing, and graphics; RStudio is the recommended workspace around that engine. Install **R first**, then RStudio. Step-by-step instructions are in [Getting Started with R](#getting-started-with-r).
+
 ### **Benefits of using R**
 
-R offers significant coding convenience, including vectorized operations
-and the ability to read and write data in many file formats, as well as
-call other command line programs. It is efficient, with parallel support
-for multicore processors, GPUs, and MPI. The flexibility of R is evident
-in its customizable software and object-oriented design.
+R is a strong choice when you are deciding among data tools for a specific workflow, especially relative to Python and SQL:
 
-### **Installing R and RStudio**
+- **Statistical modeling and data cleaning.** R was built for statistics. Complex modeling (regression, mixed models, time series, hypothesis tests) and data cleaning are often more direct in R than in general-purpose languages. Packages such as **dplyr** and **tidyr**, together with modeling libraries on CRAN, keep these tasks concise.
+- **Publication-ready visualization.** R is dominant for high-quality graphics through **ggplot2**, which uses a layered grammar of graphics. ggplot2 makes it easier to produce figures that are ready for reports, papers, and stakeholder presentations.
+- **Compared with Python.** Python is excellent for general software, machine learning pipelines, and production services. Choose R when the work is statistical analysis, exploratory data work, and graphics-first reporting.
+- **Compared with SQL.** SQL is the right tool for querying and aggregating data stored in databases. R is the right tool after the extract: cleaning, modeling, and visualizing results. Many workflows use SQL to pull data, then R to analyze it.
 
-Installing R and RStudio is a crucial first step for any new data
-scientist looking to leverage the power of R for data analysis. R, an
-open-source statistical programming language, provides a robust
-environment for data manipulation, statistical computing, and graphical
-representation. To maximize its potential, RStudio is recommended as an
-integrated development environment (IDE) that enhances the user
-experience with features like syntax highlighting, direct code
-execution, and a comprehensive workspace management system. By
-installing RStudio alongside R, users benefit from an organized and
-efficient setup that streamlines coding, debugging, and visualization
-tasks, making it easier to focus on data-driven insights and project
-outcomes.
+R also offers coding convenience, including vectorized operations, the ability to read and write many file formats, and the ability to call other command-line programs. It can use parallel support for multicore processors, GPUs, and MPI. Its object-oriented design and customizable packages keep it flexible as projects grow.
 
 ### Online R service
 
@@ -55,18 +45,7 @@ To try R without installing it, you can use an online R service like
 
 ## Getting Started with R
 
-Installing R and RStudio is a crucial first step for any new data
-scientist looking to leverage the power of R for data analysis. R, an
-open-source statistical programming language, provides a robust
-environment for data manipulation, statistical computing, and graphical
-representation. To maximize its potential, RStudio is recommended as an
-integrated development environment (IDE) that enhances the user
-experience with features like syntax highlighting, direct code
-execution, and a comprehensive workspace management system. By
-installing RStudio alongside R, users benefit from an organized and
-efficient setup that streamlines coding, debugging, and visualization
-tasks, making it easier to focus on data-driven insights and project
-outcomes.
+This section walks through installing R, installing RStudio, and running your first script. Install **R first**, then RStudio. RStudio is an IDE; it needs R already installed in order to run code.
 
 ### **Installing R**
 
@@ -75,8 +54,7 @@ outcomes.
 Go to [The Comprehensive R Archive Network
 website](https://cran.r-project.org/)([https://cran.r-project.org](https://cran.r-project.org/)).
 
-Download the R version that suits your operating system version
-(Windows, macOS, or Linux)
+Download the R version that suits your operating system (Windows, macOS, or Linux). On macOS, pick the build that matches your chip (Apple Silicon vs Intel), as described below.
 
 **2. Install R on Windows**:
 
@@ -84,9 +62,16 @@ Click on the "base" link and download the installer. Run the downloaded
 installer and follow the on-screen instructions to complete the
 installation.
 
+**Note for Windows:** You do not need extra tools for a first install of R or for most common packages. Later, you may need [**RTools**](https://cran.r-project.org/bin/windows/Rtools/) to compile specific packages from source (packages that are not available as pre-built binaries). Install RTools only when a package install asks for it or fails with a compiler-related error.
+
 **3. Install R on macOS**:
 
-Download the .pkg file for the latest R version.
+On the CRAN macOS download page, choose the **.pkg** that matches your Mac:
+
+- **Apple Silicon** (M1, M2, M3, and later): download the **arm64** / Apple silicon installer.
+- **Intel**: download the **Intel** / **x86_64** installer.
+
+If you are unsure which Mac you have, open the Apple menu → **About This Mac**. The **Chip** line will say Apple M1/M2/M3 (or similar) or Intel.
 
 Open the downloaded file and follow the installation instructions.
 
@@ -98,8 +83,7 @@ Go to [the RStudio Download
 website](https://posit.co/download/rstudio-desktop).
 ([https://posit.co/download/rstudio-desktop](https://posit.co/download/rstudio-desktop))
 
-Click on the "Download RStudio Desktop" button under Install RStudio or
-download RStudio file for your Operating System:
+Click on the "Download RStudio Desktop" button under Install RStudio or download the RStudio file for your operating system. On macOS, choose the Apple Silicon or Intel build to match the R installer you used.
 
 **2. Install RStudio on Windows**:
 
@@ -109,7 +93,7 @@ Follow the on-screen instructions to complete the installation.
 
 **3. Install RStudio on macOS**:
 
-Download the .dmg file and open it.
+Download the .dmg file that matches your chip (Apple Silicon or Intel) and open it.
 
 Drag the RStudio icon to the Applications folder.
 
@@ -2835,4 +2819,4 @@ Xuye Luo
 
 [https://ggplot2.tidyverse.org/](https://ggplot2.tidyverse.org/) (ggplot2: Create Elegant Data Visualisations Using the Grammar of Graphics)
 
-### **Updated on 02.23.2026**
+### **Updated on 08.24.2026**
