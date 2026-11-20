@@ -16,7 +16,7 @@ Resources are arranged in a roughly hierarchical order with the most important c
 - [Webscraping](https://github.com/hackforla/data-science/wiki/Webscraping): simple webapps and javascript for basic applications, python packages (Selenium, Beautiful Soup, Scrapy) for fully automated webscraping.
 - [Text Analysis](https://github.com/hackforla/data-science/wiki/Text-Analysis): nltk, SpaCy
 - [Geospatial Data Analysis](https://github.com/hackforla/data-science/wiki/Geospatial-Data-Analysis): GeoPandas, QGIS/ArcGIS
-- [Data Ops](https://github.com/hackforla/data-science/wiki/Data-Ops): EC2, Lambda, RDS, Athena/Hive, Flask
+- [Data Ops](https://github.com/hackforla/data-science/wiki/Data-Ops).
 - [Data Transformations](data-transformations) with SQL and Python
 
 ## Advanced Specialization
